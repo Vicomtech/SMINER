@@ -1,0 +1,13 @@
+T1	EDAD 12 19	83 años
+T2	ENFERMEDAD 86 150	carcinoma de endometrio mixto, endometrioide y de células claras
+T3	ENFERMEDAD 167 169	M0
+T4	PROCEDIMIENTO 1090 1112	radiografía de abdomen
+T5	PROCEDIMIENTO 1115 1133	electrocardiograma
+T6	PROCEDIMIENTO 1577 1597	marcadores tumorales
+T7	ENFERMEDAD 1641 1658	neoplasia uterina
+T8	PROCEDIMIENTO 1690 1706	gammagrafía ósea
+T9	PROCEDIMIENTO 1728 1752	TAC torácico y abdominal
+T10	ENFERMEDAD 1769 1801	masa en fondo de saco de Douglas
+T11	ENFERMEDAD 1822 1854	implantes tumorales peritoneales
+T12	ENFERMEDAD 1857 1878	metástasis pulmonares
+T13	ENFERMEDAD 1973 2009	recidiva de su enfermedad neoplásica

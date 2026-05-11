@@ -1,0 +1,11 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	57 años
+T3	ENFERMEDAD 89 144	caries en la cara oclusal del 2o molar inferior derecho
+T4	ENFERMEDAD 348 354	caries
+T5	PROCEDIMIENTO 823 843	pruebas audiológicas
+T6	PROCEDIMIENTO 845 856	audiometría
+T7	PROCEDIMIENTO 892 931	registro de nistagmus vértico-rotatorio
+T8	ENFERMEDAD 904 980	nistagmus vértico-rotatorio frente a estímulos sonoros de elevada intensidad
+T9	PROCEDIMIENTO 1002 1058	registro de potenciales vestibulares miogénicos evocados
+T10	PROCEDIMIENTO 1075 1099	tomografía computarizada
+T11	ENFERMEDAD 1133 1184	dehiscencia del canal semicircular superior derecho

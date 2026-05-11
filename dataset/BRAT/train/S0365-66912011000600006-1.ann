@@ -1,0 +1,14 @@
+T1	EDAD 36 43	67 años
+T2	PROCEDIMIENTO 437 462	exploración oftalmológica
+T3	ENFERMEDAD 479 509	quemosis conjuntival bilateral
+T4	PROCEDIMIENTO 554 579	exploración oftalmológica
+T5	PROCEDIMIENTO 1020 1082	radiografía y la tomografía axial computarizada (TAC) de tórax
+T6	PROCEDIMIENTO 1069 1072	TAC
+T7	PROCEDIMIENTO 1106 1119	TAC abdominal
+T8	ENFERMEDAD 1189 1206	carcinoma adrenal
+T9	ENFERMEDAD 1212 1239	adenopatías locorregionales
+T10	ENFERMEDAD 1548 1556	quemosis
+T11	ENFERMEDAD 1615 1650	carcinoma de la corteza suprarrenal
+T12	PROCEDIMIENTO 1910 1937	TAC toraco-abdomino-pélvica
+T13	ENFERMEDAD 1948 1981	metástasis pulmonares bilaterales
+T14	ENFERMEDAD 2007 2041	recidiva local a nivel suprarrenal

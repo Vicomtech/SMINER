@@ -1,0 +1,26 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	64 años
+T3	ENFERMEDAD 311 329	neoplasia pulmonar
+T4	PROCEDIMIENTO 337 362	exploración oftalmológica
+T5	ENFERMEDAD 542 573	vitritis moderada en ambos ojos
+T6	ENFERMEDAD 704 713	papilitis
+T7	ENFERMEDAD 704 736	papilitis con vitritis bilateral
+T8	ENFERMEDAD 718 726	vitritis
+T9	PROCEDIMIENTO 828 848	radiografía de tórax
+T10	PROCEDIMIENTO 922 933	TAC craneal
+T11	PROCEDIMIENTO 1116 1138	angiofluoresceingrafía
+T12	ENFERMEDAD 1187 1197	vasculitis
+T13	ENFERMEDAD 1268 1291	neuropatía axonal en OI
+T14	PROCEDIMIENTO 1296 1315	electrorretinograma
+T15	PROCEDIMIENTO 1321 1350	resonancia magnética cerebral
+T16	PROCEDIMIENTO 1396 1416	marcadores tumorales
+T17	PROCEDIMIENTO 1636 1656	TAC tóraco-abdominal
+T18	ENFERMEDAD 1692 1732	hilio derecho, compatible con adenopatía
+T19	PROCEDIMIENTO 1870 1873	PET
+T20	ENFERMEDAD 1896 1906	adenopatía
+T21	ENFERMEDAD 2255 2286	carcinoma microcítico de pulmón
+T22	PROCEDIMIENTO 2340 2343	PET
+T23	ENFERMEDAD 2392 2423	carcinoma microcítico de pulmón
+T24	ENFERMEDAD 2468 2489	carcinoma microcítico
+T25	PROCEDIMIENTO 2546 2558	radioterapia
+T26	PROCEDIMIENTO 2823 2842	imagen funduscópica

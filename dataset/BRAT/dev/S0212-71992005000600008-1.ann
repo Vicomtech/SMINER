@@ -1,0 +1,24 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	71 años
+T3	ENFERMEDAD 678 689	adenopatías
+T4	PROCEDIMIENTO 1788 1817	PAAF del nódulo periumbilical
+T5	ENFERMEDAD 1874 1888	adenocarcinoma
+T6	ENFERMEDAD 1931 1945	tumor primario
+T7	PROCEDIMIENTO 1951 1971	Radiografía de tórax
+T8	PROCEDIMIENTO 2039 2058	ecografía abdominal
+T9	PROCEDIMIENTO 2154 2170	gammagrafía ósea
+T10	PROCEDIMIENTO 2250 2270	TAC tóraco-abdominal
+T11	ENFERMEDAD 2414 2458	lesiones líticas en el arco costal posterior
+T12	ENFERMEDAD 2460 2515	Metástasis líticas a nivel de columna dorsal y esternón
+T13	ENFERMEDAD 2524 2549	derrame pleural bilateral
+T14	ENFERMEDAD 2561 2587	lesiones focales hepáticas
+T15	ENFERMEDAD 2640 2651	hemangiomas
+T16	ENFERMEDAD 2653 2659	Lesión
+T17	ENFERMEDAD 2776 2783	adenoma
+T18	ENFERMEDAD 2785 2822	Lesión hipodensa en cola del páncreas
+T19	ENFERMEDAD 2866 2880	tumor primario
+T20	ENFERMEDAD 2882 2955	Implantes tumorales en partes blandas, una de ellas a nivel periumbilical
+T21	ENFERMEDAD 2972 3003	nódulo de la hermana María José
+T22	ENFERMEDAD 3043 3110	infiltración ósea metastásica en pelvis, sacro y vértebras lumbares
+T23	PROCEDIMIENTO 3139 3157	técnicas de imagen
+T24	ENFERMEDAD 3206 3220	carcinomatosis

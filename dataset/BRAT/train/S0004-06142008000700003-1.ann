@@ -1,0 +1,20 @@
+T1	SEXO 9 14	mujer
+T2	EDAD 18 25	74 años
+T3	ENFERMEDAD 267 283	prolapso uterino
+T4	ENFERMEDAD 403 428	absceso de cúpula vaginal
+T5	PROCEDIMIENTO 548 551	ECO
+T6	PROCEDIMIENTO 554 556	TC
+T7	ENFERMEDAD 557 582	absceso en cúpula vaginal
+T8	PROCEDIMIENTO 808 834	Rx aparato urinario simple
+T9	PROCEDIMIENTO 951 973	ecografía transvaginal
+T10	ENFERMEDAD 998 1014	litiasis vesical
+T11	ENFERMEDAD 1052 1086	infecciones de orina de repetición
+T12	PROCEDIMIENTO 1166 1176	Rx. simple
+T13	PROCEDIMIENTO 1195 1217	ecografía transvaginal
+T14	ENFERMEDAD 1222 1243	litiasis intravesical
+T15	ENFERMEDAD 1340 1367	cuerpo extraño intravesical
+T16	PROCEDIMIENTO 1437 1454	uretrocistoscopia
+T17	ENFERMEDAD 1560 1647	pelotón de gasas adherida a la pared vesical que no se moviliza por estar calcificada
+T18	PROCEDIMIENTO 1661 1671	TC pélvico
+T19	ENFERMEDAD 1775 1815	litiasis intravesical por cuerpo extraño
+T20	ENFERMEDAD 2131 2165	infecciones de orina de repetición

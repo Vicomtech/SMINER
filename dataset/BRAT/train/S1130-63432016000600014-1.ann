@@ -1,0 +1,16 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	84 años
+T3	ENFERMEDAD 47 77	diverticulosis colónica severa
+T4	ENFERMEDAD 79 112	aplastamientos vertebrales D8-D10
+T5	ENFERMEDAD 171 187	flúter auricular
+T6	ENFERMEDAD 678 706	patología pulmonar bilateral
+T7	PROCEDIMIENTO 723 768	tomografía axial computarizada (TAC) de tórax
+T8	PROCEDIMIENTO 755 758	TAC
+T9	ENFERMEDAD 859 908	granuloma calcificado en el lóbulo medio pulmonar
+T10	ENFERMEDAD 915 937	adenopatía subcarínica
+T11	ENFERMEDAD 974 1032	neumonía multi-lobular bilateral adquirida en la comunidad
+T12	PROCEDIMIENTO 1375 1392	prueba de Mantoux
+T13	PROCEDIMIENTO 1457 1460	TAC
+T14	ENFERMEDAD 1522 1545	adenopatía interlobular
+T15	PROCEDIMIENTO 2474 2494	radiografía de tórax
+T16	PROCEDIMIENTO 2873 2893	radiografía de tórax

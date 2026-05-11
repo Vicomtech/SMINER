@@ -1,0 +1,24 @@
+T1	EDAD 12 19	25 años
+T2	PROCEDIMIENTO 162 180	estudio ecográfico
+T3	ENFERMEDAD 534 550	tumor testicular
+T4	PROCEDIMIENTO 608 628	Ecografía testicular
+T5	ENFERMEDAD 733 758	tumor testicular primario
+T6	PROCEDIMIENTO 784 814	Tomografía axial computerizada
+T7	PROCEDIMIENTO 816 819	TAC
+T8	ENFERMEDAD 856 893	adenopatías retrocavas y paraaórticas
+T9	ENFERMEDAD 1115 1136	Carcinoma Embrionario
+T10	ENFERMEDAD 1172 1205	epidídimo con implantes en cordón
+T11	ENFERMEDAD 1244 1278	carcinoma embrionario de testículo
+T12	EDAD 1470 1476	4 años
+T13	PROCEDIMIENTO 1913 1933	Radiografía de tórax
+T14	PROCEDIMIENTO 1962 1982	Ecografía testicular
+T15	PROCEDIMIENTO 2074 2087	doppler color
+T16	ENFERMEDAD 2137 2191	Calcificación en vertiente anteroinferior de testículo
+T17	PROCEDIMIENTO 2193 2247	Tomografía Axial Computerizada toraco-abdomino-pélvico
+T18	ENFERMEDAD 2329 2340	adenopatías
+T19	ENFERMEDAD 2394 2421	tumor de células germinales
+T20	ENFERMEDAD 2530 2546	Seminoma clásico
+T21	PROCEDIMIENTO 2938 2968	Tomografía Axial Computerizada
+T22	ENFERMEDAD 2992 3018	adenopatía retroperitoneal
+T23	ENFERMEDAD 3147 3160	hidronefrosis
+T24	ENFERMEDAD 3449 3473	recidiva retroperitoneal

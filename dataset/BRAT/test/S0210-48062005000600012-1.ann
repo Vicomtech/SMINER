@@ -1,0 +1,8 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	68 años
+T3	PROCEDIMIENTO 577 586	Ecografía
+T4	PROCEDIMIENTO 589 613	Tomografía computarizada
+T5	PROCEDIMIENTO 615 617	TC
+T6	ENFERMEDAD 1073 1107	hematoma retroperitoneal izquierdo
+T7	PROCEDIMIENTO 1540 1559	ecografía abdominal
+T8	ENFERMEDAD 1795 1830	Pseudoquiste endotelial suprarrenal

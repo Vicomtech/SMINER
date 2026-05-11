@@ -1,0 +1,12 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	43 años
+T3	PROCEDIMIENTO 101 104	ECG
+T4	ENFERMEDAD 218 237	IAM inferoposterior
+T5	PROCEDIMIENTO 321 324	ECG
+T6	ENFERMEDAD 590 603	IAM posterior
+T7	PROCEDIMIENTO 647 650	ECG
+T8	PROCEDIMIENTO 829 832	ECG
+T9	ENFERMEDAD 918 921	SRP
+T10	PROCEDIMIENTO 999 1013	ecocardiograma
+T11	PROCEDIMIENTO 1060 1083	arteriografía coronaria
+T12	ENFERMEDAD 1107 1237	estenosis del 90% en el tercio medio de la arteria coronaria derecha, y de un 60% en la porción proximal de la arteria circunfleja

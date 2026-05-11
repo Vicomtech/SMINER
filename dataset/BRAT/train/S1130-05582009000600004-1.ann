@@ -1,0 +1,9 @@
+T1	SEXO 116 124	femenino
+T2	EDAD 128 135	15 años
+T3	ENFERMEDAD 160 176	asimetría facial
+T4	PROCEDIMIENTO 1016 1038	radiografía panorámica
+T5	PROCEDIMIENTO 1107 1136	radiografía lateral de cráneo
+T6	PROCEDIMIENTO 1182 1205	teleradiografía frontal
+T7	PROCEDIMIENTO 1341 1359	escintigrafía ósea
+T8	ENFERMEDAD 1379 1399	hiperplasia condilar
+T9	ENFERMEDAD 1447 1480	hipertrofia maseterina unilateral

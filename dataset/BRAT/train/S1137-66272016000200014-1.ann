@@ -1,0 +1,21 @@
+T1	SEXO 9 14	varón
+T2	EDAD 18 25	11 años
+T3	ENFERMEDAD 189 218	malformación de Arnold-Chiari
+T4	ENFERMEDAD 220 232	hidrocefalia
+T5	ENFERMEDAD 220 272	hidrocefalia asociada a malformación de Dandy Walker
+T6	ENFERMEDAD 244 272	malformación de Dandy Walker
+T7	ENFERMEDAD 473 493	hiperlordosis lumbar
+T8	PROCEDIMIENTO 754 772	radiografía simple
+T9	ENFERMEDAD 791 801	osteopenia
+T10	PROCEDIMIENTO 817 820	TAC
+T11	PROCEDIMIENTO 911 952	artrocentesis bajo control de radioscopia
+T12	PROCEDIMIENTO 984 1029	se obtuvo ninguna muestra de líquido sinovial
+T13	PROCEDIMIENTO 1061 1072	artrografía
+T14	ENFERMEDAD 1107 1125	condrolisis severa
+T15	PROCEDIMIENTO 1303 1376	infiltración de la cadera con ácido hialurónico bajo control radioscópico
+T16	ENFERMEDAD 1608 1683	cabeza femoral en bloque con la pelvis, valorándose como anquilosis fibrosa
+T17	ENFERMEDAD 2462 2478	osteopenia local
+T18	PROCEDIMIENTO 2700 2703	RNM
+T19	ENFERMEDAD 2725 2811	estrechamiento articular con lesiones subcondrales en la cabeza femoral y el acetábulo
+T20	ENFERMEDAD 2887 2930	proceso destructivo del cartílago articular
+T21	PROCEDIMIENTO 2961 2964	RNM

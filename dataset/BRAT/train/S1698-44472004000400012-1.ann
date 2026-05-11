@@ -1,0 +1,17 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	54 años
+T3	ENFERMEDAD 115 156	tercer molar inferior derecho erupcionado
+T4	ENFERMEDAD 295 335	tercer molar mandibular derecho, cariado
+T5	ENFERMEDAD 396 420	adenomegalias cervicales
+T6	PROCEDIMIENTO 565 582	ortopantomografía
+T7	PROCEDIMIENTO 1061 1083	estudio de coagulación
+T8	ENFERMEDAD 1204 1263	metástasis mandibular por hepatocarcinoma bien diferenciado
+T9	ENFERMEDAD 1814 1831	cirrosis hepática
+T10	ENFERMEDAD 1870 1945	hepatocarcinoma multicéntrico con afectación de los segmentos II, III, y IV
+T11	PROCEDIMIENTO 2092 2128	gammagrafía ósea con tecnecio 99-MDP
+T12	PROCEDIMIENTO 2131 2191	tomografía computarizada de cráneo, pulmón, abdomen y pelvis
+T13	ENFERMEDAD 2223 2233	metástasis
+T14	PROCEDIMIENTO 2483 2499	gammagrafía ósea
+T15	PROCEDIMIENTO 2502 2522	resonancia magnética
+T16	ENFERMEDAD 2550 2645	metástasis que afectaban al occipital izquierdo, cuerpo esternal, pelvis, y múltiples vértebras
+T17	ENFERMEDAD 2707 2727	lesiones vertebrales

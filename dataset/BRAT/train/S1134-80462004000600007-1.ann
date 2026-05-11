@@ -1,0 +1,15 @@
+T1	EDAD 12 19	19 años
+T2	PROCEDIMIENTO 216 236	radiografía de tórax
+T3	ENFERMEDAD 326 453	linfoma de Hodgkin tipo esclerosis nodular, estadio III-IV por afectación adenopática infradiafragmática y hepatoesplenomegalia
+T4	PROCEDIMIENTO 546 575	radioterapia sobre mediastino
+T5	ENFERMEDAD 613 662	enfermedad en mediastino y en parénquima pulmonar
+T6	ENFERMEDAD 673 693	hepatoesplenomegalia
+T7	PROCEDIMIENTO 1631 1661	EKG continuo en derivación DII
+T8	PROCEDIMIENTO 1666 1680	pulsioximetría
+T9	PROCEDIMIENTO 2098 2134	control radiológico antero-posterior
+T10	PROCEDIMIENTO 2443 2463	radiografía de tórax
+T11	ENFERMEDAD 2476 2499	derrame pleural derecho
+T12	ENFERMEDAD 2530 2582	catéter fuera de aurícula derecha en cavidad pleural
+T13	ENFERMEDAD 2605 2656	extravasación de sustancia quimioterápica en pleura
+T14	PROCEDIMIENTO 2817 2834	serie radiológica
+T15	ENFERMEDAD 2882 2946	punta del catéter venoso hasta quedar localizado a nivel pleural

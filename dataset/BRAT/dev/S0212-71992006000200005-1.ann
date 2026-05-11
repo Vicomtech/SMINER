@@ -1,0 +1,12 @@
+T1	SEXO 26 31	varón
+T2	EDAD 35 42	29 años
+T3	PROCEDIMIENTO 1029 1054	test de difusión pulmonar
+T4	PROCEDIMIENTO 1177 1204	radiografía simple de tórax
+T5	PROCEDIMIENTO 1267 1278	TC torácica
+T6	ENFERMEDAD 1305 1334	lesiones quísticas pulmonares
+T7	ENFERMEDAD 1481 1525	lesión lítica a nivel del cuarto arco costal
+T8	ENFERMEDAD 2323 2327	HPCL
+T9	PROCEDIMIENTO 2410 2421	TC torácico
+T10	ENFERMEDAD 2512 2530	lesiones quísticas
+T11	ENFERMEDAD 2754 2765	lesión ósea
+T12	PROCEDIMIENTO 2782 2784	TC

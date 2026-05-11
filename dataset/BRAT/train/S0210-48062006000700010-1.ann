@@ -1,0 +1,12 @@
+T1	SEXO 9 18	masculino
+T2	EDAD 22 29	56 años
+T3	EDAD 22 24	56
+T4	ENFERMEDAD 123 141	colecistitis aguda
+T5	ENFERMEDAD 292 299	bilioma
+T6	PROCEDIMIENTO 373 426	derivación biliar mediante colangiografia endoscopica
+T7	ENFERMEDAD 477 495	pancreatitis aguda
+T8	ENFERMEDAD 519 545	colección peri-pancreática
+T9	ENFERMEDAD 684 709	colección retroperitoneal
+T10	PROCEDIMIENTO 838 878	tomografía computada de abdomen y pelvis
+T11	ENFERMEDAD 1090 1135	absceso parietocólico derecho extraperitoneal
+T12	PROCEDIMIENTO 1147 1175	drenaje mediante lumboscopia

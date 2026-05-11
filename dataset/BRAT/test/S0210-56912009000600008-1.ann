@@ -1,0 +1,11 @@
+T1	SEXO 24 29	varón
+T2	EDAD 33 40	45 años
+T3	PROCEDIMIENTO 242 272	ecocardiografía transesofágica
+T4	ENFERMEDAD 936 972	obstruccion de la vía aérea superior
+T5	ENFERMEDAD 1024 1042	estenosis traqueal
+T6	PROCEDIMIENTO 1064 1102	tomografía computarizada (TC) cervical
+T7	PROCEDIMIENTO 1090 1092	TC
+T8	ENFERMEDAD 1115 1153	estenosis traqueal en extremo proximal
+T9	ENFERMEDAD 1204 1225	fibrosis peritraqueal
+T10	PROCEDIMIENTO 1261 1280	broncoscopia rígida
+T11	ENFERMEDAD 1394 1400	lesión

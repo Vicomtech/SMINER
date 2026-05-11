@@ -1,0 +1,16 @@
+T1	EDAD 12 19	56 años
+T2	ENFERMEDAD 41 64	cáncer de borde lingual
+T3	PROCEDIMIENTO 246 284	radioterapia conformada tridimensional
+T4	PROCEDIMIENTO 461 463	TC
+T5	PROCEDIMIENTO 465 485	Estudio de extensión
+T6	ENFERMEDAD 517 526	carcinoma
+T7	ENFERMEDAD 565 572	Tumores
+T8	ENFERMEDAD 612 659	infiltración del músculo esternocleidomastoideo
+T9	PROCEDIMIENTO 742 754	RNM cervical
+T10	ENFERMEDAD 932 944	masa tumoral
+T11	PROCEDIMIENTO 1362 1414	simulación terapéutica cortes (5mm) de TC helicoidal
+T12	ENFERMEDAD 1446 1524	metástasis de carcinoma escamoso pobremente diferenciado en 4 de 7 de ganglios
+T13	ENFERMEDAD 1546 1574	infiltración extraganglionar
+T14	PROCEDIMIENTO 1906 1917	TC cervical
+T15	ENFERMEDAD 2030 2054	fibrosis tejidos blandos
+T16	ENFERMEDAD 2101 2107	Cáncer

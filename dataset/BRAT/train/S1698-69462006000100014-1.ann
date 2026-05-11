@@ -1,0 +1,17 @@
+T1	SEXO 41 46	varón
+T2	EDAD 50 57	49 años
+T3	ENFERMEDAD 96 117	tercer molar incluido
+T4	ENFERMEDAD 428 443	cáncer de colon
+T5	ENFERMEDAD 908 926	Carcinoma Escamoso
+T6	PROCEDIMIENTO 979 1046	estudio de extensión clínico-radiológico a nivel de cabeza y cuello
+T7	ENFERMEDAD 1070 1169	lesión neoformativa destructiva en la tomografía computerizada afectando a cuerpo y rama mandibular
+T8	PROCEDIMIENTO 1108 1169	tomografía computerizada afectando a cuerpo y rama mandibular
+T9	ENFERMEDAD 1182 1204	adenopatías cervicales
+T10	ENFERMEDAD 1512 1514	M0
+T11	PROCEDIMIENTO 1574 1643	tratamiento radioterápico mediante técnica isocéntrica de tres campos
+T12	ENFERMEDAD 1986 2019	Carcinoma Escamoso Queratinizante
+T13	ENFERMEDAD 2049 2095	ganglios extirpados con invasión extracapsular
+T14	PROCEDIMIENTO 2226 2237	TC cervical
+T15	ENFERMEDAD 2255 2303	tumoraciones cervicales compatibles con recidiva
+T16	ENFERMEDAD 2333 2356	adenopatías bilaterales
+T17	ENFERMEDAD 2690 2719	recidiva masiva loco-regional

@@ -1,0 +1,14 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	32 años
+T3	PROCEDIMIENTO 196 215	estudio radiológico
+T4	ENFERMEDAD 223 259	lesiones óseas líticas generalizadas
+T5	PROCEDIMIENTO 261 283	TAC torácico abdominal
+T6	PROCEDIMIENTO 360 371	enema opaco
+T7	PROCEDIMIENTO 373 417	ecografía abdominal, testicular y prostática
+T8	ENFERMEDAD 627 636	neoplasia
+T9	ENFERMEDAD 1451 1499	metástasis ósea de Carcinoma Medular de Tiroides
+T10	PROCEDIMIENTO 1826 1908	ecográficamente un pequeño nódulo tiroideo sólido, con calcio, en lóbulo izquierdo
+T11	ENFERMEDAD 1989 2007	patología tiroidea
+T12	PROCEDIMIENTO 2123 2171	radioterapia paliativa a la columna dorso lumbar
+T13	ENFERMEDAD 2340 2363	metástasis a nivel óseo
+T14	ENFERMEDAD 2379 2398	metástasis pulmonar

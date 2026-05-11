@@ -1,0 +1,13 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	56 años
+T3	ENFERMEDAD 48 68	MNO primario del ojo
+T4	ENFERMEDAD 112 121	proptosis
+T5	ENFERMEDAD 278 296	diplopía binocular
+T6	PROCEDIMIENTO 567 584	pruebas de imagen
+T7	ENFERMEDAD 603 609	lesión
+T8	ENFERMEDAD 625 639	MNO intraconal
+T9	PROCEDIMIENTO 743 763	resonancia magnética
+T10	PROCEDIMIENTO 765 767	RM
+T11	ENFERMEDAD 843 877	escotoma periférico inferior en OD
+T12	ENFERMEDAD 1385 1394	proptosis
+T13	ENFERMEDAD 1439 1457	diplopía binocular

@@ -1,0 +1,16 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	74 años
+T3	PROCEDIMIENTO 193 212	ecografía abdominal
+T4	ENFERMEDAD 274 303	lesiones ocupantes de espacio
+T5	ENFERMEDAD 379 427	bazo homogéneo discretamente aumentado de tamaño
+T6	PROCEDIMIENTO 455 470	estudio doppler
+T7	PROCEDIMIENTO 608 615	angioTC
+T8	ENFERMEDAD 656 702	circulación colateral y un shunt espleno-renal
+T9	PROCEDIMIENTO 786 813	radiología intervencionista
+T10	PROCEDIMIENTO 831 876	embolización parcial del shunt con microcoils
+T11	PROCEDIMIENTO 962 998	ecografía abdominal postembolización
+T12	ENFERMEDAD 1055 1092	flujo hepatófugo en la vena esplénica
+T13	ENFERMEDAD 1113 1148	circulación colateral periesplénica
+T14	PROCEDIMIENTO 1158 1170	embolización
+T15	PROCEDIMIENTO 1297 1319	embolización del shunt
+T16	PROCEDIMIENTO 1513 1525	embolización

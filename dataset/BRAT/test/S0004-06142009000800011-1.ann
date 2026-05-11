@@ -1,0 +1,10 @@
+T1	SEXO 4 9	mujer
+T2	EDAD 13 20	56 años
+T3	EDAD 13 15	56
+T4	PROCEDIMIENTO 149 168	ecografía abdominal
+T5	PROCEDIMIENTO 278 298	tomografía computada
+T6	PROCEDIMIENTO 388 427	administración del contraste endovenoso
+T7	ENFERMEDAD 600 656	tumor mesenquimático benigno o de bajo potencial maligno
+T8	PROCEDIMIENTO 933 990	pneumoperitoneo se realizo con aguja de Veress a 1 2 mmHg
+T9	PROCEDIMIENTO 1186 1211	abrir la fascia de Gerota
+T10	ENFERMEDAD 1945 1991	leiomiosarcoma de muy bajo grado de malignidad

@@ -1,0 +1,11 @@
+T1	SEXO 0 4	Niña
+T2	EDAD 8 18	siete años
+T3	ENFERMEDAD 118 155	adenopatías dolorosas submandibulares
+T4	ENFERMEDAD 551 602	conglomerado submandibular izquierdo de adenopatías
+T5	ENFERMEDAD 676 687	adenopatías
+T6	PROCEDIMIENTO 1007 1027	radiografía de tórax
+T7	PROCEDIMIENTO 1033 1052	ecografía abdominal
+T8	ENFERMEDAD 1446 1456	adenopatía
+T9	ENFERMEDAD 1575 1614	linfadenitis granulomatosa necrotizante
+T10	SEXO 1876 1877	M
+T11	ENFERMEDAD 2429 2447	proceso infeccioso

@@ -1,0 +1,15 @@
+T1	EDAD 12 19	57 años
+T2	ENFERMEDAD 161 179	adenoma prostático
+T3	PROCEDIMIENTO 477 508	ecografía abdominal trancutánea
+T4	PROCEDIMIENTO 539 551	TC abdominal
+T5	PROCEDIMIENTO 614 662	colangiopancreatografía por resonancia magnética
+T6	PROCEDIMIENTO 664 668	CPRM
+T7	PROCEDIMIENTO 1033 1079	colangiopancreatografía retrógrada endoscópica
+T8	PROCEDIMIENTO 1081 1085	CPRE
+T9	PROCEDIMIENTO 1207 1225	imagen endoscópica
+T10	PROCEDIMIENTO 1388 1446	introducción del contraste para la colangiopancreatografía
+T11	PROCEDIMIENTO 1560 1578	imagen endoscópica
+T12	PROCEDIMIENTO 1629 1643	colangiografía
+T13	PROCEDIMIENTO 1685 1707	inyección de contraste
+T14	PROCEDIMIENTO 1774 1786	radiografías
+T15	ENFERMEDAD 1817 1829	coledococele

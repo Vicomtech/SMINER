@@ -1,0 +1,20 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	63 años
+T3	ENFERMEDAD 73 122	lesión nodular a nivel del cuadrante dorso-lumbar
+T4	ENFERMEDAD 371 384	hepatomegalia
+T5	ENFERMEDAD 394 445	dorso-lumbar derecho se observaba la lesión nodular
+T6	PROCEDIMIENTO 698 718	radiografía de tórax
+T7	ENFERMEDAD 738 760	elevación de diafragma
+T8	ENFERMEDAD 777 795	elongación aórtica
+T9	ENFERMEDAD 853 923	piel con diagnostico anatomopatológico de metástasis de adenocarcinoma
+T10	PROCEDIMIENTO 961 988	TAC toraco-abdomino-pélvica
+T11	ENFERMEDAD 1006 1048	engrosamiento de la unión esófago-gástrica
+T12	ENFERMEDAD 1054 1086	adenopatías gástricas izquierdas
+T13	ENFERMEDAD 1117 1135	lesiones hepáticas
+T14	ENFERMEDAD 1150 1160	metástasis
+T15	ENFERMEDAD 1189 1195	lesión
+T16	ENFERMEDAD 1211 1231	neoplasia de cardias
+T17	ENFERMEDAD 1264 1278	adenocarcinoma
+T18	ENFERMEDAD 1303 1338	adenocarcinoma gástrico metastático
+T19	ENFERMEDAD 1569 1574	tumor
+T20	ENFERMEDAD 1655 1681	tumores del tubo digestivo

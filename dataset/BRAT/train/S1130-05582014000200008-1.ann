@@ -1,0 +1,26 @@
+T1	EDAD 12 19	86 años
+T2	ENFERMEDAD 574 580	lesión
+T3	PROCEDIMIENTO 734 758	tomografía computarizada
+T4	PROCEDIMIENTO 760 762	TC
+T5	ENFERMEDAD 810 816	lesión
+T6	ENFERMEDAD 1044 1071	perforación de tablas óseas
+T7	ENFERMEDAD 1167 1173	lesión
+T8	ENFERMEDAD 1228 1244	cavidad quística
+T9	ENFERMEDAD 1450 1456	lesión
+T10	ENFERMEDAD 1462 1496	tumor odontogénico queratoquístico
+T11	PROCEDIMIENTO 1791 1793	TC
+T12	ENFERMEDAD 1953 1959	lesión
+T13	ENFERMEDAD 2020 2077	destrucción de tablas óseas tanto vestibular como lingual
+T14	PROCEDIMIENTO 2199 2212	radiofráficos
+T15	ENFERMEDAD 2244 2250	lesión
+T16	ENFERMEDAD 2339 2351	defecto óseo
+T17	ENFERMEDAD 2756 2780	proliferación neoplásica
+T18	ENFERMEDAD 2795 2841	patrón infiltrativo hacia el tejido conjuntivo
+T19	ENFERMEDAD 3108 3175	carcinoma de células escamosas intraóseo moderadamente diferenciado
+T20	PROCEDIMIENTO 3214 3237	exámenes imagenológicos
+T21	PROCEDIMIENTO 3250 3270	radiografía de tórax
+T22	PROCEDIMIENTO 3272 3285	escáner total
+T23	PROCEDIMIENTO 3288 3306	escintigrafía ósea
+T24	ENFERMEDAD 3334 3344	metástasis
+T25	ENFERMEDAD 3358 3375	tumores primarios
+T26	ENFERMEDAD 3454 3462	neumonía

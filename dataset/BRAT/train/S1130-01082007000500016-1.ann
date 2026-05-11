@@ -1,0 +1,12 @@
+T1	EDAD 33 40	72 años
+T2	PROCEDIMIENTO 1028 1048	marcadores tumorales
+T3	PROCEDIMIENTO 1095 1114	ecografía abdominal
+T4	ENFERMEDAD 1133 1178	lesión ocupante de espacio en lóbulo hepático
+T5	PROCEDIMIENTO 1272 1334	tomografía computadorizada (TC) abdómino-pélvica con contraste
+T6	ENFERMEDAD 1457 1473	absceso hepático
+T7	PROCEDIMIENTO 1858 1892	implantación de drenaje percutáneo
+T8	PROCEDIMIENTO 1977 1996	control radiológico
+T9	ENFERMEDAD 2129 2176	lesión exofítica próxima a la válvula ileocecal
+T10	ENFERMEDAD 2260 2283	adenocarcinoma de ciego
+T11	PROCEDIMIENTO 2288 2308	estudio de extensión
+T12	ENFERMEDAD 2353 2378	lesiones a nivel hepático

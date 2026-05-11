@@ -1,0 +1,11 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	24 años
+T3	ENFERMEDAD 612 627	flemón dentario
+T4	ENFERMEDAD 1211 1255	formación tumoral en región maxilar inferior
+T5	ENFERMEDAD 1592 1621	adenomegalias submandibulares
+T6	PROCEDIMIENTO 1772 1783	Rx de tórax
+T7	SEXO 1881 1882	M
+T8	PROCEDIMIENTO 2428 2447	ecografía abdominal
+T9	ENFERMEDAD 2460 2474	esplenomegalia
+T10	ENFERMEDAD 3254 3284	LB primario de la cavidad oral
+T11	ENFERMEDAD 3787 3805	lesión de la encía

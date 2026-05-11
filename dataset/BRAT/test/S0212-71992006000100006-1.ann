@@ -1,0 +1,14 @@
+T1	SEXO 9 14	varón
+T2	EDAD 18 25	18 años
+T3	ENFERMEDAD 1052 1108	rash maculoso y eritematoso que afecta a tronco y cuello
+T4	ENFERMEDAD 1123 1162	adenopatías látero-cervicales, axilares
+T5	PROCEDIMIENTO 1711 1731	radiografía de tórax
+T6	ENFERMEDAD 1934 1943	sinusitis
+T7	ENFERMEDAD 1946 1956	meningitis
+T8	PROCEDIMIENTO 2096 2137	estudio radiográfico de senos paranasales
+T9	ENFERMEDAD 2186 2195	sinusitis
+T10	ENFERMEDAD 2264 2291	trombosis de seno cavernoso
+T11	ENFERMEDAD 2294 2305	encefalitis
+T12	PROCEDIMIENTO 2332 2343	TAC craneal
+T13	ENFERMEDAD 2428 2445	sinusopatía aguda
+T14	ENFERMEDAD 2485 2505	sinusitis esfenoidal

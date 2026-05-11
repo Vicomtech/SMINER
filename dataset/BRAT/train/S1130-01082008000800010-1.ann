@@ -1,0 +1,9 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	36 años
+T3	PROCEDIMIENTO 292 316	colonoscopia hasta ciego
+T4	PROCEDIMIENTO 340 368	tránsito intestinal baritado
+T5	PROCEDIMIENTO 412 431	ecografía abdominal
+T6	PROCEDIMIENTO 646 649	TAC
+T7	ENFERMEDAD 680 686	lesión
+T8	ENFERMEDAD 1090 1096	lesión
+T9	ENFERMEDAD 1294 1330	carcinoma de células renales papilar

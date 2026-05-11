@@ -1,0 +1,13 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	80 años
+T3	PROCEDIMIENTO 148 166	técnicas de imagen
+T4	ENFERMEDAD 436 442	lesión
+T5	ENFERMEDAD 949 958	neoplasia
+T6	ENFERMEDAD 1168 1189	osteo y condrosarcoma
+T7	ENFERMEDAD 1655 1692	tumor contactaba con la cápsula renal
+T8	ENFERMEDAD 1711 1787	invadiendo estructuras vasculares del hilio y el tejido adiposo de la pelvis
+T9	ENFERMEDAD 1900 1927	carcinoma de células claras
+T10	ENFERMEDAD 1965 1974	neoplasia
+T11	ENFERMEDAD 2191 2219	carcinoma sarcomatoide renal
+T12	ENFERMEDAD 2283 2304	osteo y condrosarcoma
+T13	ENFERMEDAD 2354 2431	carcinoma con patrón de células claras y de áreas con diferenciación escamosa

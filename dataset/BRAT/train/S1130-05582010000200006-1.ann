@@ -1,0 +1,12 @@
+T1	SEXO 18 26	femenino
+T2	EDAD 31 38	19 años
+T3	ENFERMEDAD 337 358	leve asimetría facial
+T4	ENFERMEDAD 778 808	quiste mandibular odontogénico
+T5	ENFERMEDAD 811 829	tumor odontogénico
+T6	PROCEDIMIENTO 842 863	estudio imagenológico
+T7	PROCEDIMIENTO 885 907	radiografía panorámica
+T8	ENFERMEDAD 1076 1097	tercer molar incluido
+T9	ENFERMEDAD 1237 1243	lesión
+T10	ENFERMEDAD 1322 1373	ameloblastoma uniquístico de crecimiento intramural
+T11	PROCEDIMIENTO 1417 1449	seguimiento clínico-radiográfico
+T12	ENFERMEDAD 1581 1610	lesión quística ameloblástica

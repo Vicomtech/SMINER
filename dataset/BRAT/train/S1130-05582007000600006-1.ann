@@ -1,0 +1,14 @@
+T1	SEXO 17 22	varón
+T2	EDAD 26 33	30 años
+T3	PROCEDIMIENTO 572 584	auscultación
+T4	PROCEDIMIENTO 611 654	punción guiada por tomografía computerizada
+T5	PROCEDIMIENTO 630 654	tomografía computerizada
+T6	PROCEDIMIENTO 656 658	TC
+T7	PROCEDIMIENTO 785 809	estudio serológico viral
+T8	PROCEDIMIENTO 817 845	TC con contraste intravenoso
+T9	ENFERMEDAD 1082 1092	adenopatía
+T10	ENFERMEDAD 1248 1263	tumor neurógeno
+T11	ENFERMEDAD 1266 1283	tumor mesenquimal
+T12	PROCEDIMIENTO 2465 2491	TC toraco-abdomino-pélvico
+T13	ENFERMEDAD 2656 2691	hiperplasia angiofolicular linfoide
+T14	ENFERMEDAD 2694 2744	Enfermedad de Castleman, variante hialino-vascular

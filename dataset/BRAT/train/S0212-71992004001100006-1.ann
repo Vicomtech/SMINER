@@ -1,0 +1,30 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	68 años
+T3	ENFERMEDAD 372 390	arteritis temporal
+T4	PROCEDIMIENTO 526 547	examen oftalmoscópico
+T5	ENFERMEDAD 567 592	hipertensión intracraneal
+T6	PROCEDIMIENTO 605 617	RMN cerebral
+T7	ENFERMEDAD 1420 1443	edema en ambos párpados
+T8	ENFERMEDAD 1446 1462	ptosis palpebral
+T9	ENFERMEDAD 1487 1498	adenopatías
+T10	ENFERMEDAD 1882 1897	edema de papila
+T11	PROCEDIMIENTO 2569 2589	marcadores tumorales
+T12	PROCEDIMIENTO 2638 2649	TAC craneal
+T13	ENFERMEDAD 2701 2713	hiperostosis
+T14	PROCEDIMIENTO 3020 3031	estudio EEG
+T15	PROCEDIMIENTO 3174 3185	RM cerebral
+T16	ENFERMEDAD 3194 3231	hiperostosis difusa de calota craneal
+T17	PROCEDIMIENTO 3314 3324	mamografía
+T18	PROCEDIMIENTO 3343 3365	serie ósea metastásica
+T19	ENFERMEDAD 3377 3404	osteosclerosis generalizada
+T20	PROCEDIMIENTO 3409 3421	rastreo óseo
+T21	ENFERMEDAD 3513 3525	hiperostosis
+T22	PROCEDIMIENTO 3621 3648	TAC toraco-abdómino-pélvica
+T23	ENFERMEDAD 3701 3716	paquimeningitis
+T24	ENFERMEDAD 3721 3744	hiperostosis secundaria
+T25	ENFERMEDAD 3857 3872	cáncer primario
+T26	ENFERMEDAD 3972 3995	calota con hiperostosis
+T27	ENFERMEDAD 3997 4075	médula ósea y duramadre con amplia infiltración por adenocarcinoma metastático
+T28	ENFERMEDAD 4137 4151	tumor primario
+T29	ENFERMEDAD 4294 4307	tumor mamario
+T30	PROCEDIMIENTO 4372 4399	TAC toraco-abdomino-pélvico

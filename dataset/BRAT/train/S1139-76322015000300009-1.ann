@@ -1,0 +1,14 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 26	tres años y medio
+T3	ENFERMEDAD 37 130	daño neurológico grave secundario a accidente cerebrovascular agudo (ACV) isquémico perinatal
+T4	ENFERMEDAD 106 109	ACV
+T5	SEXO 244 248	niño
+T6	PROCEDIMIENTO 518 555	radiografía normal de manos y muñecas
+T7	ENFERMEDAD 618 646	problema óseo en las muñecas
+T8	ENFERMEDAD 747 781	no tiene los huesos de las muñecas
+T9	ENFERMEDAD 1108 1157	hemiplejia izquierda derivada de su ACV perinatal
+T10	PROCEDIMIENTO 1841 1852	radiografía
+T11	ENFERMEDAD 1869 1897	ausencia bilateral del carpo
+T12	PROCEDIMIENTO 1903 1914	radiografía
+T13	ENFERMEDAD 1966 1985	osteólisis carpiana
+T14	ENFERMEDAD 1988 2022	lesiones en el escafoides tarsiano

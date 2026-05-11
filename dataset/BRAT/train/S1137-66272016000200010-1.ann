@@ -1,0 +1,8 @@
+T1	SEXO 26 31	varón
+T2	EDAD 35 42	68 años
+T3	ENFERMEDAD 409 441	lesión ulcerada a nivel de ciego
+T4	ENFERMEDAD 493 510	neoplasia maligna
+T5	PROCEDIMIENTO 683 686	TAC
+T6	PROCEDIMIENTO 810 830	marcadores tumorales
+T7	PROCEDIMIENTO 1178 1202	tinción de Ziehl Nielsen
+T8	PROCEDIMIENTO 1396 1416	radiografía de tórax

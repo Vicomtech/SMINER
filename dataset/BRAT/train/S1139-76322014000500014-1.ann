@@ -1,0 +1,11 @@
+T1	SEXO 0 4	Niño
+T2	EDAD 8 18	cinco años
+T3	ENFERMEDAD 82 122	deformidad craneal frontoparietotemporal
+T4	ENFERMEDAD 505 517	macrocefalia
+T5	ENFERMEDAD 617 627	QA frontal
+T6	PROCEDIMIENTO 707 728	ecografías prenatales
+T7	PROCEDIMIENTO 1020 1030	TC craneal
+T8	ENFERMEDAD 1046 1096	QA de gran tamaño en la fosa craneal media derecha
+T9	PROCEDIMIENTO 1202 1212	RM craneal
+T10	PROCEDIMIENTO 1361 1384	contraste con gadolinio
+T11	PROCEDIMIENTO 1419 1532	se monitorizan las presiones intracraneales con un sensor epidural neumático, mediante trépano frontal precoronal

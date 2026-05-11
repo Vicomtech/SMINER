@@ -1,0 +1,13 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	27 años
+T3	EDAD 9 13	27 a
+T4	ENFERMEDAD 184 212	traumatismo craneoencefálico
+T5	ENFERMEDAD 495 522	hemiplejía derecha proximal
+T6	PROCEDIMIENTO 686 696	TC craneal
+T7	PROCEDIMIENTO 703 733	ecografía-Doppler extracraneal
+T8	PROCEDIMIENTO 789 851	resonancia magnética nuclear (RMN) craneal de columna cervical
+T9	PROCEDIMIENTO 858 934	angiorresonancia (angio-RMN) de troncos supraaórticos y vasos intracraneales
+T10	ENFERMEDAD 963 1032	infarto agudo en el territorio de la arteria cerebral media izquierda
+T11	ENFERMEDAD 1133 1183	disminución difusa del calibre de la ACI izquierda
+T12	ENFERMEDAD 1188 1270	estenosis grave del segmento supraclinoideo C6-C7, secundaria a disección arterial
+T13	PROCEDIMIENTO 1366 1375	ecografía

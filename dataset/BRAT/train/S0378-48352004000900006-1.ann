@@ -1,0 +1,18 @@
+T1	SEXO 16 21	mujer
+T2	EDAD 25 32	79 años
+T3	PROCEDIMIENTO 437 471	estudio mamográfico de ambas mamas
+T4	PROCEDIMIENTO 551 569	estudio ecográfico
+T5	ENFERMEDAD 777 783	lesión
+T6	ENFERMEDAD 813 870	neoformación infiltrativa maligna de carácter fusocelular
+T7	ENFERMEDAD 933 985	neoplasias malignas de células fusiformes de la mama
+T8	ENFERMEDAD 1043 1088	carcinomas metaplásicos de células fusiformes
+T9	ENFERMEDAD 1091 1099	sarcomas
+T10	ENFERMEDAD 1152 1158	lesión
+T11	ENFERMEDAD 1459 1468	neoplasia
+T12	ENFERMEDAD 1494 1543	infiltración de la piel y del músculo esquelético
+T13	ENFERMEDAD 1576 1612	proliferación neoplásica infiltrante
+T14	ENFERMEDAD 1887 1922	epitelio ductolobulillar neoplásico
+T15	ENFERMEDAD 1946 1952	lesión
+T16	ENFERMEDAD 2054 2059	tumor
+T17	ENFERMEDAD 2493 2536	carcinoma metaplásico de células fusiformes
+T18	ENFERMEDAD 2572 2577	tumor

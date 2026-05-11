@@ -1,0 +1,21 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	62 años
+T3	ENFERMEDAD 194 207	conjuntivitis
+T4	ENFERMEDAD 412 431	esteatosis hepática
+T5	ENFERMEDAD 536 557	pielonefritis crónica
+T6	PROCEDIMIENTO 964 976	fluoresceína
+T7	ENFERMEDAD 1133 1146	edema corneal
+T8	ENFERMEDAD 1214 1222	lesiones
+T9	PROCEDIMIENTO 1242 1253	gonioscopia
+T10	ENFERMEDAD 1859 1877	edema corneal leve
+T11	ENFERMEDAD 1879 1898	queratitis punctata
+T12	ENFERMEDAD 2012 2025	edema corneal
+T13	ENFERMEDAD 2074 2100	fístula carótido-cavernosa
+T14	ENFERMEDAD 2106 2133	síndrome del ápex orbitario
+T15	PROCEDIMIENTO 2158 2188	tomografía axial computarizada
+T16	PROCEDIMIENTO 2190 2193	TAC
+T17	PROCEDIMIENTO 2658 2661	TAC
+T18	ENFERMEDAD 2681 2713	enfermedad orbitaria y/o craneal
+T19	ENFERMEDAD 2744 2761	úlcera periférica
+T20	ENFERMEDAD 3126 3150	lesión corneal cicatrizó
+T21	ENFERMEDAD 3170 3177	leucoma

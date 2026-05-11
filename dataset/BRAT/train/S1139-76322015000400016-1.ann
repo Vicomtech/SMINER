@@ -1,0 +1,15 @@
+T1	SEXO 9 14	varón
+T2	EDAD 18 24	un mes
+T3	ENFERMEDAD 885 907	obstrucción intestinal
+T4	PROCEDIMIENTO 924 946	radiografía de abdomen
+T5	PROCEDIMIENTO 1126 1167	ecografía muestra a nivel centroabdominal
+T6	ENFERMEDAD 1238 1299	lesión focal ocupante de espacio de características quísticas
+T7	PROCEDIMIENTO 1322 1335	Doppler color
+T8	PROCEDIMIENTO 1467 1503	resonancia magnética (RM) de abdomen
+T9	PROCEDIMIENTO 1489 1491	RM
+T10	ENFERMEDAD 1538 1566	masa quística intraabdominal
+T11	ENFERMEDAD 1908 1917	quísticos
+T12	ENFERMEDAD 1979 2013	linfangioma quístico de mesenterio
+T13	ENFERMEDAD 2089 2197	masa multiquística con contenido de líquido blanquecino que depende del mesenterio de un asa del íleon medio
+T14	ENFERMEDAD 2547 2578	linfagioma quístico mesentérico
+T15	ENFERMEDAD 2595 2621	masa quística multiseptada

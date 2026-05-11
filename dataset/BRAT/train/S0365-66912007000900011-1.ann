@@ -1,0 +1,21 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	42 años
+T3	PROCEDIMIENTO 359 382	oftalmoscopia indirecta
+T4	ENFERMEDAD 393 435	nervio óptico derecho con atrofia en banda
+T5	PROCEDIMIENTO 572 580	Humphrey
+T6	PROCEDIMIENTO 600 608	Humphrey
+T7	ENFERMEDAD 711 750	lesión ocupante de espacio intracraneal
+T8	PROCEDIMIENTO 767 805	Tomografía computerizada (TC) cerebral
+T9	PROCEDIMIENTO 793 795	TC
+T10	ENFERMEDAD 831 912	calcificación de 2 cm de diámetro en relación con amígdala y cabeza del hipocampo
+T11	PROCEDIMIENTO 927 956	resonancia magnética cerebral
+T12	ENFERMEDAD 968 1042	lesión heterogénea en la cabeza del hipocampo izquierdo, con calcificación
+T13	PROCEDIMIENTO 1114 1136	arteriografía cerebral
+T14	PROCEDIMIENTO 1139 1167	mapeo vascular prequirúrgico
+T15	ENFERMEDAD 1194 1253	reacción alérgica al contraste con manifestaciones cutáneas
+T16	ENFERMEDAD 1399 1405	lesión
+T17	ENFERMEDAD 1458 1471	subependimoma
+T18	ENFERMEDAD 1506 1607	subependimoma de asta temporal de ventrículo lateral izquierdo con afectación de vía retroquiasmática
+T19	ENFERMEDAD 1610 1643	atrofia óptica en banda izquierda
+T20	PROCEDIMIENTO 1658 1683	exploración oftalmológica
+T21	ENFERMEDAD 1767 1812	nervios ópticos con el mismo grado de atrofia

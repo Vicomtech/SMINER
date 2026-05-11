@@ -1,0 +1,9 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	16 años
+T3	SEXO 213 217	niña
+T4	EDAD 308 314	7 años
+T5	PROCEDIMIENTO 463 488	exploración oftalmológica
+T6	PROCEDIMIENTO 753 778	campimetría computerizada
+T7	ENFERMEDAD 794 838	hemianopsia homónima izquierda no congruente
+T8	PROCEDIMIENTO 905 962	resonancia magnética nuclear (RMN) cerebral con gadolinio
+T9	PROCEDIMIENTO 987 1003	RMN por difusión

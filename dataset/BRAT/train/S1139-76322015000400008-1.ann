@@ -1,0 +1,16 @@
+T1	SEXO 0 4	Niño
+T2	EDAD 8 17	ocho años
+T3	PROCEDIMIENTO 324 343	ecografía abdominal
+T4	ENFERMEDAD 371 391	adenitis mesentérica
+T5	ENFERMEDAD 398 437	dilatación de pelvis renal derecha leve
+T6	ENFERMEDAD 455 474	estenosis de la UPU
+T7	PROCEDIMIENTO 650 659	ecografía
+T8	ENFERMEDAD 720 749	dilatación de la vía urinaria
+T9	ENFERMEDAD 754 808	dilatación de pelvis renal derecha grado leve-moderada
+T10	PROCEDIMIENTO 833 852	renograma isotópico
+T11	ENFERMEDAD 866 901	estenosis de la unión pieloureteral
+T12	PROCEDIMIENTO 907 916	renograma
+T13	ENFERMEDAD 930 958	ectasia obstructiva en riñón
+T14	PROCEDIMIENTO 985 1002	gammagrafía renal
+T15	ENFERMEDAD 1219 1270	dilatación del tracto urinario de causa obstructiva
+T16	PROCEDIMIENTO 1516 1558	controles de imagen, clínicos y analíticos

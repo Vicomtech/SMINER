@@ -1,0 +1,9 @@
+T1	SEXO 9 14	varón
+T2	EDAD 18 25	64 años
+T3	ENFERMEDAD 152 285	carcinoma de células escamosas que afectaba al borde lingual, la pared lateral orofaríngea, el área amigdalar y el hemipaladar blando
+T4	ENFERMEDAD 326 430	adenopatías metastásicas en los ejes vasculares y en las regiones submaxilares de ambos lados del cuello
+T5	ENFERMEDAD 491 496	tumor
+T6	PROCEDIMIENTO 1234 1349	tratamiento radioterápico complementario sobre la cavidad oral, la orofarínge y los niveles ganglionares cervicales
+T7	PROCEDIMIENTO 1366 1384	TC cervicotorácica
+T8	ENFERMEDAD 1493 1539	proceso neoplásico en el lóbulo medio pulmonar
+T9	ENFERMEDAD 1910 1945	desgarros en la pared de la tráquea

@@ -1,0 +1,22 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	60 años
+T3	ENFERMEDAD 49 79	EPOC (tipo bronquitis crónica)
+T4	ENFERMEDAD 81 109	Hernias discales L4-L5-S1-S2
+T5	ENFERMEDAD 124 139	litiasis biliar
+T6	ENFERMEDAD 166 189	Adenocarcinoma gástrico
+T7	PROCEDIMIENTO 381 393	radioterapia
+T8	ENFERMEDAD 639 655	recidiva tumoral
+T9	ENFERMEDAD 799 878	lesiones cutáneas en miembros inferiores descritas como pustulosas y ampollosas
+T10	ENFERMEDAD 892 926	consolidación neumónica en la base
+T11	PROCEDIMIENTO 944 946	Rx
+T12	ENFERMEDAD 971 993	condensación neumónica
+T13	ENFERMEDAD 1245 1371	lesiones cutáneas que se extendían por piernas, brazos, manos, y espalda predominantemente eritematosas, algunas con vesículas
+T14	PROCEDIMIENTO 1440 1458	técnicas de imagen
+T15	PROCEDIMIENTO 1471 1501	TAC de cráneo, tórax y abdomen
+T16	PROCEDIMIENTO 1504 1520	gammagrafía ósea
+T17	ENFERMEDAD 1602 1622	infiltración tumoral
+T18	PROCEDIMIENTO 1627 1651	RNM de columna vertebral
+T19	ENFERMEDAD 1674 1686	osteomalacia
+T20	ENFERMEDAD 1739 1751	osteomalacia
+T21	ENFERMEDAD 2259 2277	enfermedad maligna
+T22	ENFERMEDAD 2527 2533	lesión

@@ -1,0 +1,13 @@
+T1	SEXO 3 8	varón
+T2	EDAD 12 19	30 años
+T3	ENFERMEDAD 219 271	herida penetrante a nivel de la región submandibular
+T4	ENFERMEDAD 352 373	trayecto intracraneal
+T5	ENFERMEDAD 685 743	salida de líquido cefalorraquídeo por la herida de entrada
+T6	PROCEDIMIENTO 784 813	radiografía lateral de cráneo
+T7	PROCEDIMIENTO 917 920	TAC
+T8	ENFERMEDAD 1935 1993	salida de líquido cefalorraquídeo por la herida de entrada
+T9	ENFERMEDAD 2059 2075	herida intraoral
+T10	ENFERMEDAD 2129 2149	herida submandibular
+T11	PROCEDIMIENTO 2208 2211	TAC
+T12	ENFERMEDAD 2260 2273	neumoencéfalo
+T13	PROCEDIMIENTO 2553 2564	audiometría

@@ -1,0 +1,9 @@
+T1	EDAD 9 16	70 años
+T2	ENFERMEDAD 1305 1315	neoplasias
+T3	PROCEDIMIENTO 1470 1488	Ecografía urinaria
+T4	PROCEDIMIENTO 1564 1584	TAC toraco-abdominal
+T5	ENFERMEDAD 1653 1671	tumor paratiroideo
+T6	PROCEDIMIENTO 1706 1730	gammagrafía paratiroidea
+T7	ENFERMEDAD 1898 1912	feocromocitoma
+T8	ENFERMEDAD 2042 2060	tumor paratiroideo
+T9	ENFERMEDAD 2104 2124	adenoma paratiroideo

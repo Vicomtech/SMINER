@@ -1,0 +1,13 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	22 años
+T3	PROCEDIMIENTO 294 297	ECG
+T4	PROCEDIMIENTO 733 754	electrocardiográficos
+T5	PROCEDIMIENTO 913 959	radiografía de tórax lateral y posteroanterior
+T6	PROCEDIMIENTO 965 979	ecocardiograma
+T7	ENFERMEDAD 992 1036	dilatación importante del ventrículo derecho
+T8	ENFERMEDAD 1090 1120	insuficiencia tricuspídea leve
+T9	ENFERMEDAD 1164 1225	marcapasos auricular migratorio con extrasistolia ventricular
+T10	ENFERMEDAD 1244 1264	triplete ventricular
+T11	PROCEDIMIENTO 1269 1281	RNM cardíaca
+T12	ENFERMEDAD 1293 1347	ventrículo derecho con aumento de tamaño e hipertrofia
+T13	ENFERMEDAD 1596 1600	MAVD

@@ -1,0 +1,24 @@
+T1	SEXO 4 9	mujer
+T2	EDAD 19 26	22 años
+T3	ENFERMEDAD 75 91	asimetría facial
+T4	ENFERMEDAD 462 494	deformación de la pirámide nasal
+T5	ENFERMEDAD 497 521	obstrucción de la narina
+T6	ENFERMEDAD 583 607	elevación del piso nasal
+T7	ENFERMEDAD 616 657	deformación del tabique intersinuso nasal
+T8	ENFERMEDAD 741 747	lesión
+T9	ENFERMEDAD 873 891	caries en pieza 24
+T10	ENFERMEDAD 1101 1107	lesión
+T11	PROCEDIMIENTO 1202 1219	ortopantomografía
+T12	ENFERMEDAD 1357 1393	lesión en posición glóbulo maxilar20
+T13	ENFERMEDAD 1424 1454	piezas 22 y 23 y con rizólisis
+T14	PROCEDIMIENTO 1599 1636	TC, en los cortes axiales y coronales
+T15	ENFERMEDAD 2066 2069	LCG
+T16	ENFERMEDAD 2466 2472	lesión
+T17	ENFERMEDAD 2498 2504	lesión
+T18	PROCEDIMIENTO 2537 2574	TC, en los cortes axiales y coronales
+T19	ENFERMEDAD 2622 2628	lesión
+T20	PROCEDIMIENTO 2636 2647	tomografías
+T21	ENFERMEDAD 2943 2949	lesión
+T22	ENFERMEDAD 3109 3115	lesión
+T23	PROCEDIMIENTO 3240 3252	radiográfico
+T24	ENFERMEDAD 3301 3307	lesión

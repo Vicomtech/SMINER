@@ -1,0 +1,21 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	50 años
+T3	EDAD 97 104	25 años
+T4	PROCEDIMIENTO 475 506	radiografías de tórax y abdomen
+T5	ENFERMEDAD 673 727	erosiones sobre una mucosa edematosa en bulbo duodenal
+T6	PROCEDIMIENTO 881 900	ecografía abdominal
+T7	ENFERMEDAD 1001 1049	hemorragia digestiva alta por duodenitis erosiva
+T8	PROCEDIMIENTO 1474 1497	enteroscopia de pulsión
+T9	ENFERMEDAD 1512 1562	yeyuno proximal una tumoración, friable y ulcerada
+T10	ENFERMEDAD 1699 1704	tumor
+T11	PROCEDIMIENTO 1741 1760	tránsito intestinal
+T12	ENFERMEDAD 1787 1816	yeyuno proximal una estenosis
+T13	PROCEDIMIENTO 1876 1896	estudio de extensión
+T14	PROCEDIMIENTO 1911 1924	TAC abdominal
+T15	ENFERMEDAD 2017 2064	adenopatías locoregionales ni retroperitoneales
+T16	ENFERMEDAD 2107 2133	lesiones focales hepáticas
+T17	ENFERMEDAD 2148 2158	metástasis
+T18	ENFERMEDAD 2229 2278	leiomiosarcoma de bajo grado de intestino delgado
+T19	ENFERMEDAD 2296 2325	extensión tumoral a distancia
+T20	PROCEDIMIENTO 2350 2368	estudios de imagen
+T21	ENFERMEDAD 2421 2426	tumor

@@ -1,0 +1,16 @@
+T1	SEXO 9 14	mujer
+T2	EDAD 18 25	74 años
+T3	ENFERMEDAD 78 154	traumatismo contuso casual en su domicilio, de moderada intensidad en el ojo
+T4	ENFERMEDAD 596 604	hematoma
+T5	ENFERMEDAD 667 675	quemosis
+T6	ENFERMEDAD 730 736	hipema
+T7	PROCEDIMIENTO 884 901	pruebas de imagen
+T8	PROCEDIMIENTO 903 927	tomografía computarizada
+T9	PROCEDIMIENTO 930 950	resonancia magnética
+T10	ENFERMEDAD 984 1032	herida incisa escleral paralimbar nasal superior
+T11	ENFERMEDAD 1073 1131	cristalino íntegro prolapsado en el espacio subconjuntival
+T12	ENFERMEDAD 1136 1156	quemosis conjuntival
+T13	ENFERMEDAD 1182 1192	hiposfagma
+T14	ENFERMEDAD 1310 1331	cristalino prolapsado
+T15	ENFERMEDAD 1448 1463	herida escleral
+T16	PROCEDIMIENTO 1886 1902	ecografia modo B

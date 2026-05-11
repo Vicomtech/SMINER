@@ -1,0 +1,21 @@
+T1	EDAD 13 20	74 años
+T2	ENFERMEDAD 166 195	diplopía binocular horizontal
+T3	ENFERMEDAD 295 331	carcinoma de mama ductal infiltrante
+T4	PROCEDIMIENTO 456 479	radioterapia de la mama
+T5	ENFERMEDAD 619 697	nistagmo con componente rápido rotatorio en todas las direcciones de la mirada
+T6	ENFERMEDAD 699 732	paresia de IV par craneal derecho
+T7	PROCEDIMIENTO 990 1010	marcadores tumorales
+T8	PROCEDIMIENTO 1136 1147	neuroimagen
+T9	PROCEDIMIENTO 1152 1226	tomografía axial computarizada (TC) y resonancia magnética (RM) cerebrales
+T10	ENFERMEDAD 1396 1405	neoplasia
+T11	PROCEDIMIENTO 1528 1546	TC toracoabdominal
+T12	PROCEDIMIENTO 1548 1558	mamografía
+T13	PROCEDIMIENTO 1560 1570	RM de mama
+T14	PROCEDIMIENTO 1573 1589	gammagrafía ósea
+T15	ENFERMEDAD 1606 1623	patología tumoral
+T16	PROCEDIMIENTO 1628 1664	tomografía con emisión de positrones
+T17	PROCEDIMIENTO 1666 1669	PET
+T18	ENFERMEDAD 1682 1753	lesiones nodulares de 15 mm localizadas detrás de la cabeza pancreática
+T19	ENFERMEDAD 1770 1815	adenopatías mesentéricas de etiología maligna
+T20	ENFERMEDAD 1961 2006	metástasis de adenocarcinoma mal diferenciado
+T21	ENFERMEDAD 2039 2070	metástasis de carcinoma de mama

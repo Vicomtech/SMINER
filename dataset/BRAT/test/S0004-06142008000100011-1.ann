@@ -1,0 +1,19 @@
+T1	SEXO 9 14	varón
+T2	EDAD 18 25	73 años
+T3	EDAD 18 20	73
+T4	PROCEDIMIENTO 352 404	adenomectomía retropúbica según técnica de T. Millin
+T5	ENFERMEDAD 427 434	adenoma
+T6	ENFERMEDAD 942 959	Herida quirúrgica
+T7	ENFERMEDAD 1025 1055	infección de herida operatoria
+T8	ENFERMEDAD 1204 1221	orquiepididimitis
+T9	PROCEDIMIENTO 1451 1467	gammagrafía ósea
+T10	ENFERMEDAD 1599 1616	osteopatía púbica
+T11	ENFERMEDAD 2219 2234	absceso pélvico
+T12	PROCEDIMIENTO 2327 2340	TAC abdominal
+T13	ENFERMEDAD 2501 2541	absceso en la zona de músculos aductores
+T14	ENFERMEDAD 3123 3185	colección purulenta que proximalmente se dirige hacia el pubis
+T15	ENFERMEDAD 3368 3385	herida quirúrgica
+T16	ENFERMEDAD 3441 3458	herida quirúrgica
+T17	PROCEDIMIENTO 3948 3960	radiológicos
+T18	PROCEDIMIENTO 3962 3973	ecográficos
+T19	ENFERMEDAD 4337 4353	absceso en muslo

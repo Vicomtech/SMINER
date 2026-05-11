@@ -1,0 +1,22 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	77 años
+T3	ENFERMEDAD 66 91	lesión en cuero cabelludo
+T4	ENFERMEDAD 218 292	lesión papulosa eritemato-violácea dura de 6 mm en región parietooccipital
+T5	PROCEDIMIENTO 605 616	análisis AP
+T6	ENFERMEDAD 700 728	tumoración situada en dermis
+T7	ENFERMEDAD 1146 1175	metástasis de cáncer tiroideo
+T8	ENFERMEDAD 1342 1347	bocio
+T9	ENFERMEDAD 1424 1435	adenopatías
+T10	PROCEDIMIENTO 1709 1727	ecografía tiroidea
+T11	ENFERMEDAD 1739 1757	bocio multinodular
+T12	ENFERMEDAD 2020 2035	tumor folicular
+T13	ENFERMEDAD 2167 2184	carcinoma papilar
+T14	ENFERMEDAD 2241 2338	carcinoma mixto papilar y folicular bien diferenciado (90%) y sólido con un 10% poco diferenciado
+T15	ENFERMEDAD 2495 2500	tumor
+T16	ENFERMEDAD 2726 2731	tumor
+T17	PROCEDIMIENTO 2748 2768	estudio de extensión
+T18	PROCEDIMIENTO 2814 2854	estudio metabólico con 8,26 mCi de 18FDG
+T19	PROCEDIMIENTO 2856 2877	RM cerebral y pélvica
+T20	PROCEDIMIENTO 2880 2896	gammagrafía ósea
+T21	ENFERMEDAD 3322 3332	metástasis
+T22	PROCEDIMIENTO 3876 3879	RCT

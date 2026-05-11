@@ -1,0 +1,17 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	66 años
+T3	ENFERMEDAD 68 75	uveítis
+T4	ENFERMEDAD 286 309	hemorragia intracraneal
+T5	PROCEDIMIENTO 411 436	exploración oftalmológica
+T6	PROCEDIMIENTO 644 666	examen de fondo de ojo
+T7	ENFERMEDAD 680 713	membrana epimacular en ambos ojos
+T8	ENFERMEDAD 743 763	vasculitis retiniana
+T9	PROCEDIMIENTO 814 845	tomografía de coherencia óptica
+T10	ENFERMEDAD 863 882	membrana epimacular
+T11	ENFERMEDAD 906 924	uveítis intermedia
+T12	ENFERMEDAD 1132 1140	vitritis
+T13	PROCEDIMIENTO 1283 1311	resonancia magnética nuclear
+T14	ENFERMEDAD 1342 1349	uveítis
+T15	PROCEDIMIENTO 1413 1437	serología para el VLHT-1
+T16	PROCEDIMIENTO 1485 1488	EIA
+T17	ENFERMEDAD 1827 1856	uveítis intermedia por VLHT-1

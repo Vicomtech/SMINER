@@ -1,0 +1,11 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	78 años
+T3	ENFERMEDAD 411 425	úlceras mixtas
+T4	ENFERMEDAD 512 571	úlceras mixtas con exudado en ambas extremidades inferiores
+T5	PROCEDIMIENTO 1744 1759	ecografía renal
+T6	PROCEDIMIENTO 1821 1841	electroencefalograma
+T7	PROCEDIMIENTO 1843 1846	EEG
+T8	ENFERMEDAD 1886 1912	status eléctrico bilateral
+T9	PROCEDIMIENTO 2005 2044	tomografía axial computarizada cerebral
+T10	ENFERMEDAD 2074 2101	atrofia córtico-subcortical
+T11	PROCEDIMIENTO 2897 2900	EEG

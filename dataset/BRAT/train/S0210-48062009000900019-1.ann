@@ -1,0 +1,23 @@
+T1	SEXO 9 14	varón
+T2	EDAD 19 26	28 años
+T3	ENFERMEDAD 80 90	varicocele
+T4	PROCEDIMIENTO 644 664	ecografía testicular
+T5	ENFERMEDAD 688 698	varicocele
+T6	PROCEDIMIENTO 713 732	ecografía abdominal
+T7	PROCEDIMIENTO 737 757	resonancia magnética
+T8	PROCEDIMIENTO 763 808	tomografía computarizada (TC) toracoabdominal
+T9	PROCEDIMIENTO 789 791	TC
+T10	PROCEDIMIENTO 1054 1070	gammagrafía ósea
+T11	ENFERMEDAD 1086 1102	metástasis óseas
+T12	PROCEDIMIENTO 1194 1207	arteriografía
+T13	ENFERMEDAD 1571 1583	masa tumoral
+T14	ENFERMEDAD 1717 1743	sarcoma fibromixoide renal
+T15	PROCEDIMIENTO 2040 2058	TC toracoabdominal
+T16	PROCEDIMIENTO 2112 2130	TC toracoabdominal
+T17	ENFERMEDAD 2135 2182	recidiva local extensa, una masa en celda renal
+T18	ENFERMEDAD 2385 2465	infiltraba bazo, la cola de páncreas, la curvatura mayor gástrica y el diafragma
+T19	ENFERMEDAD 2764 2825	recidiva abdominal y retroperitoneal de sarcoma de alto grado
+T20	ENFERMEDAD 2842 2854	fibrosarcoma
+T21	PROCEDIMIENTO 2996 3008	radioterapia
+T22	PROCEDIMIENTO 3053 3055	TC
+T23	PROCEDIMIENTO 3160 3172	TC abdominal

@@ -1,0 +1,10 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	77 años
+T3	PROCEDIMIENTO 207 230	estudios de neuroimagen
+T4	ENFERMEDAD 241 275	dilatación del sistema ventricular
+T5	ENFERMEDAD 313 316	HCA
+T6	PROCEDIMIENTO 335 355	colocación de un DLE
+T7	PROCEDIMIENTO 530 557	drenaje había 510 ml de LCR
+T8	PROCEDIMIENTO 563 573	TC craneal
+T9	ENFERMEDAD 585 631	hematoma en el hemisferio cerebeloso izquierdo
+T10	PROCEDIMIENTO 810 821	RM cerebral

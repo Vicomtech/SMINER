@@ -1,0 +1,19 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	30 años
+T3	ENFERMEDAD 139 206	heridas incisas en la cara, el cuello, el cuero cabelludo y la mano
+T4	ENFERMEDAD 508 515	heridas
+T5	ENFERMEDAD 756 806	cicatriz quirúrgica de una de las heridas faciales
+T6	PROCEDIMIENTO 1034 1046	auscultación
+T7	PROCEDIMIENTO 1133 1152	ecografía parotídea
+T8	ENFERMEDAD 1197 1233	fístula arteriovenosa intraparotídea
+T9	PROCEDIMIENTO 1265 1319	tomografía computarizada (TC) cervicofacial y cervical
+T10	PROCEDIMIENTO 1291 1293	TC
+T11	PROCEDIMIENTO 1769 1780	angiografía
+T12	ENFERMEDAD 1805 1820	lesión vascular
+T13	PROCEDIMIENTO 2176 2188	embolización
+T14	PROCEDIMIENTO 2202 2248	microcateterismo de la arteria maxilar interna
+T15	PROCEDIMIENTO 2327 2347	control angiográfico
+T16	PROCEDIMIENTO 2365 2424	relleno retrógrado tardío desde la arteria facial izquierda
+T17	PROCEDIMIENTO 2531 2539	angio-TC
+T18	ENFERMEDAD 2550 2588	oclusión de la arteria maxilar interna
+T19	ENFERMEDAD 2602 2632	trombosis del bolsón fistuloso

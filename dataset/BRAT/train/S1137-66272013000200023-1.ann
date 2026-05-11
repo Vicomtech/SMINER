@@ -1,0 +1,28 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	60 años
+T3	PROCEDIMIENTO 259 277	estudio ecográfico
+T4	ENFERMEDAD 365 385	ureterohidronefrosis
+T5	PROCEDIMIENTO 398 418	estudio de extensión
+T6	PROCEDIMIENTO 428 448	TAC toraco-abdominal
+T7	PROCEDIMIENTO 451 467	gammagrafía ósea
+T8	ENFERMEDAD 507 517	metástasis
+T9	PROCEDIMIENTO 546 557	ecográficos
+T10	ENFERMEDAD 650 683	carcinoma plasmocitoide de vejiga
+T11	ENFERMEDAD 1707 1797	carcinoma de urotelio poco diferenciado, de alto grado, variante de células plasmocitoides
+T12	ENFERMEDAD 2107 2128	metástasis en columna
+T13	PROCEDIMIENTO 2152 2165	RM de columna
+T14	ENFERMEDAD 2199 2241	metástasis a nivel de D3, D8, D9, D10 y L1
+T15	PROCEDIMIENTO 2254 2270	gammagrafía ósea
+T16	PROCEDIMIENTO 2273 2280	PET-TAC
+T17	ENFERMEDAD 2415 2429	lesiones óseas
+T18	PROCEDIMIENTO 2536 2543	PET-TAC
+T19	ENFERMEDAD 2818 2836	lesión metastásica
+T20	ENFERMEDAD 2852 2881	tumor urotelial plasmocitoide
+T21	ENFERMEDAD 2977 3044	lesiones metástasicas originarias del tumor urotelial plasmocitoide
+T22	PROCEDIMIENTO 3280 3283	TAC
+T23	PROCEDIMIENTO 3373 3376	TAC
+T24	ENFERMEDAD 3405 3441	ureterohidronefrosis moderada-severa
+T25	ENFERMEDAD 3530 3544	lesión tumoral
+T26	PROCEDIMIENTO 3695 3791	nefrostomía percutánea derecha con colocación de un catéter ureteral doble J por vía anterógrada
+T27	ENFERMEDAD 3824 3867	IAM inferoposterior y de ventrículo derecho
+T28	PROCEDIMIENTO 3885 3897	angioplastia

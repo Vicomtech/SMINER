@@ -1,0 +1,21 @@
+T1	EDAD 12 19	66 años
+T2	ENFERMEDAD 77 104	pólipo adenomatoso en colon
+T3	ENFERMEDAD 106 121	hernia inguinal
+T4	ENFERMEDAD 124 142	varices esofágicas
+T5	PROCEDIMIENTO 392 412	radiografía de tórax
+T6	PROCEDIMIENTO 433 452	ecografía abdominal
+T7	PROCEDIMIENTO 577 590	TAC abdominal
+T8	ENFERMEDAD 658 670	hipernefroma
+T9	ENFERMEDAD 706 753	trombosis de la vena renal y vena cava inferior
+T10	ENFERMEDAD 778 789	adenopatías
+T11	PROCEDIMIENTO 810 830	estudio de extensión
+T12	ENFERMEDAD 844 854	metástasis
+T13	ENFERMEDAD 878 890	hipernefroma
+T14	ENFERMEDAD 1049 1175	carcinoma de células renales del tipo de células claras de 8 cm de diámetro con invasión tumoral del uréter y de la vena renal
+T15	PROCEDIMIENTO 1277 1297	radiografía de tórax
+T16	ENFERMEDAD 1379 1389	metástasis
+T17	PROCEDIMIENTO 1704 1722	ecografía escrotal
+T18	ENFERMEDAD 1935 1943	lesiones
+T19	ENFERMEDAD 1991 2033	metástasis por carcinoma de células claras
+T20	PROCEDIMIENTO 2041 2044	TAC
+T21	ENFERMEDAD 2107 2143	infiltraba la vértebra a nivel C7-D1

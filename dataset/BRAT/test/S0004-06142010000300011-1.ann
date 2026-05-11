@@ -1,0 +1,14 @@
+T1	EDAD 12 19	24 años
+T2	ENFERMEDAD 86 95	neoplasia
+T3	ENFERMEDAD 106 222	(adenocarcinoma mucinoso y carcinoide de células caliciformes, T4N2M1) que infiltraba la pared apendicular y el meso
+T4	ENFERMEDAD 263 297	afectación de 8 de los 29 ganglios
+T5	PROCEDIMIENTO 722 761	rastreo corporal con In.111 pentreótida
+T6	PROCEDIMIENTO 764 769	SPECT
+T7	PROCEDIMIENTO 1061 1089	ecografía doppler testicular
+T8	ENFERMEDAD 1321 1330	hidrocele
+T9	ENFERMEDAD 1343 1350	piocele
+T10	ENFERMEDAD 1353 1363	hematocele
+T11	ENFERMEDAD 1432 1442	hematocele
+T12	ENFERMEDAD 1570 1593	adenocarcinoma mucinoso
+T13	ENFERMEDAD 1731 1765	neoplasia de la vaginal testicular
+T14	ENFERMEDAD 2088 2143	progresión hepática, pancreática y adenopática regional

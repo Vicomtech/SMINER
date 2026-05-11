@@ -1,0 +1,22 @@
+T1	SEXO 26 31	varón
+T2	EDAD 35 42	43 años
+T3	ENFERMEDAD 136 170	herida abdominal por arma de fuego
+T4	ENFERMEDAD 355 445	orificio de entrada del proyectil en fosa iliaca izquierda con salida por glúteo izquierdo
+T5	ENFERMEDAD 675 697	hematuria macroscópica
+T6	PROCEDIMIENTO 959 976	pruebas de imagen
+T7	ENFERMEDAD 1109 1141	herida vesical por arma de fuego
+T8	PROCEDIMIENTO 1208 1227	TC abdómino-pélvico
+T9	PROCEDIMIENTO 1230 1331	TC-cistografía (mediante replección vesical por gravedad con 300 cc de material de contraste diluido)
+T10	PROCEDIMIENTO 1335 1354	TC abdómino-pélvico
+T11	PROCEDIMIENTO 1357 1371	TC-cistografía
+T12	ENFERMEDAD 1373 1429	rotura vesical póstero-lateral izquierda extraperitoneal
+T13	ENFERMEDAD 1529 1571	Herida de entrada en fosa iliaca izquierda
+T14	ENFERMEDAD 1585 1705	hemorragia en: mesosigma, cara lateral izquierda vesical, vesícula seminal izquierda y áreas perirrectal e isquiorrectal
+T15	ENFERMEDAD 1929 1953	perforación en mesosigma
+T16	ENFERMEDAD 2019 2058	lesión a nivel de vena iliaca primitiva
+T17	ENFERMEDAD 2243 2262	perforación vesical
+T18	ENFERMEDAD 2570 2646	l proyectil en su recorrido también secciona el conducto deferente izquierdo
+T19	ENFERMEDAD 2700 2719	perforación vesical
+T20	PROCEDIMIENTO 3891 3910	TC abdómino-pélvico
+T21	PROCEDIMIENTO 4510 4528	uretro-cistoscopia
+T22	ENFERMEDAD 4579 4593	herida vesical

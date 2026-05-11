@@ -1,0 +1,8 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	43 años
+T3	PROCEDIMIENTO 119 164	estudio de una tumoración de mediastino medio
+T4	PROCEDIMIENTO 210 281	estudio faringo-esofágico, tras la administración de contraste baritado
+T5	ENFERMEDAD 298 363	estenosis de unos 3 cm de longitud en el tercio medio del esófago
+T6	PROCEDIMIENTO 515 554	videotoracoscopia derecha por tres vías
+T7	ENFERMEDAD 1426 1449	reflujo gastroesofágico
+T8	ENFERMEDAD 1574 1593	leiomioma esofágico

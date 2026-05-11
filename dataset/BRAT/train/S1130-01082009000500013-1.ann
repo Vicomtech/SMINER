@@ -1,0 +1,20 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	73 años
+T3	ENFERMEDAD 52 77	artrosis de ambas caderas
+T4	ENFERMEDAD 106 143	meningioma del ángulo pontocerebeloso
+T5	ENFERMEDAD 188 221	colon sigmoide por diverticulitis
+T6	ENFERMEDAD 224 235	peritonitis
+T7	ENFERMEDAD 272 289	estenosis aórtica
+T8	ENFERMEDAD 429 484	hemorragia digestiva en forma de melenas y rectorragias
+T9	ENFERMEDAD 472 484	rectorragias
+T10	PROCEDIMIENTO 713 750	exploraciones con cápsula endoscópica
+T11	ENFERMEDAD 878 931	xantomas y puntos rojos petequiales de yeyuno e íleon
+T12	ENFERMEDAD 952 980	pólipo gástrico hiperplásico
+T13	ENFERMEDAD 1010 1045	angiodisplasias en colon ascendente
+T14	PROCEDIMIENTO 1010 1072	angiodisplasias en colon ascendente también tratadas con argón
+T15	ENFERMEDAD 1257 1275	trombosis vascular
+T16	ENFERMEDAD 1381 1403	hemorragias digestivas
+T17	PROCEDIMIENTO 1643 1658	electromiograma
+T18	ENFERMEDAD 1901 1913	rectorragias
+T19	ENFERMEDAD 2107 2125	sangrado digestivo
+T20	ENFERMEDAD 2246 2255	cataratas

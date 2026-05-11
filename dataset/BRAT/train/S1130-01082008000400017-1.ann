@@ -1,0 +1,26 @@
+T1	EDAD 12 19	76 años
+T2	ENFERMEDAD 56 80	tumor de ciego perforado
+T3	ENFERMEDAD 56 111	tumor de ciego perforado que obstruía el íleon terminal
+T4	ENFERMEDAD 191 194	IAM
+T5	ENFERMEDAD 428 447	metástasis hepática
+T6	ENFERMEDAD 538 560	absceso intraabdominal
+T7	ENFERMEDAD 598 612	adenocarcinoma
+T8	ENFERMEDAD 657 677	infiltración tumoral
+T9	PROCEDIMIENTO 694 697	TAC
+T10	ENFERMEDAD 728 799	lesión nodular de carácter sólido de 3,5 cm en el segmento 8 del hígado
+T11	PROCEDIMIENTO 918 940	intervención del tumor
+T12	ENFERMEDAD 935 949	tumor primario
+T13	PROCEDIMIENTO 974 1019	RF por laparoscopia de la metástasis hepática
+T14	ENFERMEDAD 1000 1019	metástasis hepática
+T15	PROCEDIMIENTO 1340 1365	ultrasonido laparoscópico
+T16	PROCEDIMIENTO 1432 1457	ecografía intraoperatoria
+T17	ENFERMEDAD 1485 1503	lesión metastásica
+T18	PROCEDIMIENTO 1510 1544	control ecográfico y laparoscópico
+T19	PROCEDIMIENTO 1562 1627	inserción del electrodo en el centro de la lesión y a la ablación
+T20	ENFERMEDAD 1605 1611	lesión
+T21	PROCEDIMIENTO 1754 1798	ablación correcta del trayecto intrahepático
+T22	ENFERMEDAD 1891 1897	lesión
+T23	ENFERMEDAD 1956 1962	lesión
+T24	PROCEDIMIENTO 2086 2088	RF
+T25	PROCEDIMIENTO 2107 2120	TC helicoidal
+T26	ENFERMEDAD 2221 2235	lesión tumoral

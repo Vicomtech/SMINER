@@ -1,0 +1,12 @@
+T1	SEXO 14 20	Hombre
+T2	EDAD 24 31	45 años
+T3	ENFERMEDAD 91 111	pancreatitis crónica
+T4	ENFERMEDAD 262 282	pancreatitis crónica
+T5	ENFERMEDAD 334 358	pseudoquiste pancreático
+T6	ENFERMEDAD 486 537	colecistitis enfisematosa con absceso perivesicular
+T7	PROCEDIMIENTO 1209 1230	estudio oftalmológico
+T8	ENFERMEDAD 1238 1270	queratitis ulcerativa periférica
+T9	ENFERMEDAD 1341 1363	úlcera córneal central
+T10	ENFERMEDAD 1389 1396	hiphema
+T11	PROCEDIMIENTO 1439 1456	pruebas de imagen
+T12	ENFERMEDAD 3330 3347	ulceras cornéales

@@ -1,0 +1,8 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	30 años
+T3	PROCEDIMIENTO 234 251	ecografía vaginal
+T4	ENFERMEDAD 264 293	lesión exofítica intravesical
+T5	ENFERMEDAD 533 555	hematuria macroscópica
+T6	PROCEDIMIENTO 762 783	urografía intravenosa
+T7	ENFERMEDAD 906 912	lesión
+T8	ENFERMEDAD 1511 1532	mullerianosis vesical

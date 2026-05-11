@@ -1,0 +1,15 @@
+T1	SEXO 9 14	varón
+T2	EDAD 18 25	46 años
+T3	ENFERMEDAD 44 157	linfoma de Hodgkin clásico, variedad celularidad mixta, estadio IV-B con afectación medular, hepática y esplénica
+T4	ENFERMEDAD 481 506	hemorragia digestiva baja
+T5	ENFERMEDAD 624 660	yeyuno proximal, una gran ulceración
+T6	ENFERMEDAD 801 807	úlcera
+T7	ENFERMEDAD 822 882	fragmentos de mucosa de intestino delgado, algunos ulcerados
+T8	ENFERMEDAD 1085 1097	mucormicosis
+T9	PROCEDIMIENTO 1103 1105	TC
+T10	ENFERMEDAD 1206 1252	lesiones hipodensas en ambos lóbulos hepáticos
+T11	ENFERMEDAD 1255 1319	afectación lítica en cuerpos vertebrales a nivel dorsal y lumbar
+T12	ENFERMEDAD 1485 1553	plastrón localizado en yeyuno con afectación de mesocolon transverso
+T13	ENFERMEDAD 1565 1595	perforación cubierta de yeyuno
+T14	ENFERMEDAD 1654 1823	yeyuno e íleon mostró ulceración e intensa inflamación aguda y crónica con doble perforación y adherencia de asas, secundarias a infección por Zigomicetos del tipo mucor
+T15	ENFERMEDAD 2254 2261	linfoma

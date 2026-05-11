@@ -1,0 +1,9 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	58 años
+T3	ENFERMEDAD 18 52	Litiasis cálcica calicial de riñón
+T4	PROCEDIMIENTO 623 626	TAC
+T5	ENFERMEDAD 657 677	hematoma subcapsular
+T6	ENFERMEDAD 706 721	derrame pleural
+T7	PROCEDIMIENTO 738 741	UIV
+T8	ENFERMEDAD 1017 1025	hematoma
+T9	PROCEDIMIENTO 1135 1157	controles radiológicos

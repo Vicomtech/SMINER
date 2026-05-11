@@ -1,0 +1,22 @@
+T1	EDAD 12 19	62 años
+T2	ENFERMEDAD 400 421	glioblastoma cerebral
+T3	PROCEDIMIENTO 429 466	tomografía computarizada (TC) craneal
+T4	ENFERMEDAD 499 565	proceso expansivo intraaxial córtico-subcortical frontal izquierdo
+T5	PROCEDIMIENTO 594 614	resonancia magnética
+T6	PROCEDIMIENTO 616 618	RM
+T7	ENFERMEDAD 669 743	glioma de alto grado, localizado en región hemisférico premotora izquierda
+T8	ENFERMEDAD 865 870	tumor
+T9	ENFERMEDAD 924 947	glioblastoma multiforme
+T10	PROCEDIMIENTO 955 957	TC
+T11	ENFERMEDAD 1029 1045	restos tumorales
+T12	PROCEDIMIENTO 1361 1363	RM
+T13	ENFERMEDAD 1379 1455	lesión cortico-subcortical frontal derecha sugestiva de glioma de alto grado
+T14	ENFERMEDAD 1486 1491	tumor
+T15	PROCEDIMIENTO 1552 1570	lesión intervenida
+T16	ENFERMEDAD 1686 1691	tumor
+T17	ENFERMEDAD 1735 1747	glioblastoma
+T18	PROCEDIMIENTO 1755 1757	TC
+T19	PROCEDIMIENTO 2027 2030	TAC
+T20	ENFERMEDAD 2159 2171	glioblastoma
+T21	PROCEDIMIENTO 2280 2298	estudios de imagen
+T22	ENFERMEDAD 2319 2337	lesiones tumorales

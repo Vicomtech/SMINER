@@ -1,0 +1,5 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	59 años
+T3	PROCEDIMIENTO 276 295	ecografía abdominal
+T4	PROCEDIMIENTO 513 526	TAC abdominal
+T5	ENFERMEDAD 816 854	adenocarcinoma renal de células claras

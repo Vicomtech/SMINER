@@ -1,0 +1,25 @@
+T1	EDAD 12 19	78 años
+T2	ENFERMEDAD 89 101	osteoporosis
+T3	PROCEDIMIENTO 1063 1081	hemo y urocultivos
+T4	PROCEDIMIENTO 1083 1122	punción y cultivos de líquido articular
+T5	PROCEDIMIENTO 1124 1161	TAC de columna abdominal y lumbosacra
+T6	PROCEDIMIENTO 1163 1201	resonancia magnética de columna lumbar
+T7	PROCEDIMIENTO 1204 1235	gammagrafia con Ga-67/MDP-Tc-99
+T8	PROCEDIMIENTO 1243 1280	TAC de columna abdominal y lumbosacra
+T9	ENFERMEDAD 1453 1471	rotura disco L4-L5
+T10	PROCEDIMIENTO 1480 1521	resonancia magnética de la columna lumbar
+T11	ENFERMEDAD 1560 1604	abscesos en músculos paravertebrales y psoas
+T12	ENFERMEDAD 1646 1698	abscesos epidurales localizadas en L4-L5 y en D12-L4
+T13	PROCEDIMIENTO 1762 1789	administración de gadolinio
+T14	ENFERMEDAD 1803 1813	edema óseo
+T15	ENFERMEDAD 1829 1841	espondilitis
+T16	ENFERMEDAD 1853 1870	espondilodiscitis
+T17	PROCEDIMIENTO 1879 1926	barrido corporal combinado con Ga-67/MDP-Tc-99M
+T18	ENFERMEDAD 2012 2043	proceso inflamatorio-infeccioso
+T19	ENFERMEDAD 2147 2164	espondilodiscitis
+T20	ENFERMEDAD 2177 2204	infección de partes blandas
+T21	PROCEDIMIENTO 2337 2382	cultivos de sangre, orina y liquido articular
+T22	ENFERMEDAD 2744 2798	fibrilación auricular con respuesta ventricular rápida
+T23	ENFERMEDAD 2936 2966	artritis séptica poliarticular
+T24	ENFERMEDAD 2968 2985	espondilodiscitis
+T25	ENFERMEDAD 2987 3040	abscesos epidurales, psoas y musculatura dorso-lumbar

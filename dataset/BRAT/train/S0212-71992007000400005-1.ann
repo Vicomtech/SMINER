@@ -1,0 +1,8 @@
+T1	SEXO 0 5	Mujer
+T2	ENFERMEDAD 416 436	hepatoesplenomegalia
+T3	ENFERMEDAD 442 453	adenopatías
+T4	PROCEDIMIENTO 562 572	Eco-Dopler
+T5	PROCEDIMIENTO 575 595	radiografía de tórax
+T6	PROCEDIMIENTO 622 642	TAC toraco-abdominal
+T7	ENFERMEDAD 657 677	hepatoesplenomegalia
+T8	ENFERMEDAD 682 690	lesiones

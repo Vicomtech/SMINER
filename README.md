@@ -3,8 +3,19 @@
 SMINER is a spanish biomedical NER corpus focused exclusively on clinically relevant entities that can be visually grounded in medical imaging data.
 
 <p align="center">
-  <a href="TBA">
-    <img src="https://img.shields.io/badge/📄_Paper-TBA-lightgrey.svg" alt="Paper">
+  <a href="https://lrec.elra.info/lrec2026-main-829">
+    <img src="https://img.shields.io/badge/📄_Paper-SMINER-red.svg" alt="Paper">
+  </a>
+</p>
+<p align="center">
+  <a href="https://github.com/Vicomtech/SMINER/raw/main/dataset/downloads/BIO.zip">
+    <img src="https://img.shields.io/badge/⬇️_Download-BIO-green.svg" alt="Dataset-BIO">
+  </a>
+  <a href="https://github.com/Vicomtech/SMINER/raw/main/dataset/downloads/BRAT.zip">
+    <img src="https://img.shields.io/badge/⬇️_Download-BRAT-blue.svg" alt="Dataset-BRAT">
+  </a>
+  <a href="https://github.com/Vicomtech/SMINER/raw/main/dataset/downloads/JSON.zip">
+    <img src="https://img.shields.io/badge/⬇️_Download-JSON-orange.svg" alt="Dataset-JSON">
   </a>
 </p>
 
@@ -18,46 +29,32 @@ the final dataset.
 
 # Dataset
 
-### Prompts used for dataset construction
+### Dataset formats
 
-Diseases:
-
+The dataset is released in brat, bio and json formats:
 ```
-Tu tarea es clasificar cada término en una de tres categorías según si puede ser detectado o evidenciado mediante técnicas de imagen médica (radiografía, tomografía computarizada, resonancia magnética, ecografía, etc.):
-
-1. **Perceptible**: la enfermedad produce cambios visibles o hallazgos que pueden ser observados directamente en imágenes médicas (ejemplo: tumor cerebral, derrame pleural, fractura ósea).
-
-2. **No perceptible**: la enfermedad NO puede ser diagnosticada o identificada directamente mediante imágenes médicas, porque requiere pruebas clínicas, analíticas o funcionales adicionales (ejemplo: diabetes, anemia, hipertensión arterial).
-
-### Instrucciones adicionales:
-- Devuelve unicamente la clase a la que pertenece el término, sin texto adicional
-- Cuando la condición puede o no ser perceptible en imagen, dependiendo del contexto clínico, el estadio de la enfermedad, o la modalidad de imagen utilizada, marcar como **Ambiguo**
-- Si desconoces este término médico o no conoces la enfermedad, marcar como **Ambiguo**
-- Se te proporcionará un fragmento del contexto en el que aparece el término para facilitar la tarea
-
-Término a clasificar: [TERM]
-
-Contexto: [CONTEXT]
-```
-
-Procedures:
-
-```
-Tu tarea es clasificar cada procedimiento médico en una de tres categorías según si se referencia una técnica de imagen médica (radiografía, tomografía computarizada, resonancia magnética, ecografía, angiografía, etc.):
-
-1. **Perceptible**: Existe una clara mención de una técnica de imagen médica ya sea de su nomenclatura completa o de siglas equivalentes (ejemplo: radiografía, tomografía computarizada, resonoancia magnética, tac, ct, rmn, rx).
-
-2. **No perceptible**: No existe una mención clara de una modalidad de imagen médica. En su lugar, el término referencia procedimientos quirúrgicos, tratamientos, medicamentos o exploraciones.
-
-### Instrucciones adicionales:
-- Devuelve unicamente la clase a la que pertenece el término, sin texto adicional
-- Cuando la mención de una técnica de imagen médica no esté clara, debido a ambigüedad en la terminología médica, a que se menciona algún otro procedimiento no relacionado con imagen médica en el mismo término, marcar como **Ambiguo**.
-- Si desconoces este término médico o no conoces la enfermedad, marcar como **Ambiguo**
-- Se te proporcionará un fragmento del contexto en el que aparece el término para facilitar la tarea
-
-Término a clasificar: [TERM]
-
-Contexto: [CONTEXT]
+dataset/
+│
+├── BIO/
+│   ├── train.json
+│   ├── dev.json
+│   └── test.json
+├── BRAT/
+│   ├── train/
+│   │   ├── *.ann
+│   │   └── *.txt
+│   ├── dev/
+│   │   ├── *.ann
+│   │   └── *.txt
+│   └── test/
+│       ├── *.ann
+│       └── *.txt
+├── JSON/
+│   ├── train.json
+│   ├── dev.json
+│   └── test.json
+└── downloads/
+    └── *.zip
 ```
 
 ### Dataset statistics
@@ -86,29 +83,47 @@ Contexto: [CONTEXT]
 | Procedure |     2529 |      581 |      535 |    3645 (29.23%) |
 | **Total** | **8713** | **1972** | **1785** | **12470** (100%) |
 
-### Dataset formats
 
-The dataset is released in brat, bio and json formats:
+### Prompts used for dataset construction
+
+- Diseases
+
 ```
-dataset/
-├── BIO/
-│   ├── train.json
-│   ├── dev.json
-│   └── test.json
-├── BRAT/
-│   ├── train/
-│   │   ├── *.ann
-│   │   └── *.txt
-│   ├── dev/
-│   │   ├── *.ann
-│   │   └── *.txt
-│   └── test/
-│       ├── *.ann
-│       └── *.txt
-└── JSON/
-    ├── train.json
-    ├── dev.json
-    └── test.json
+Tu tarea es clasificar cada término en una de tres categorías según si puede ser detectado o evidenciado mediante técnicas de imagen médica (radiografía, tomografía computarizada, resonancia magnética, ecografía, etc.):
+
+1. **Perceptible**: la enfermedad produce cambios visibles o hallazgos que pueden ser observados directamente en imágenes médicas (ejemplo: tumor cerebral, derrame pleural, fractura ósea).
+
+2. **No perceptible**: la enfermedad NO puede ser diagnosticada o identificada directamente mediante imágenes médicas, porque requiere pruebas clínicas, analíticas o funcionales adicionales (ejemplo: diabetes, anemia, hipertensión arterial).
+
+### Instrucciones adicionales:
+- Devuelve unicamente la clase a la que pertenece el término, sin texto adicional
+- Cuando la condición puede o no ser perceptible en imagen, dependiendo del contexto clínico, el estadio de la enfermedad, o la modalidad de imagen utilizada, marcar como **Ambiguo**
+- Si desconoces este término médico o no conoces la enfermedad, marcar como **Ambiguo**
+- Se te proporcionará un fragmento del contexto en el que aparece el término para facilitar la tarea
+
+Término a clasificar: [TERM]
+
+Contexto: [CONTEXT]
+```
+
+- Procedures
+
+```
+Tu tarea es clasificar cada procedimiento médico en una de tres categorías según si se referencia una técnica de imagen médica (radiografía, tomografía computarizada, resonancia magnética, ecografía, angiografía, etc.):
+
+1. **Perceptible**: Existe una clara mención de una técnica de imagen médica ya sea de su nomenclatura completa o de siglas equivalentes (ejemplo: radiografía, tomografía computarizada, resonoancia magnética, tac, ct, rmn, rx).
+
+2. **No perceptible**: No existe una mención clara de una modalidad de imagen médica. En su lugar, el término referencia procedimientos quirúrgicos, tratamientos, medicamentos o exploraciones.
+
+### Instrucciones adicionales:
+- Devuelve unicamente la clase a la que pertenece el término, sin texto adicional
+- Cuando la mención de una técnica de imagen médica no esté clara, debido a ambigüedad en la terminología médica, a que se menciona algún otro procedimiento no relacionado con imagen médica en el mismo término, marcar como **Ambiguo**.
+- Si desconoces este término médico o no conoces la enfermedad, marcar como **Ambiguo**
+- Se te proporcionará un fragmento del contexto en el que aparece el término para facilitar la tarea
+
+Término a clasificar: [TERM]
+
+Contexto: [CONTEXT]
 ```
 
 ---
@@ -118,13 +133,32 @@ dataset/
 #### Finetuning hiperparameters for EriBERTa, Biomedical RoBERTa and Multilingual BERT
 
 ```yaml id="v9zvoz"
-#todo
+learning_rate: 5e-5,
+sliding_window: true,
+weight_decay: 0.0,
+lr_scheduler_type: "linear",
+eval_strategy: "epoch",
+per_device_train_batch_size: 8,
+per_device_eval_batch_size: 8,
+num_train_epochs: 20
 ```
 
 #### Finetuning hiperparameters for Medical mT5 large
 
 ```yaml id="v9zvoz"
-#todo
+model: HiTZ/Medical-mT5-large
+batch_size: 6
+eval_batch_size: 2
+num_epochs: 20
+learning_rate: 1,00E-05
+weight_decay: 0.01
+generation_num_beams: 5
+predict_with_generate: true
+metric_for_best_model: accuracy 
+seed: 42
+max_source_len:	max_tokens_in_input_sentences # (auto-calculated + rounded up to even + 2)
+max_target_len:	max_tokens_in_target_serialized_entities
+generation_max_length: max_target_len
 ```
 
 #### Inferece parameters for LLMs
@@ -254,6 +288,7 @@ Ejemplo output:
 
 # Citation
 
+```bibtex id="p9qxkr"
 @inproceedings{platas-etal-2026-extracting,
   title = {Extracting Medical Image-Related Entities from Spanish Electronic Health Records Using NER Methods},
   author = {Platas, Alexander and Merino, Marcos and Zotova, Elena and Cuadros, Montse and López-Linares, Karen and Mendiola, Mikel Pérez de and Gálvez, María and Barba, Cristina and Asla, Antón},
@@ -266,5 +301,4 @@ Ejemplo output:
   doi = {10.63317/4t6agzu5ygqr},
   abstract = {This paper presents a novel corpus in Spanish tailored for the extraction of medical image-related entities from radiological reports using Named Entity Recognition (NER) methods. The dataset was created by aggregating and refining multiple existing corpora, focusing on entities that can be visually interpreted in associated medical images. This resource aims to bridge the gap between natural language processing and computer vision in the biomedical domain. The study evaluates various NER methods, including encoder-only, encoder-decoder, and decoder-only architectures. It explores fine-tuning, zero-shot, and few-shot In-Context Learning (ICL) strategies to determine the most effective approach for entity extraction. The resulting dataset is publicly available.}
 }
-
-
+```

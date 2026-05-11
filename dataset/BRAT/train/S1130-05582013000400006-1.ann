@@ -1,0 +1,16 @@
+T1	SEXO 12 17	varón
+T2	EDAD 21 28	28 años
+T3	ENFERMEDAD 203 214	traumatismo
+T4	ENFERMEDAD 254 260	lesión
+T5	PROCEDIMIENTO 399 416	ecografía Doppler
+T6	ENFERMEDAD 428 483	lesión malar expansiva, polilobulada, con calcificación
+T7	PROCEDIMIENTO 517 556	tomografía computarizada (TC) orbitaria
+T8	PROCEDIMIENTO 543 545	TC
+T9	ENFERMEDAD 569 583	lesión medular
+T10	PROCEDIMIENTO 711 731	resonancia magnética
+T11	PROCEDIMIENTO 733 735	RM
+T12	ENFERMEDAD 751 775	lesión osteolítica malar
+T13	ENFERMEDAD 973 988	lesión vascular
+T14	PROCEDIMIENTO 1495 1517	controles radiológicos
+T15	ENFERMEDAD 1724 1744	hemangioma intraóseo
+T16	ENFERMEDAD 1908 1937	malformación venosa intraósea

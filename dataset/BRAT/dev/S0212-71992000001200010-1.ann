@@ -1,0 +1,20 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	38 años
+T3	ENFERMEDAD 127 149	obstrucción intestinal
+T4	ENFERMEDAD 783 796	hepatomegalia
+T5	PROCEDIMIENTO 1136 1147	RX de tórax
+T6	PROCEDIMIENTO 1163 1176	TAC abdominal
+T7	ENFERMEDAD 1213 1261	múltiples abscesos en el lóbulo hepático derecho
+T8	ENFERMEDAD 1289 1309	abscesos abdominales
+T9	ENFERMEDAD 1524 1531	absceso
+T10	ENFERMEDAD 1594 1610	absceso hepático
+T11	PROCEDIMIENTO 1667 1711	evaluación radiológica del intestino delgado
+T12	ENFERMEDAD 1726 1761	estenosis a nivel de yeyuno e íleon
+T13	ENFERMEDAD 1784 1792	fístulas
+T14	ENFERMEDAD 1795 1817	obstrucción intestinal
+T15	ENFERMEDAD 1823 1839	absceso hepático
+T16	PROCEDIMIENTO 1823 1875	absceso hepático fue drenado bajo control ecográfico
+T17	PROCEDIMIENTO 1900 1934	contenido del absceso para cultivo
+T18	ENFERMEDAD 1914 1921	absceso
+T19	PROCEDIMIENTO 2252 2265	TAC abdominal
+T20	ENFERMEDAD 2331 2339	abscesos

@@ -1,0 +1,17 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	41 años
+T3	ENFERMEDAD 110 172	enfermedad de Crohn con patrón inflamatorio y afectación ileal
+T4	ENFERMEDAD 219 226	uveítis
+T5	ENFERMEDAD 331 366	catarro de vías respiratorias altas
+T6	ENFERMEDAD 482 496	neumonía basal
+T7	PROCEDIMIENTO 1302 1313	Rx de tórax
+T8	PROCEDIMIENTO 1401 1423	controles radiológicos
+T9	PROCEDIMIENTO 1757 1769	TAC torácico
+T10	PROCEDIMIENTO 2124 2169	fibrobroncoscopia con lavado bronquioalveolar
+T11	PROCEDIMIENTO 2171 2174	BAL
+T12	ENFERMEDAD 2224 2232	lesiones
+T13	PROCEDIMIENTO 2382 2385	BAL
+T14	ENFERMEDAD 2806 2814	lesiones
+T15	ENFERMEDAD 2888 2937	neumonía organizada con bronquiolitis obliterante
+T16	ENFERMEDAD 2912 2937	bronquiolitis obliterante
+T17	PROCEDIMIENTO 3134 3156	controles radiológicos

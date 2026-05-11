@@ -1,0 +1,6 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	28 años
+T3	PROCEDIMIENTO 344 353	ecografía
+T4	PROCEDIMIENTO 356 369	TAC abdominal
+T5	ENFERMEDAD 405 410	tumor
+T6	ENFERMEDAD 828 884	neoplasia epitelial papilar sólida-quística del páncreas

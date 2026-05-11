@@ -1,0 +1,23 @@
+T1	EDAD 44 51	33 años
+T2	ENFERMEDAD 326 335	hidrocele
+T3	PROCEDIMIENTO 733 753	ecografía testicular
+T4	ENFERMEDAD 855 862	quistes
+T5	ENFERMEDAD 866 881	calcificaciones
+T6	PROCEDIMIENTO 918 938	marcadores tumorales
+T7	PROCEDIMIENTO 940 960	radiografía de tórax
+T8	PROCEDIMIENTO 1136 1156	radiografía de tórax
+T9	PROCEDIMIENTO 1372 1392	ecografía testicular
+T10	ENFERMEDAD 1593 1609	orquitis derecha
+T11	ENFERMEDAD 1667 1685	proceso neoplásico
+T12	ENFERMEDAD 1790 1806	Seminoma clásico
+T13	ENFERMEDAD 1851 1886	infiltración de la túnica albugínea
+T14	ENFERMEDAD 1933 1960	tumor germinal intratubular
+T15	PROCEDIMIENTO 2080 2125	Tomografía Computerizada (TC) abdominopélvico
+T16	ENFERMEDAD 2239 2262	Adenopatía paracardiaca
+T17	ENFERMEDAD 2427 2450	paniculitis mesentérica
+T18	ENFERMEDAD 2453 2487	adenopatías inguinales bilaterales
+T19	ENFERMEDAD 2614 2627	seminoma puro
+T20	PROCEDIMIENTO 2961 2973	radioterapia
+T21	PROCEDIMIENTO 3128 3130	TC
+T22	PROCEDIMIENTO 3354 3356	TC
+T23	PROCEDIMIENTO 3380 3400	marcadores tumorales

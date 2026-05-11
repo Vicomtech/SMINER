@@ -1,0 +1,16 @@
+T1	EDAD 12 21	ocho días
+T2	ENFERMEDAD 49 73	ombligo poco cicatrizado
+T3	ENFERMEDAD 367 443	cordón umbilical, que tiene aspecto mucoso, y un pequeño desgarro en la base
+T4	ENFERMEDAD 469 484	infección local
+T5	ENFERMEDAD 737 774	cordón umbilical presentaba un quiste
+T6	PROCEDIMIENTO 796 836	ecografía prenatal del segundo trimestre
+T7	ENFERMEDAD 853 882	quiste de gelatina de Wharton
+T8	ENFERMEDAD 975 981	quiste
+T9	EDAD 1007 1015	dos días
+T10	PROCEDIMIENTO 1037 1056	ecografía abdominal
+T11	ENFERMEDAD 1177 1204	desgarro en base del cordón
+T12	ENFERMEDAD 1541 1559	trayecto fistuloso
+T13	PROCEDIMIENTO 1571 1590	ecografía abdominal
+T14	ENFERMEDAD 1705 1727	persistencia del uraco
+T15	ENFERMEDAD 1734 1749	uraco permeable
+T16	EDAD 1807 1817	ocho meses

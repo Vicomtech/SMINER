@@ -1,0 +1,19 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 34 41	14 años
+T3	PROCEDIMIENTO 248 263	ecografía renal
+T4	PROCEDIMIENTO 268 282	ecocardiograma
+T5	PROCEDIMIENTO 288 327	cateterismo de aorta y arterias renales
+T6	EDAD 735 742	19 años
+T7	PROCEDIMIENTO 1000 1015	ecografía renal
+T8	PROCEDIMIENTO 1112 1127	ecográficamente
+T9	ENFERMEDAD 1143 1157	angiomiolipoma
+T10	ENFERMEDAD 1340 1355	aborto retenido
+T11	PROCEDIMIENTO 1816 1831	ecografía renal
+T12	PROCEDIMIENTO 1885 1931	tomografía computarizada abdominal contrastada
+T13	PROCEDIMIENTO 2104 2131	Doppler de arterias renales
+T14	PROCEDIMIENTO 2137 2151	ecocardiograma
+T15	ENFERMEDAD 2214 2242	HTA secundaria a tumor renal
+T16	ENFERMEDAD 2554 2559	tumor
+T17	ENFERMEDAD 2672 2686	lesión tumoral
+T18	ENFERMEDAD 3641 3675	tumor de células yuxtaglomerulares
+T19	ENFERMEDAD 3677 3680	TCY

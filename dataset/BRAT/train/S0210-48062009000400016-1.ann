@@ -1,0 +1,20 @@
+T1	EDAD 12 19	65 años
+T2	ENFERMEDAD 37 63	adenocarcinoma de próstata
+T3	ENFERMEDAD 288 314	Adenocarcinoma de próstata
+T4	ENFERMEDAD 356 361	tumor
+T5	ENFERMEDAD 651 667	fístula urinaria
+T6	ENFERMEDAD 691 702	peritonitis
+T7	PROCEDIMIENTO 737 749	CT abdominal
+T8	ENFERMEDAD 848 904	peritonitis fecaloidea secundaria a perforación en sigma
+T9	ENFERMEDAD 884 904	perforación en sigma
+T10	ENFERMEDAD 1220 1236	fístula urinaria
+T11	ENFERMEDAD 1290 1320	infección de herida quirúrgica
+T12	ENFERMEDAD 1487 1503	fístula urinaria
+T13	ENFERMEDAD 1506 1564	necrosis grasa en el tercio distal de la herida quirúrgica
+T14	ENFERMEDAD 1576 1621	musculatura abdominal como fondo de la úlcera
+T15	PROCEDIMIENTO 1651 1662	cistografía
+T16	ENFERMEDAD 1767 1788	fístula vésico-rectal
+T17	ENFERMEDAD 1868 1898	infección de herida quirúrgica
+T18	ENFERMEDAD 1959 1994	persistencia del orificio fistuloso
+T19	ENFERMEDAD 2018 2039	fístula uretro-rectal
+T20	PROCEDIMIENTO 2126 2137	cistografía

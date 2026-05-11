@@ -1,0 +1,17 @@
+T1	SEXO 21 26	mujer
+T2	EDAD 30 37	65 años
+T3	ENFERMEDAD 127 152	desprendimiento de retina
+T4	ENFERMEDAD 277 295	desgarro retiniano
+T5	ENFERMEDAD 366 381	recidiva del DR
+T6	ENFERMEDAD 515 537	degeneración retiniana
+T7	ENFERMEDAD 729 776	perforación escleral con intrusión del cerclaje
+T8	ENFERMEDAD 857 880	atrofia coriorretiniana
+T9	ENFERMEDAD 943 966	atrofia coriorretiniana
+T10	ENFERMEDAD 1057 1065	catarata
+T11	PROCEDIMIENTO 1180 1202	capsulotomía YAG en OD
+T12	ENFERMEDAD 1278 1280	HV
+T13	PROCEDIMIENTO 1291 1300	ecografía
+T14	ENFERMEDAD 1311 1313	HV
+T15	ENFERMEDAD 1342 1364	intrusión del cerclaje
+T16	ENFERMEDAD 1400 1402	HV
+T17	PROCEDIMIENTO 1483 1494	vitrectomía

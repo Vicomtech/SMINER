@@ -1,0 +1,12 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	94 años
+T3	ENFERMEDAD 529 552	adenopatía preauricular
+T4	ENFERMEDAD 606 612	lesión
+T5	ENFERMEDAD 641 668	carcinoma sebáceo palpebral
+T6	PROCEDIMIENTO 673 718	tomografía axial computarizada (TC) orbitaria
+T7	PROCEDIMIENTO 705 707	TC
+T8	ENFERMEDAD 821 838	infiltración ósea
+T9	PROCEDIMIENTO 906 926	estudio de extensión
+T10	ENFERMEDAD 945 955	metástasis
+T11	ENFERMEDAD 1015 1026	adenopatías
+T12	PROCEDIMIENTO 1099 1111	radioterapia

@@ -1,0 +1,12 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	64 años
+T3	PROCEDIMIENTO 343 366	estudios de neuroimagen
+T4	ENFERMEDAD 381 410	hidrocefalia tetraventricular
+T5	ENFERMEDAD 432 435	HCA
+T6	PROCEDIMIENTO 452 494	colocación de un DLE como test diagnóstico
+T7	PROCEDIMIENTO 1059 1069	TC craneal
+T8	ENFERMEDAD 1108 1160	hematoma en vermis y hemisferio cerebeloso izquierdo
+T9	ENFERMEDAD 1166 1255	sangrado subaracnoideo en la superficie superior del cerebelo y en las folias cerebelosas
+T10	PROCEDIMIENTO 1415 1438	estudios de neuroimagen
+T11	PROCEDIMIENTO 1440 1442	RM
+T12	PROCEDIMIENTO 1445 1465	angiografía cerebral

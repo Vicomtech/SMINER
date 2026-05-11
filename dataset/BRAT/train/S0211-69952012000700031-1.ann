@@ -1,0 +1,8 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	53 años
+T3	ENFERMEDAD 483 618	lesiones cutáneas, eritematosas, sobre zonas induradas, pruriginosas y dolorosas, en dorso del pie derecho y cara interna de los muslos
+T4	ENFERMEDAD 710 719	celulitis
+T5	ENFERMEDAD 780 790	ulceración
+T6	PROCEDIMIENTO 1204 1251	tomografía axial computarizada y punción lumbar
+T7	ENFERMEDAD 1730 1738	lesiones
+T8	ENFERMEDAD 1774 1786	ulceraciones

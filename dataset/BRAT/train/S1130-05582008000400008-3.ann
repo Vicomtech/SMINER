@@ -1,0 +1,10 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	44 años
+T3	ENFERMEDAD 31 44	trauma facial
+T4	PROCEDIMIENTO 49 69	estudio radiográfico
+T5	ENFERMEDAD 86 92	lesión
+T6	ENFERMEDAD 111 141	fractura del ángulo desplazada
+T7	ENFERMEDAD 173 179	lesión
+T8	ENFERMEDAD 261 269	fractura
+T9	ENFERMEDAD 393 422	quiste radicular inflamatorio
+T10	PROCEDIMIENTO 460 477	radiográficamente

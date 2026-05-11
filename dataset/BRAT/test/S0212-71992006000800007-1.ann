@@ -1,0 +1,28 @@
+T1	EDAD 33 40	66 años
+T2	ENFERMEDAD 69 107	hemorragia digestiva por ulcus péptico
+T3	EDAD 114 121	42 años
+T4	EDAD 140 147	50 años
+T5	ENFERMEDAD 149 161	osteoporosis
+T6	ENFERMEDAD 163 184	artrosis dorso-lumbar
+T7	PROCEDIMIENTO 1259 1279	radiografía de tórax
+T8	PROCEDIMIENTO 1358 1381	transito gastroduodenal
+T9	PROCEDIMIENTO 1397 1416	ecografía abdominal
+T10	PROCEDIMIENTO 1422 1435	TAC abdominal
+T11	EDAD 1934 1941	69 años
+T12	PROCEDIMIENTO 3154 3171	prueba de Mantoux
+T13	PROCEDIMIENTO 3388 3408	radiografía de tórax
+T14	ENFERMEDAD 3422 3435	cardiomegalia
+T15	PROCEDIMIENTO 3440 3461	radiografía de raquis
+T16	ENFERMEDAD 3485 3509	esclerosis a nivel de L4
+T17	PROCEDIMIENTO 3517 3534	TC columna lumbar
+T18	ENFERMEDAD 3553 3571	infarto óseo en L4
+T19	PROCEDIMIENTO 3579 3598	ecografía abdominal
+T20	PROCEDIMIENTO 3640 3662	TAC torácica-abdominal
+T21	ENFERMEDAD 3684 3703	derrame pericárdico
+T22	ENFERMEDAD 3767 3779	divertículos
+T23	ENFERMEDAD 3783 3803	hemorroides internas
+T24	PROCEDIMIENTO 3809 3812	ECG
+T25	PROCEDIMIENTO 3914 3928	ecocardiograma
+T26	ENFERMEDAD 3944 3987	derrame pericárdico severo antero-posterior
+T27	PROCEDIMIENTO 4616 4651	gammagrafía de perfusión miocardica
+T28	ENFERMEDAD 5080 5099	derrame pericárdico

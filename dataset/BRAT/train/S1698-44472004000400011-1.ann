@@ -1,0 +1,12 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 11	12
+T3	ENFERMEDAD 430 475	ausencia de los incisivos y canino inferiores
+T4	PROCEDIMIENTO 617 634	ortopantomografía
+T5	PROCEDIMIENTO 641 663	radiografía periapical
+T6	ENFERMEDAD 686 711	lesión quística intraósea
+T7	ENFERMEDAD 864 870	quiste
+T8	ENFERMEDAD 1090 1119	odontoma compuesto mandibular
+T9	ENFERMEDAD 1192 1198	quiste
+T10	ENFERMEDAD 1450 1455	tumor
+T11	ENFERMEDAD 1535 1604	odontoma compuesto con áreas de células ameloblásticas proliferativas
+T12	PROCEDIMIENTO 2085 2087	TC

@@ -1,0 +1,16 @@
+T1	SEXO 9 14	mujer
+T2	EDAD 18 25	72 años
+T3	ENFERMEDAD 46 65	artritis reumatoide
+T4	PROCEDIMIENTO 261 285	colonoscopia diagnóstica
+T5	ENFERMEDAD 309 354	perforación iatrogénica del colon descendente
+T6	ENFERMEDAD 443 465	perforación intestinal
+T7	PROCEDIMIENTO 1494 1503	ecografía
+T8	PROCEDIMIENTO 1884 1901	pruebas de imagen
+T9	PROCEDIMIENTO 1903 1924	urografía intravenosa
+T10	PROCEDIMIENTO 2151 2154	TAC
+T11	ENFERMEDAD 2475 2481	lesión
+T12	ENFERMEDAD 2659 2672	tumor vesical
+T13	ENFERMEDAD 2726 2732	lesión
+T14	PROCEDIMIENTO 2919 2950	tinción con hematoxilina-eosina
+T15	ENFERMEDAD 3425 3455	amiloidosis vesical secundaria
+T16	PROCEDIMIENTO 3694 3706	cistoscopias

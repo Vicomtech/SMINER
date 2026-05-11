@@ -1,0 +1,18 @@
+T1	SEXO 0 4	Niña
+T2	EDAD 8 14	9 años
+T3	ENFERMEDAD 107 129	hematuria macroscópica
+T4	ENFERMEDAD 217 264	hemihipertrofia facial por tortícolis congénito
+T5	EDAD 330 336	7 años
+T6	ENFERMEDAD 338 346	neumonía
+T7	EDAD 353 360	9 meses
+T8	ENFERMEDAD 363 384	traumatismo en cóccix
+T9	PROCEDIMIENTO 623 643	radiografía de tórax
+T10	PROCEDIMIENTO 646 649	ECG
+T11	ENFERMEDAD 680 702	hematuria macroscópica
+T12	PROCEDIMIENTO 704 723	Ecografía abdominal
+T13	PROCEDIMIENTO 910 920	ecográfico
+T14	PROCEDIMIENTO 926 952	TC abdominal con contraste
+T15	ENFERMEDAD 1303 1317	tumor de Wilms
+T16	ENFERMEDAD 1320 1335	adeno-carcinoma
+T17	ENFERMEDAD 1459 1489	nefroma meso-blástico quístico
+T18	ENFERMEDAD 1491 1516	quiste renal multilocular

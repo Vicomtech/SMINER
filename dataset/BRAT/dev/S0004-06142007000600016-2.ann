@@ -1,0 +1,9 @@
+T1	SEXO 9 14	varón
+T2	EDAD 18 25	35 años
+T3	EDAD 18 20	35
+T4	PROCEDIMIENTO 288 308	ecografía testicular
+T5	ENFERMEDAD 330 374	lesión nodular sólida en cabeza de epidídimo
+T6	PROCEDIMIENTO 395 398	RMN
+T7	ENFERMEDAD 436 467	tumor adenomatoide de epidídimo
+T8	ENFERMEDAD 558 594	tumoración nodular en cola epidídimo
+T9	ENFERMEDAD 1136 1167	tumor adenomatoide de epidídimo

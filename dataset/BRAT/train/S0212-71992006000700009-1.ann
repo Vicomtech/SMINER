@@ -1,0 +1,18 @@
+T1	EDAD 26 33	76 años
+T2	ENFERMEDAD 300 308	artrosis
+T3	ENFERMEDAD 324 348	adenoma tubular de colón
+T4	ENFERMEDAD 404 475	colecistitis litiásica con importante plastrón inflamatorio subhepático
+T5	ENFERMEDAD 554 564	TVP de EII
+T6	ENFERMEDAD 569 572	TEP
+T7	ENFERMEDAD 1152 1161	trombosis
+T8	PROCEDIMIENTO 1588 1601	TAC-abdominal
+T9	ENFERMEDAD 1692 1700	abscesos
+T10	PROCEDIMIENTO 1702 1747	Ecocardiograma transtorácico y transesofágico
+T11	ENFERMEDAD 1779 1818	endocarditis a nivel subvalvular mitral
+T12	ENFERMEDAD 1955 1970	lesión hepática
+T13	PROCEDIMIENTO 1972 1976	ERCP
+T14	ENFERMEDAD 1992 2016	dilatación de via biliar
+T15	PROCEDIMIENTO 2036 2079	papilotomía para asegurar el drenaje biliar
+T16	ENFERMEDAD 2236 2267	colangiocarcinoma multicéntrico
+T17	ENFERMEDAD 2310 2377	extensión local al lecho vesicular y a vías biliares extrahepáticas
+T18	ENFERMEDAD 2379 2441	metástasis regionales a ganglios linfáticos del hilio hepático

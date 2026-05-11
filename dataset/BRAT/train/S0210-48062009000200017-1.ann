@@ -1,0 +1,18 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	60 años
+T3	ENFERMEDAD 299 339	placa de extrofia vesical en hipogastrio
+T4	ENFERMEDAD 345 369	pene epispádico completo
+T5	PROCEDIMIENTO 847 872	ecografía renal bilateral
+T6	ENFERMEDAD 894 951	dilatación grado III/IV de ambos sistemas pielocaliciales
+T7	PROCEDIMIENTO 956 977	urografía intravenosa
+T8	ENFERMEDAD 990 1019	anulación funcional del riñón
+T9	ENFERMEDAD 1147 1169	adenocarcinoma vesical
+T10	PROCEDIMIENTO 1174 1200	TC toraco-abdomino-pélvico
+T11	PROCEDIMIENTO 1206 1218	rastreo óseo
+T12	ENFERMEDAD 1245 1255	metástasis
+T13	ENFERMEDAD 1734 1778	adenopatías ilíacas infiltradas por el tumor
+T14	ENFERMEDAD 2013 2032	adenopatía inguinal
+T15	ENFERMEDAD 2123 2140	herida quirúrgica
+T16	ENFERMEDAD 2166 2190	recidiva local del tumor
+T17	PROCEDIMIENTO 2250 2262	rastreo óseo
+T18	PROCEDIMIENTO 2312 2314	TC

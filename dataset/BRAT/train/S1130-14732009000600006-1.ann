@@ -1,0 +1,17 @@
+T1	EDAD 28 35	52 años
+T2	PROCEDIMIENTO 373 391	radiografía simple
+T3	PROCEDIMIENTO 397 410	TAC de cráneo
+T4	ENFERMEDAD 425 489	lesión intraósea frontal derecha de características osteolíticas
+T5	ENFERMEDAD 538 548	metástasis
+T6	ENFERMEDAD 550 557	mieloma
+T7	ENFERMEDAD 560 570	hemangioma
+T8	PROCEDIMIENTO 576 614	estudios sistémicos de rastreo tumoral
+T9	PROCEDIMIENTO 627 646	frotis hematológico
+T10	PROCEDIMIENTO 648 668	marcadores tumorales
+T11	PROCEDIMIENTO 686 714	TAC cervico-toraco-abdominal
+T12	PROCEDIMIENTO 749 779	gammagrafía ósea con HDP-Tc99M
+T13	ENFERMEDAD 835 841	lesión
+T14	ENFERMEDAD 1101 1107	lesión
+T15	ENFERMEDAD 1403 1409	lesión
+T16	ENFERMEDAD 1532 1544	defecto óseo
+T17	ENFERMEDAD 1789 1819	hemangioma cavernoso intraóseo

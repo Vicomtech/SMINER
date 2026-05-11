@@ -1,0 +1,10 @@
+T1	EDAD 35 42	68 años
+T2	ENFERMEDAD 115 163	lesión a nivel del proceso uncinado del páncreas
+T3	PROCEDIMIENTO 208 227	ecografía abdominal
+T4	PROCEDIMIENTO 292 327	tomografía computerizada de abdomen
+T5	ENFERMEDAD 485 530	dilatación del conducto pancreático principal
+T6	PROCEDIMIENTO 550 596	exploración con equipo lineal de ecoendoscopia
+T7	ENFERMEDAD 634 656	invasión de vía biliar
+T8	PROCEDIMIENTO 731 760	PAAF guiada por ecoendoscopia
+T9	ENFERMEDAD 810 824	adenocarcinoma
+T10	ENFERMEDAD 1086 1107	quiste linfoepitelial

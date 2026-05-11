@@ -1,0 +1,12 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	61 años
+T3	ENFERMEDAD 97 117	hemorragia digestiva
+T4	ENFERMEDAD 260 279	sangrado intestinal
+T5	PROCEDIMIENTO 360 379	cápsula endoscópica
+T6	ENFERMEDAD 514 533	sangrado intestinal
+T7	PROCEDIMIENTO 573 592	cápsula endoscópica
+T8	ENFERMEDAD 633 713	angiodisplasias intestinales en antro duodenal, yeyuno proximal e íleon terminal
+T9	ENFERMEDAD 1290 1298	lesiones
+T10	PROCEDIMIENTO 1858 1873	ecocardiografía
+T11	PROCEDIMIENTO 2107 2116	ecografía
+T12	PROCEDIMIENTO 2228 2252	tomografía angiográficas

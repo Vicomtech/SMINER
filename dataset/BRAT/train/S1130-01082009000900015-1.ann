@@ -1,0 +1,14 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	54 años
+T3	ENFERMEDAD 34 66	pancreatitis aguda de repetición
+T4	PROCEDIMIENTO 317 321	ERCP
+T5	ENFERMEDAD 363 381	pancreatitis aguda
+T6	PROCEDIMIENTO 452 481	colangiorresonancia magnética
+T7	ENFERMEDAD 500 520	pancreatitis crónica
+T8	ENFERMEDAD 527 543	páncreas divisum
+T9	ENFERMEDAD 550 581	atrofia del parénquima hepático
+T10	PROCEDIMIENTO 589 593	ERCP
+T11	ENFERMEDAD 627 647	pancreatitis crónica
+T12	ENFERMEDAD 650 666	páncreas divisum
+T13	ENFERMEDAD 787 823	tumoración en cara anterior gástrica
+T14	ENFERMEDAD 868 872	GIST

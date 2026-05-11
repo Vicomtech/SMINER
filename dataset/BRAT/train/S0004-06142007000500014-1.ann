@@ -1,0 +1,8 @@
+T1	EDAD 12 19	19 años
+T2	PROCEDIMIENTO 338 353	Ecográficamente
+T3	ENFERMEDAD 371 388	nódulos tumorales
+T4	PROCEDIMIENTO 710 730	estudio de extensión
+T5	ENFERMEDAD 827 843	teratocarcinomas
+T6	ENFERMEDAD 845 860	teratoma maduro
+T7	ENFERMEDAD 863 884	carcinoma embrionario
+T8	ENFERMEDAD 1069 1085	seminoma clásico

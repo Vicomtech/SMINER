@@ -1,0 +1,8 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	38 años
+T3	PROCEDIMIENTO 920 936	prueba de imagen
+T4	PROCEDIMIENTO 971 1006	ecografía abdominal y transperineal
+T5	ENFERMEDAD 1066 1098	absceso multiloculado prostático
+T6	ENFERMEDAD 1201 1208	absceso
+T7	PROCEDIMIENTO 1264 1297	punción transperineal ecodirigida
+T8	PROCEDIMIENTO 1725 1740	ecográficamente

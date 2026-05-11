@@ -1,0 +1,15 @@
+T1	SEXO 0 6	Hombre
+T2	EDAD 10 17	77 años
+T3	ENFERMEDAD 171 194	sangrado digestivo alto
+T4	ENFERMEDAD 298 301	CRU
+T5	ENFERMEDAD 629 632	CRU
+T6	ENFERMEDAD 1028 1031	CRU
+T7	ENFERMEDAD 1192 1209	traumatismo nasal
+T8	ENFERMEDAD 1510 1532	herida en puente nasal
+T9	ENFERMEDAD 1547 1572	sangrado en fosas nasales
+T10	ENFERMEDAD 2229 2254	hemorragia digestiva alta
+T11	ENFERMEDAD 2384 2434	esófago con mucosa de aspecto claramente isquémico
+T12	ENFERMEDAD 2795 2832	esofagitis aguda necrotizante erosiva
+T13	ENFERMEDAD 2857 2938	arteriosclerosis aórtica, predominantemente abdominal y en bifurcación de ilíacas
+T14	ENFERMEDAD 2944 2980	aneurisma sacular en aorta abdominal
+T15	ENFERMEDAD 3027 3053	hemorragia retroperitoneal

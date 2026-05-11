@@ -1,0 +1,16 @@
+T1	EDAD 25 32	62 años
+T2	EDAD 111 118	12 años
+T3	ENFERMEDAD 286 365	tumor se ubicaba en el borde libre derecho, extendiéndose hacia la base lingual
+T4	ENFERMEDAD 382 388	úlcera
+T5	ENFERMEDAD 469 482	zona ulcerada
+T6	ENFERMEDAD 540 567	carcinoma pseudosarcomatoso
+T7	ENFERMEDAD 570 601	sarcoma epitelioide-fusocelular
+T8	ENFERMEDAD 626 647	metástasis pulmonares
+T9	PROCEDIMIENTO 654 674	radiografía de tórax
+T10	ENFERMEDAD 685 721	osteolíticas en columna dorso-lumbar
+T11	ENFERMEDAD 728 756	nódulos subcutáneos en dorso
+T12	ENFERMEDAD 775 788	nódulo dorsal
+T13	ENFERMEDAD 995 1068	proliferación neoplásica epitelioide y fusocelular infiltrante y ulcerada
+T14	ENFERMEDAD 1137 1164	carcinoma pseudosarcomatoso
+T15	ENFERMEDAD 1167 1200	sarcoma epitelioide y fusocelular
+T16	ENFERMEDAD 1479 1515	leiomiosarcoma infiltrante en lengua

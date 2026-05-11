@@ -1,0 +1,17 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	53 años
+T3	ENFERMEDAD 42 61	esclerosis tuberosa
+T4	EDAD 68 75	29 años
+T5	ENFERMEDAD 106 141	lesiones faciales (adenoma sebáceo)
+T6	ENFERMEDAD 158 190	mastopatía fibroquística de mama
+T7	ENFERMEDAD 193 206	bocio coloide
+T8	ENFERMEDAD 298 318	lesiones palpebrales
+T9	ENFERMEDAD 407 424	lesiones faciales
+T10	ENFERMEDAD 603 669	periungueal tanto en dedos de pies como de manos presenta fibromas
+T11	ENFERMEDAD 671 688	Tumores de Koeman
+T12	ENFERMEDAD 697 727	mancha hipopigmentada en tórax
+T13	ENFERMEDAD 732 780	párpado inferior izquierdo presenta dos lesiones
+T14	ENFERMEDAD 987 1019	quistes epidérmicos de inclusión
+T15	PROCEDIMIENTO 1036 1067	exploración tanto oftalmológica
+T16	PROCEDIMIENTO 1099 1132	TAC craneal, torácico y abdominal
+T17	ENFERMEDAD 1366 1378	angiofibroma

@@ -1,0 +1,15 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	58 años
+T3	ENFERMEDAD 65 82	carcinoma de mama
+T4	PROCEDIMIENTO 111 120	ecografía
+T5	PROCEDIMIENTO 123 138	TAC abdominales
+T6	ENFERMEDAD 167 197	masa multiquística pancreática
+T7	PROCEDIMIENTO 186 229	pancreática, con punción aspiración biopsia
+T8	PROCEDIMIENTO 461 480	Ecografía abdominal
+T9	ENFERMEDAD 492 550	formaciones quísticas a nivel de toda la celda pancreática
+T10	ENFERMEDAD 723 747	cistoadenoma pancreático
+T11	PROCEDIMIENTO 760 773	TAC abdominal
+T12	PROCEDIMIENTO 776 793	RMN con contraste
+T13	ENFERMEDAD 884 891	quistes
+T14	ENFERMEDAD 1077 1109	cistoadenoma gigante de páncreas
+T15	PROCEDIMIENTO 1182 1194	radiológicos

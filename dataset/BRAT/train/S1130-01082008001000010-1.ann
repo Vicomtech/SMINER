@@ -1,0 +1,23 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	43 años
+T3	PROCEDIMIENTO 923 942	ecografía abdominal
+T4	ENFERMEDAD 950 1000	dilatación de la vía biliar intra- y extrahepática
+T5	PROCEDIMIENTO 1006 1019	ecoendoscopia
+T6	PROCEDIMIENTO 1021 1024	USE
+T7	ENFERMEDAD 1029 1078	páncreas aumentado de tamaño con una lesión focal
+T8	ENFERMEDAD 1107 1157	leve dilatación posterior del conducto pancreático
+T9	PROCEDIMIENTO 1162 1181	TAC toracoabdominal
+T10	PROCEDIMIENTO 1685 1710	drenaje biliar percutáneo
+T11	PROCEDIMIENTO 1724 1738	colangiografía
+T12	ENFERMEDAD 1743 1780	lesión estenosante en colédoco distal
+T13	ENFERMEDAD 1794 1815	neoplasia pancreática
+T14	PROCEDIMIENTO 1892 1940	punción-aspiración con aguja fina guiada por USE
+T15	ENFERMEDAD 2048 2057	neoplasia
+T16	PROCEDIMIENTO 2120 2166	colangiopancreatografía retrógrada endoscópica
+T17	PROCEDIMIENTO 2168 2172	CPRE
+T18	ENFERMEDAD 2185 2222	dilatación de la vía biliar principal
+T19	ENFERMEDAD 2202 2269	vía biliar principal con una estenosis regular en su porción distal
+T20	PROCEDIMIENTO 2334 2355	endoprótesis plástica
+T21	ENFERMEDAD 2502 2505	PAI
+T22	PROCEDIMIENTO 2649 2662	TAC abdominal
+T23	ENFERMEDAD 2706 2714	lesiones

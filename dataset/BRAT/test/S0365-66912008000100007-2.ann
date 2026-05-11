@@ -1,0 +1,12 @@
+T1	SEXO 0 4	Niña
+T2	EDAD 8 26	11 años y 10 meses
+T3	EDAD 8 15	11 años
+T4	PROCEDIMIENTO 92 129	resonancia magnética nuclear cerebral
+T5	PROCEDIMIENTO 131 134	RMN
+T6	ENFERMEDAD 144 170	agenesia de cuerpo calloso
+T7	EDAD 326 332	2 años
+T8	PROCEDIMIENTO 381 384	EEG
+T9	PROCEDIMIENTO 433 452	examen funduscópico
+T10	ENFERMEDAD 532 586	lagunas coriorretinianas hipopigmentadas peripapilares
+T11	PROCEDIMIENTO 688 710	fondo de ojo izquierdo
+T12	ENFERMEDAD 818 858	malformaciones a nivel renal o vertebral

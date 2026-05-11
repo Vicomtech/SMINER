@@ -1,0 +1,10 @@
+T1	SEXO 0 4	Niño
+T2	EDAD 8 15	13 años
+T3	ENFERMEDAD 127 141	tumor de Wilms
+T4	PROCEDIMIENTO 891 912	exploración abdominal
+T5	ENFERMEDAD 1055 1068	globo vesical
+T6	PROCEDIMIENTO 1306 1327	radiografía abdominal
+T7	PROCEDIMIENTO 1363 1382	ecografía abdominal
+T8	ENFERMEDAD 1605 1622	apendicitis aguda
+T9	ENFERMEDAD 1766 1783	apendicitis aguda
+T10	ENFERMEDAD 1840 1861	apendicitis flemonosa

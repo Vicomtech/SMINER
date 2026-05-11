@@ -1,0 +1,21 @@
+T1	EDAD 12 19	29 años
+T2	ENFERMEDAD 244 261	orquiepididimitis
+T3	ENFERMEDAD 540 556	tumor testicular
+T4	PROCEDIMIENTO 609 629	marcadores tumorales
+T5	PROCEDIMIENTO 636 656	ecografía testicular
+T6	PROCEDIMIENTO 731 740	ecografía
+T7	ENFERMEDAD 856 865	neoplasia
+T8	ENFERMEDAD 987 1082	Tumor de Células Germinales mixto de 2 cm formado por Carcinoma Embrionario y focos de Teratoma
+T9	ENFERMEDAD 1041 1062	Carcinoma Embrionario
+T10	ENFERMEDAD 1074 1082	Teratoma
+T11	ENFERMEDAD 1188 1218	Tumor Germinal No Seminomatoso
+T12	PROCEDIMIENTO 1501 1519	técnicas de imagen
+T13	PROCEDIMIENTO 1585 1609	estudio ultrasonográfico
+T14	ENFERMEDAD 1635 1668	microcalcificaciones en testículo
+T15	PROCEDIMIENTO 1768 1781	flujo Doppler
+T16	ENFERMEDAD 1804 1820	tumor testicular
+T17	ENFERMEDAD 1843 1853	varicocele
+T18	PROCEDIMIENTO 1910 1930	marcadores tumorales
+T19	ENFERMEDAD 2034 2073	Seminoma de 0,5 cm que infiltra cápsula
+T20	ENFERMEDAD 2080 2098	testículo atrófico
+T21	ENFERMEDAD 2111 2155	Neoplasia Intratubular de Células Germinales

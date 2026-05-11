@@ -1,0 +1,17 @@
+T1	SEXO 0 6	Hombre
+T2	EDAD 10 17	38 años
+T3	PROCEDIMIENTO 717 754	ecografía renal, vesical y prostática
+T4	PROCEDIMIENTO 865 888	urografías intravenosas
+T5	PROCEDIMIENTO 1081 1098	cistouretrografía
+T6	PROCEDIMIENTO 1227 1246	TAC abdóminopélvica
+T7	PROCEDIMIENTO 1520 1547	administración de contraste
+T8	PROCEDIMIENTO 1629 1632	RNM
+T9	PROCEDIMIENTO 1879 1882	RNM
+T10	ENFERMEDAD 1890 1912	fibroadenoma del uraco
+T11	PROCEDIMIENTO 2008 2033	inyección de contraste iv
+T12	ENFERMEDAD 2067 2097	tumor morfológicamente benigno
+T13	ENFERMEDAD 2202 2207	tumor
+T14	ENFERMEDAD 2628 2651	tumor epitelial maligno
+T15	ENFERMEDAD 3264 3269	tumor
+T16	ENFERMEDAD 3852 3875	tumor fibroso solitario
+T17	PROCEDIMIENTO 3963 3966	RNM

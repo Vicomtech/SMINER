@@ -1,0 +1,11 @@
+T1	EDAD 12 19	33 años
+T2	EDAD 254 261	18 años
+T3	ENFERMEDAD 318 341	reflujo gastroesofágico
+T4	ENFERMEDAD 534 555	inflamación articular
+T5	ENFERMEDAD 557 574	lesiones cutáneas
+T6	ENFERMEDAD 646 674	espondilitis anquilopoyética
+T7	PROCEDIMIENTO 1809 1850	Radiografías de tórax y columna vertebral
+T8	PROCEDIMIENTO 1884 1930	Ecografía abdominal, renal y de vías urinarias
+T9	ENFERMEDAD 1994 2022	espondilitis anquilopoyética
+T10	PROCEDIMIENTO 2540 2599	estudio endoscópico del tubo digestivo con toma de biopsias
+T11	ENFERMEDAD 2814 2822	abscesos

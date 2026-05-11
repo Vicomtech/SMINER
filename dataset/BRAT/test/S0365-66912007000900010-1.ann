@@ -1,0 +1,19 @@
+T1	EDAD 22 29	30 años
+T2	ENFERMEDAD 110 133	melanoma de la coroides
+T3	PROCEDIMIENTO 522 549	exámen oftalmológico del OD
+T4	PROCEDIMIENTO 882 893	ecografía B
+T5	PROCEDIMIENTO 1040 1066	angiografía fluoresceínica
+T6	PROCEDIMIENTO 1073 1093	verde de indocianina
+T7	ENFERMEDAD 1099 1105	lesión
+T8	ENFERMEDAD 1124 1142	pliegues coroideos
+T9	PROCEDIMIENTO 1221 1271	resonancia magnética nuclear (RMN) orbito-cerebral
+T10	PROCEDIMIENTO 1251 1254	RMN
+T11	ENFERMEDAD 1415 1423	lesiones
+T12	PROCEDIMIENTO 1681 1701	radiografía de tórax
+T13	PROCEDIMIENTO 2029 2041	angiográfico
+T14	PROCEDIMIENTO 2043 2053	ecográfico
+T15	PROCEDIMIENTO 2059 2062	RMN
+T16	ENFERMEDAD 2089 2117	escleritis posterior gigante
+T17	ENFERMEDAD 2221 2245	escleritis granulomatosa
+T18	ENFERMEDAD 2773 2787	espasmo ciliar
+T19	PROCEDIMIENTO 3120 3131	ecografía B

@@ -1,0 +1,14 @@
+T1	EDAD 12 19	59 años
+T2	ENFERMEDAD 813 816	ELA
+T3	ENFERMEDAD 1371 1407	Atrofia muscular en ambos cuádriceps
+T4	PROCEDIMIENTO 1596 1629	Radiografía de tórax y lumbosacra
+T5	PROCEDIMIENTO 1744 1759	electromiograma
+T6	PROCEDIMIENTO 1788 1791	ENG
+T7	ENFERMEDAD 1972 1975	ELA
+T8	ENFERMEDAD 2084 2087	ELA
+T9	PROCEDIMIENTO 2172 2208	resonancia magnética craneal-medular
+T10	PROCEDIMIENTO 2217 2243	estudio neurolofisiológico
+T11	ENFERMEDAD 2407 2439	atrofia muscular de ambos muslos
+T12	ENFERMEDAD 3091 3157	Atrofia incipiente a nivel del quinto espacio interóseo de la mano
+T13	ENFERMEDAD 3328 3331	ELA
+T14	PROCEDIMIENTO 3678 3681	PEG

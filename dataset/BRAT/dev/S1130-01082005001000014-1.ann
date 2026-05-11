@@ -1,0 +1,13 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	70 años
+T3	ENFERMEDAD 137 163	adenocarcinoma de próstata
+T4	PROCEDIMIENTO 207 219	radioterapia
+T5	ENFERMEDAD 720 731	adenopatías
+T6	PROCEDIMIENTO 1383 1403	radiografía de tórax
+T7	PROCEDIMIENTO 1855 1899	TC abdominopélvica con contraste intravenoso
+T8	ENFERMEDAD 2037 2048	adenopatías
+T9	PROCEDIMIENTO 2204 2216	radioterapia
+T10	PROCEDIMIENTO 2272 2291	tránsito intestinal
+T11	ENFERMEDAD 2576 2594	enteritis actínica
+T12	PROCEDIMIENTO 2728 2740	radioterapia
+T13	ENFERMEDAD 3490 3508	enteritis actínica

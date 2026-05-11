@@ -1,0 +1,11 @@
+T1	SEXO 16 21	mujer
+T2	EDAD 25 32	35 años
+T3	ENFERMEDAD 279 345	enfermedad de Crohn con afectación ileal y de la válvula ileocecal
+T4	PROCEDIMIENTO 794 814	radiografía de tórax
+T5	PROCEDIMIENTO 1294 1337	exploración cardiorrespiratoria y abdominal
+T6	PROCEDIMIENTO 1750 1781	radiografías de tórax y abdomen
+T7	ENFERMEDAD 2118 2141	meningitis por Listeria
+T8	ENFERMEDAD 2282 2295	abdomen agudo
+T9	ENFERMEDAD 2310 2378	peritonitis intestinal secundaria a perforación de íleon preterminal
+T10	ENFERMEDAD 2346 2378	perforación de íleon preterminal
+T11	ENFERMEDAD 2381 2396	estenosis ileal

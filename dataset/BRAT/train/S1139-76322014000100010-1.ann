@@ -1,0 +1,9 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 18	diez años
+T3	PROCEDIMIENTO 261 282	exploración abdominal
+T4	ENFERMEDAD 574 587	abdomen agudo
+T5	PROCEDIMIENTO 630 649	ecografía abdominal
+T6	ENFERMEDAD 753 770	apendicitis aguda
+T7	PROCEDIMIENTO 1163 1182	ecografía abdominal
+T8	ENFERMEDAD 1259 1277	cuadro obstructivo
+T9	ENFERMEDAD 2008 2047	apéndice cecal con signos inflamatorios

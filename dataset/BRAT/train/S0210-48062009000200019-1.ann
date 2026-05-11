@@ -1,0 +1,13 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	74 años
+T3	PROCEDIMIENTO 654 673	ecografía abdominal
+T4	ENFERMEDAD 697 719	absceso en hipogastrio
+T5	PROCEDIMIENTO 773 792	TC abdómino-pélvica
+T6	ENFERMEDAD 954 961	absceso
+T7	ENFERMEDAD 977 997	proceso neoformativo
+T8	ENFERMEDAD 1059 1084	quiste de uraco infectado
+T9	PROCEDIMIENTO 1462 1464	TC
+T10	PROCEDIMIENTO 1524 1535	enema opaco
+T11	ENFERMEDAD 1783 1789	lesión
+T12	ENFERMEDAD 2349 2393	cistoadenoma mucinoso (mucocele) apendicular
+T13	ENFERMEDAD 2448 2481	infección de la herida quirúrgica

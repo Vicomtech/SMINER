@@ -1,0 +1,9 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	40 años
+T3	ENFERMEDAD 396 407	traumatismo
+T4	ENFERMEDAD 625 684	deformidad en la cara dorsal a nivel del estiloides cubital
+T5	PROCEDIMIENTO 1569 1623	radiografía anteroposterior y lateral de ambas muñecas
+T6	ENFERMEDAD 1657 1667	deformidad
+T7	PROCEDIMIENTO 1674 1685	radiografía
+T8	ENFERMEDAD 1786 1808	deformidad de Madelung
+T9	ENFERMEDAD 1811 1844	luxación cubital distal bilateral

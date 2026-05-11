@@ -1,0 +1,9 @@
+T1	SEXO 0 5	Varón
+T2	PROCEDIMIENTO 372 392	ecografía testicular
+T3	PROCEDIMIENTO 408 428	CT de abdomen-pelvis
+T4	ENFERMEDAD 538 564	afectación retroperitoneal
+T5	ENFERMEDAD 588 608	tumor paratesticular
+T6	ENFERMEDAD 735 759	proliferación neoplásica
+T7	ENFERMEDAD 896 946	rabdomiosarcoma pleomórfico del cordón espermático
+T8	PROCEDIMIENTO 1135 1152	pruebas de imagen
+T9	ENFERMEDAD 1214 1233	recidivas tumorales

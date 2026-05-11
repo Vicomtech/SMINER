@@ -1,0 +1,27 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	28 años
+T3	ENFERMEDAD 150 196	politraumatismo con fractura de 6° arco costal
+T4	ENFERMEDAD 199 217	contusión pulmonar
+T5	ENFERMEDAD 227 243	laceración renal
+T6	ENFERMEDAD 238 282	renal con hematoma subcapsular y suprarrenal
+T7	ENFERMEDAD 293 320	hematoma de pared abdominal
+T8	ENFERMEDAD 322 338	luxación de codo
+T9	ENFERMEDAD 349 379	lesión ligamentaria en rodilla
+T10	ENFERMEDAD 396 461	heridas con pérdida de sustancia en ambas extremidades inferiores
+T11	ENFERMEDAD 479 482	TCE
+T12	ENFERMEDAD 976 993	traumatismo renal
+T13	PROCEDIMIENTO 1341 1382	Rx de columna vertebral torácica y lumbar
+T14	PROCEDIMIENTO 1451 1477	proyección anteroposterior
+T15	ENFERMEDAD 1498 1559	desplazamiento anterior del cuerpo vertebral de T11 sobre T12
+T16	ENFERMEDAD 1577 1608	luxación de facetas articulares
+T17	ENFERMEDAD 1636 1699	fractura de la porción mas anterior del cuerpo vertebral de T12
+T18	PROCEDIMIENTO 1713 1715	RM
+T19	ENFERMEDAD 1766 1775	hematomas
+T20	PROCEDIMIENTO 1823 1825	Rx
+T21	ENFERMEDAD 1854 1871	contusión medular
+T22	ENFERMEDAD 1910 1951	sangre a nivel de ligamento interespinoso
+T23	PROCEDIMIENTO 2223 2225	TC
+T24	ENFERMEDAD 2293 2335	anormal disposición de las facetas T11-T12
+T25	ENFERMEDAD 2328 2364	T11-T12, con una estenosis del canal
+T26	ENFERMEDAD 2489 2569	luxación y bloqueo de las facetas articulares a nivel T11-T12 de forma bilateral
+T27	ENFERMEDAD 2781 2820	T12, y reducción abierta de la luxación

@@ -1,0 +1,16 @@
+T1	EDAD 12 19	45 años
+T2	ENFERMEDAD 60 81	hemiparesia izquierda
+T3	ENFERMEDAD 172 183	peritonitis
+T4	ENFERMEDAD 200 220	infarto de miocardio
+T5	PROCEDIMIENTO 253 255	TC
+T6	PROCEDIMIENTO 258 260	RM
+T7	PROCEDIMIENTO 269 289	angiografía cerebral
+T8	ENFERMEDAD 309 356	oclusión de la arteria carótida interna derecha
+T9	ENFERMEDAD 324 443	arteria carótida interna derecha y estenosis del 60% asociada a pseudoaneurisma en el trayecto cervical de la izquierda
+T10	PROCEDIMIENTO 475 477	RM
+T11	ENFERMEDAD 689 819	estenosis que se extendía también sobre la zona pseudoaneurismática del trayecto cervical de la arteria carótida interna izquierda
+T12	ENFERMEDAD 732 819	zona pseudoaneurismática del trayecto cervical de la arteria carótida interna izquierda
+T13	PROCEDIMIENTO 981 1001	control angiográfico
+T14	ENFERMEDAD 1108 1123	pseudoaneurisma
+T15	PROCEDIMIENTO 1411 1448	controles angiográficos y ecográficos
+T16	ENFERMEDAD 1514 1529	pseudoaneurisma

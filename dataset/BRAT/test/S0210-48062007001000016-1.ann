@@ -1,0 +1,11 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	62 años
+T3	ENFERMEDAD 129 168	tumor vesical infiltrante de alto grado
+T4	ENFERMEDAD 170 205	Carcinoma de células transicionales
+T5	ENFERMEDAD 218 235	Carcinoma in situ
+T6	ENFERMEDAD 351 370	Carcinoma urotelial
+T7	PROCEDIMIENTO 905 916	audiometría
+T8	ENFERMEDAD 956 981	cofosis de oído izquierdo
+T9	ENFERMEDAD 1249 1275	infecciones intracraneales
+T10	ENFERMEDAD 1278 1290	traumatismos
+T11	PROCEDIMIENTO 1946 1957	audiometría

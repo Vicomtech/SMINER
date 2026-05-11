@@ -1,0 +1,15 @@
+T1	EDAD 16 23	25 años
+T2	ENFERMEDAD 149 165	Colitis Ulcerosa
+T3	ENFERMEDAD 167 169	CU
+T4	PROCEDIMIENTO 932 950	densitometría ósea
+T5	PROCEDIMIENTO 952 955	DMO
+T6	ENFERMEDAD 964 997	osteoporosis en la columna lumbar
+T7	ENFERMEDAD 1017 1048	osteopenia en el cuello femoral
+T8	PROCEDIMIENTO 1070 1090	radiografias simples
+T9	ENFERMEDAD 1121 1162	NA de grado II en ambas cabezas femorales
+T10	ENFERMEDAD 1231 1294	lesión osteocondral en el cóndilo femoral interno de la rodilla
+T11	PROCEDIMIENTO 1356 1384	resonancia nuclear magnética
+T12	ENFERMEDAD 1398 1509	lesiones de necrosis en ambas cabezas femorales y en ambas rodillas, tanto en su cara tibial como en la femoral
+T13	PROCEDIMIENTO 1527 1530	RNM
+T14	ENFERMEDAD 1598 1622	hundimiento en la cadera
+T15	ENFERMEDAD 1717 1729	osteoporosis

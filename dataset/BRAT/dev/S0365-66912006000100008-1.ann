@@ -1,0 +1,11 @@
+T1	SEXO 0 4	Niña
+T2	EDAD 8 17	tres años
+T3	ENFERMEDAD 55 79	neurofibromatosis tipo 1
+T4	PROCEDIMIENTO 273 315	resonancia magnética nuclear (RMN) craneal
+T5	PROCEDIMIENTO 303 306	RMN
+T6	PROCEDIMIENTO 560 585	funduscopia en ambos ojos
+T7	ENFERMEDAD 692 701	proptosis
+T8	ENFERMEDAD 705 715	exoftalmos
+T9	PROCEDIMIENTO 761 792	estudio con neuroimagen con RMN
+T10	ENFERMEDAD 823 847	glioma del nervio óptico
+T11	ENFERMEDAD 1033 1047	leve proptosis

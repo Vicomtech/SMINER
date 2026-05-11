@@ -1,0 +1,15 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	63 años
+T3	ENFERMEDAD 199 257	parálisis periférica de la rama cervical del nervio facial
+T4	ENFERMEDAD 262 294	desviación de la comisura labial
+T5	ENFERMEDAD 461 510	adenopatías palpables significativas en el cuello
+T6	PROCEDIMIENTO 676 712	tomografía computarizada del cerebro
+T7	PROCEDIMIENTO 717 748	ecografía de las partes blandas
+T8	ENFERMEDAD 873 917	ganglios de rango adenomegálico en el cuello
+T9	PROCEDIMIENTO 922 955	punción aspiración con aguja fina
+T10	PROCEDIMIENTO 922 979	punción aspiración con aguja fina bajo control ecográfico
+T11	PROCEDIMIENTO 961 979	control ecográfico
+T12	ENFERMEDAD 1324 1374	tumor laxo, color rojo vinoso, de aspecto vascular
+T13	ENFERMEDAD 1550 1556	lesión
+T14	ENFERMEDAD 1575 1597	tumor vascular benigno
+T15	ENFERMEDAD 1943 1976	hemangioma capilar de la parótida

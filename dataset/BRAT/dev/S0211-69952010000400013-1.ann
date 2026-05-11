@@ -1,0 +1,11 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	56 años
+T3	ENFERMEDAD 35 38	SSp
+T4	ENFERMEDAD 646 690	infección activa en arcada dentaria inferior
+T5	ENFERMEDAD 725 742	lesiones cutáneas
+T6	PROCEDIMIENTO 833 858	perfil hepático, lipídico
+T7	ENFERMEDAD 1162 1165	SSp
+T8	PROCEDIMIENTO 1293 1308	ecografía renal
+T9	ENFERMEDAD 1481 1483	GN
+T10	ENFERMEDAD 2299 2364	Glomérulos con masivos trombos intracapilares de inmunoglobulinas
+T11	ENFERMEDAD 2379 2425	glomerulopatía crioglobulinémica asociada a SS

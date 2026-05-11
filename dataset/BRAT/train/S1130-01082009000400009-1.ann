@@ -1,0 +1,15 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	50 años
+T3	ENFERMEDAD 35 86	enfermedad de Crohn con afectación ileal y perianal
+T4	ENFERMEDAD 749 777	orificio fistuloso en glúteo
+T5	PROCEDIMIENTO 1593 1616	ecografia Doppler renal
+T6	PROCEDIMIENTO 2049 2068	TAC abdominopélvico
+T7	ENFERMEDAD 2273 2282	neoplasia
+T8	ENFERMEDAD 2327 2382	adenopatías en cadena mesentérica, iliacas e inguinales
+T9	ENFERMEDAD 2397 2415	lesión perirrectal
+T10	ENFERMEDAD 2468 2475	absceso
+T11	ENFERMEDAD 2478 2494	fístula perianal
+T12	PROCEDIMIENTO 2528 2548	hallazgo radiológico
+T13	PROCEDIMIENTO 2605 2632	resonancia abdomino-pélvica
+T14	ENFERMEDAD 2650 2669	enfermedad perianal
+T15	ENFERMEDAD 2949 3127	plasmocitoma plasmoblástico con predominio de cadenas ligeras tipo lamda que infiltraba íleon terminal y ciego, raíz del mesenterio, ganglios linfáticos abdominales y médula ósea

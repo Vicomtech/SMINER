@@ -1,0 +1,23 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	71 años
+T3	ENFERMEDAD 604 615	adenopatías
+T4	ENFERMEDAD 617 655	hematomas en ambos miembros superiores
+T5	ENFERMEDAD 686 720	hemiescroto derecho presenta edema
+T6	ENFERMEDAD 899 919	próstata adenomatosa
+T7	PROCEDIMIENTO 1232 1252	Radiografía de tórax
+T8	PROCEDIMIENTO 1282 1304	radiografía de abdomen
+T9	PROCEDIMIENTO 1313 1338	Ecografía renal y vesical
+T10	PROCEDIMIENTO 1387 1407	Ecografía testicular
+T11	ENFERMEDAD 1608 1617	hidrocele
+T12	ENFERMEDAD 1651 1669	absceso testicular
+T13	ENFERMEDAD 1677 1700	tuberculosis testicular
+T14	ENFERMEDAD 1715 1731	tumor testicular
+T15	ENFERMEDAD 1837 1852	tumor testículo
+T16	ENFERMEDAD 2213 2240	linfoma testicular primario
+T17	PROCEDIMIENTO 2254 2289	TAC de cuerpo completo de estadiaje
+T18	ENFERMEDAD 2304 2318	esplenomegalia
+T19	ENFERMEDAD 2330 2359	adenopatías retroperitoneales
+T20	ENFERMEDAD 2725 2752	linfoma testicular primario
+T21	PROCEDIMIENTO 3419 3430	fibroscopia
+T22	ENFERMEDAD 3445 3480	lesión polipoidea en seno piriforme
+T23	PROCEDIMIENTO 3485 3497	TAC cervical

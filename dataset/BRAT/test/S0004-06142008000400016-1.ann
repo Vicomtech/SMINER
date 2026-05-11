@@ -1,0 +1,13 @@
+T1	SEXO 26 31	varón
+T2	EDAD 35 42	70 años
+T3	EDAD 35 37	70
+T4	ENFERMEDAD 80 103	adenocarcinoma gástrico
+T5	ENFERMEDAD 119 140	carcinoma de próstata
+T6	ENFERMEDAD 280 319	ganglio linfático afectado por el tumor
+T7	ENFERMEDAD 471 518	lesión exofítica no dolorosa a nivel del glande
+T8	ENFERMEDAD 606 617	traumatismo
+T9	ENFERMEDAD 761 788	dorso del glande una lesión
+T10	ENFERMEDAD 1512 1520	melanoma
+T11	ENFERMEDAD 1735 1740	tumor
+T12	PROCEDIMIENTO 1753 1772	TAC tóracoabdominal
+T13	ENFERMEDAD 2003 2011	melanoma

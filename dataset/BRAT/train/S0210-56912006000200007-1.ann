@@ -1,0 +1,13 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	44 años
+T3	PROCEDIMIENTO 572 590	electrocardiograma
+T4	PROCEDIMIENTO 592 595	ECG
+T5	PROCEDIMIENTO 1717 1737	radiografía de tórax
+T6	PROCEDIMIENTO 1780 1783	ECG
+T7	PROCEDIMIENTO 1976 1979	ECG
+T8	PROCEDIMIENTO 2950 2953	ECG
+T9	ENFERMEDAD 3339 3415	neumonía por Staphylococcus aureus, Klebsiella oxytoca y Serratia marcescens
+T10	ENFERMEDAD 3514 3535	necrosis renal masiva
+T11	ENFERMEDAD 3537 3571	necrosis centrolobulillar hepática
+T12	ENFERMEDAD 3605 3631	infarto agudo de miocardio
+T13	ENFERMEDAD 3633 3652	trombosis coronaria

@@ -1,0 +1,16 @@
+T1	SEXO 27 32	mujer
+T2	EDAD 36 43	91 años
+T3	ENFERMEDAD 202 217	ictus isquémico
+T4	PROCEDIMIENTO 1473 1502	radiografía simple de abdomen
+T5	ENFERMEDAD 1616 1637	cistitis enfisematosa
+T6	PROCEDIMIENTO 1644 1663	ecografía abdominal
+T7	ENFERMEDAD 1756 1822	dilatación de la vesícula y de la vía biliar intra y extrahepática
+T8	ENFERMEDAD 1839 1855	coledocolitiasis
+T9	ENFERMEDAD 2109 2130	cistitis enfisematosa
+T10	PROCEDIMIENTO 2307 2326	TC abdómino-pélvico
+T11	ENFERMEDAD 2358 2379	cistitis enfisematosa
+T12	PROCEDIMIENTO 2441 2475	colangiopancreatografía retrógrada
+T13	ENFERMEDAD 2520 2553	cálculos a nivel de la vía biliar
+T14	PROCEDIMIENTO 2586 2595	ecografía
+T15	PROCEDIMIENTO 2913 2932	TC abdómino-pélvica
+T16	ENFERMEDAD 2961 2969	lesiones

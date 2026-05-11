@@ -1,0 +1,23 @@
+T1	EDAD 12 19	25 años
+T2	PROCEDIMIENTO 77 101	estudio ultrasonográfico
+T3	ENFERMEDAD 131 149	neoplasia en teste
+T4	ENFERMEDAD 348 377	testículo derecho en ascensor
+T5	ENFERMEDAD 428 438	meningitis
+T6	PROCEDIMIENTO 621 630	ecografía
+T7	PROCEDIMIENTO 632 652	marcadores tumorales
+T8	PROCEDIMIENTO 655 675	estudio de extensión
+T9	PROCEDIMIENTO 685 715	Tomografía Axial Computerizada
+T10	PROCEDIMIENTO 853 862	ecografía
+T11	ENFERMEDAD 955 971	tumor testicular
+T12	ENFERMEDAD 980 1013	microcalcificaciones en testículo
+T13	ENFERMEDAD 1040 1051	adenopatías
+T14	ENFERMEDAD 1054 1064	metástasis
+T15	PROCEDIMIENTO 1071 1098	TAC toraco-abdomino-pélvico
+T16	ENFERMEDAD 1222 1238	Seminoma clásico
+T17	ENFERMEDAD 1352 1368	Seminoma clásico
+T18	PROCEDIMIENTO 1444 1468	estudio ultrasonográfico
+T19	ENFERMEDAD 1550 1559	neoplasia
+T20	ENFERMEDAD 1726 1750	Seminoma de tipo clásico
+T21	ENFERMEDAD 1764 1808	Neoplasia Intratubular de Células Germinales
+T22	PROCEDIMIENTO 2100 2127	TAC toraco-abdomino-pélvico
+T23	ENFERMEDAD 2450 2499	recaída adenopática abdominal de seminoma clásico

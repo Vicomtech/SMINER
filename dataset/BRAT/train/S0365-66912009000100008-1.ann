@@ -1,0 +1,21 @@
+T1	SEXO 9 14	varón
+T2	EDAD 18 25	28 años
+T3	ENFERMEDAD 47 76	traumatismo contuso en su ojo
+T4	ENFERMEDAD 277 292	edema de Berlin
+T5	ENFERMEDAD 684 708	pliegues retinocoroideos
+T6	ENFERMEDAD 711 726	edema de papila
+T7	PROCEDIMIENTO 813 825	gonioscópico
+T8	ENFERMEDAD 904 915	traumatismo
+T9	PROCEDIMIENTO 934 960	biomicroscopía ultrasónica
+T10	PROCEDIMIENTO 962 965	BMU
+T11	ENFERMEDAD 983 1010	desgarro de la raíz de iris
+T12	ENFERMEDAD 1032 1061	desprendimiento ciliocoroideo
+T13	PROCEDIMIENTO 1074 1105	tomografía de coherencia óptica
+T14	PROCEDIMIENTO 1107 1110	OCT
+T15	PROCEDIMIENTO 1240 1343	ciclopexia transescleral con láser diodo de contacto utilizando la sonda G del láser diodo Oculight SLx
+T16	PROCEDIMIENTO 1606 1609	BMU
+T17	ENFERMEDAD 1844 1859	edema de papila
+T18	ENFERMEDAD 1861 1886	pliegues coriorretinianos
+T19	PROCEDIMIENTO 1917 1920	BMU
+T20	ENFERMEDAD 1976 1993	sinequia anterior
+T21	ENFERMEDAD 2027 2051	desprendimiento coroideo

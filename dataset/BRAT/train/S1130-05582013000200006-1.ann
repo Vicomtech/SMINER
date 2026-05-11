@@ -1,0 +1,24 @@
+T1	SEXO 18 23	varón
+T2	EDAD 27 34	61 años
+T3	ENFERMEDAD 210 225	carcinoma renal
+T4	ENFERMEDAD 254 269	carcinoma renal
+T5	ENFERMEDAD 280 282	M1
+T6	ENFERMEDAD 326 362	metástasis suprarrenales bilaterales
+T7	ENFERMEDAD 364 399	lesión metastásica a nivel pulmonar
+T8	ENFERMEDAD 581 602	lesiones metastásicas
+T9	PROCEDIMIENTO 633 731	tumoración parotídea se realiza una punción -aspiración con aguja fina (PAAF) guiada por ecografía
+T10	PROCEDIMIENTO 722 731	ecografía
+T11	ENFERMEDAD 747 776	metástasis de carcinoma renal
+T12	PROCEDIMIENTO 783 806	estudio de la extensión
+T13	PROCEDIMIENTO 835 869	resonancia magnética (RM) cervical
+T14	PROCEDIMIENTO 857 859	RM
+T15	PROCEDIMIENTO 1085 1121	tomografía por emisión de positrones
+T16	PROCEDIMIENTO 1123 1126	PET
+T17	ENFERMEDAD 1153 1193	lesión hipermetabólica a nivel parotídeo
+T18	ENFERMEDAD 1217 1236	proceso metastásico
+T19	ENFERMEDAD 1285 1292	tumores
+T20	ENFERMEDAD 1390 1428	afectación de ambos lóbulos parotídeos
+T21	ENFERMEDAD 1528 1577	metástasis de carcinoma de células claras renales
+T22	PROCEDIMIENTO 1825 1852	radioterapia postoperatoria
+T23	ENFERMEDAD 1911 1949	seroma a nivel de la herida quirúrgica
+T24	ENFERMEDAD 2077 2084	heridas

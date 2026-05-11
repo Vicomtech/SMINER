@@ -1,0 +1,24 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	65 años
+T3	PROCEDIMIENTO 170 188	TC toracoabdominal
+T4	PROCEDIMIENTO 498 511	TC de columna
+T5	PROCEDIMIENTO 504 542	columna y Resonancia Magnética Nuclear
+T6	PROCEDIMIENTO 544 547	RMN
+T7	ENFERMEDAD 552 574	patología degenerativa
+T8	ENFERMEDAD 576 600	estenosis de canal L4-L5
+T9	ENFERMEDAD 603 620	espondiloartrosis
+T10	PROCEDIMIENTO 1310 1312	TC
+T11	PROCEDIMIENTO 1332 1335	RMN
+T12	ENFERMEDAD 1476 1482	lesión
+T13	ENFERMEDAD 1547 1568	infiltración hepática
+T14	ENFERMEDAD 1634 1656	adenopatías retrocavas
+T15	ENFERMEDAD 1658 1673	derrame pleural
+T16	PROCEDIMIENTO 1819 1833	TAC Multicorte
+T17	ENFERMEDAD 2346 2412	tumoración renal que infiltra el hígado (segmento VII) y diafragma
+T18	ENFERMEDAD 2425 2463	adenopatías patológicas en hilio renal
+T19	ENFERMEDAD 2829 2886	cáncer de células renales tipo convencional de alto grado
+T20	ENFERMEDAD 3061 3111	metástasis en un ganglio linfático del hilio renal
+T21	PROCEDIMIENTO 3397 3399	TC
+T22	ENFERMEDAD 3471 3494	derrame pleural derecho
+T23	ENFERMEDAD 3499 3549	lesiones nodulares pleurales basales y posteriores
+T24	ENFERMEDAD 3602 3616	adenocarcinoma

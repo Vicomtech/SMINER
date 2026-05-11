@@ -1,0 +1,19 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	39 años
+T3	ENFERMEDAD 48 69	tuberculosis pulmonar
+T4	PROCEDIMIENTO 195 214	ecografía abdominal
+T5	ENFERMEDAD 241 271	ureterohidronefrosis bilateral
+T6	PROCEDIMIENTO 851 868	gammagrafía renal
+T7	PROCEDIMIENTO 1039 1058	ecografía abdominal
+T8	PROCEDIMIENTO 1093 1110	gammagrafía renal
+T9	PROCEDIMIENTO 1428 1449	urografía intravenosa
+T10	ENFERMEDAD 1470 1482	riñón mastic
+T11	ENFERMEDAD 1493 1531	estenosis de los últimos cms de uréter
+T12	ENFERMEDAD 1654 1677	desinserción del uréter
+T13	PROCEDIMIENTO 1800 1822	nefrostomía en raqueta
+T14	PROCEDIMIENTO 1903 1925	nefrostomía en raqueta
+T15	ENFERMEDAD 2157 2184	retracción vesical completa
+T16	ENFERMEDAD 2586 2601	útero miomatoso
+T17	PROCEDIMIENTO 2950 2960	Cistograma
+T18	ENFERMEDAD 3047 3070	reflujo vésico-ureteral
+T19	PROCEDIMIENTO 3283 3294	cistografía

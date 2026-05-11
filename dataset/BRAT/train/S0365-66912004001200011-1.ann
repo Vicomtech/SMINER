@@ -1,0 +1,13 @@
+T1	SEXO 9 14	varón
+T2	EDAD 18 25	52 años
+T3	ENFERMEDAD 171 186	carcinoma renal
+T4	ENFERMEDAD 232 251	metástasis pulmonar
+T5	PROCEDIMIENTO 321 346	exploración oftalmológica
+T6	PROCEDIMIENTO 490 517	funduscopia del ojo derecho
+T7	ENFERMEDAD 669 694	desprendimiento de retina
+T8	PROCEDIMIENTO 818 834	ecografía modo B
+T9	PROCEDIMIENTO 948 959	angiografía
+T10	ENFERMEDAD 1279 1285	lesión
+T11	ENFERMEDAD 1567 1596	metástasis de carcinoma renal
+T12	ENFERMEDAD 1628 1651	infiltrar nervio óptico
+T13	ENFERMEDAD 1860 1879	metástasis coroidea

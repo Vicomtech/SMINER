@@ -1,0 +1,8 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	40 años
+T3	ENFERMEDAD 156 170	otitis externa
+T4	ENFERMEDAD 695 714	nistagmo horizontal
+T5	ENFERMEDAD 1260 1287	parálisis facial periférica
+T6	PROCEDIMIENTO 1505 1516	audiometría
+T7	PROCEDIMIENTO 1655 1664	otoscopia
+T8	ENFERMEDAD 1740 1773	vesículas en el pabellón auricula

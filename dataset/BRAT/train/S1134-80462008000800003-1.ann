@@ -1,0 +1,10 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	39 años
+T3	ENFERMEDAD 594 598	SDRC
+T4	PROCEDIMIENTO 816 903	se monitorizó a la paciente con electrocardiograma, presión arterial y saturación de O2
+T5	PROCEDIMIENTO 848 866	electrocardiograma
+T6	ENFERMEDAD 1366 1384	Síndrome de Horner
+T7	PROCEDIMIENTO 1930 1933	ECG
+T8	PROCEDIMIENTO 1935 1953	examen neurológico
+T9	PROCEDIMIENTO 1960 1971	TAC craneal
+T10	PROCEDIMIENTO 2041 2058	pruebas tiroideas

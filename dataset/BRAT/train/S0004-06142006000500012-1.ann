@@ -1,0 +1,26 @@
+T1	SEXO 15 20	varón
+T2	EDAD 24 31	53 años
+T3	ENFERMEDAD 159 168	neoplasia
+T4	PROCEDIMIENTO 262 281	Ecografía abdominal
+T5	PROCEDIMIENTO 353 356	TAC
+T6	PROCEDIMIENTO 359 361	RM
+T7	ENFERMEDAD 581 644	trombosis tumoral de la vena renal derecha y cava infrahepática
+T8	ENFERMEDAD 665 676	adenopatías
+T9	ENFERMEDAD 680 690	metástasis
+T10	ENFERMEDAD 911 946	carcinoma de células renales claras
+T11	ENFERMEDAD 979 1034	invasión de hilio renal, grasa perinéfrica y vena renal
+T12	ENFERMEDAD 1051 1074	metastásica de ganglios
+T13	ENFERMEDAD 1163 1165	M0
+T14	PROCEDIMIENTO 1395 1407	RM de pelvis
+T15	ENFERMEDAD 1519 1548	metástasis de carcinoma renal
+T16	ENFERMEDAD 1584 1590	lesión
+T17	ENFERMEDAD 1726 1767	metástasis de carcinoma de células claras
+T18	PROCEDIMIENTO 2250 2260	TC craneal
+T19	ENFERMEDAD 2261 2303	lesiones en cerebelo y hemisferio cerebral
+T20	ENFERMEDAD 2327 2337	metástasis
+T21	PROCEDIMIENTO 2353 2364	TC torácico
+T22	ENFERMEDAD 2394 2412	nódulos pulmonares
+T23	ENFERMEDAD 2415 2458	microadenopatías paratraqueales bilaterales
+T24	ENFERMEDAD 2475 2485	metástasis
+T25	ENFERMEDAD 2558 2573	carcinoma renal
+T26	ENFERMEDAD 2626 2644	metástasis en pene

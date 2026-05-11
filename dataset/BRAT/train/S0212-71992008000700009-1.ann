@@ -1,0 +1,18 @@
+T1	SEXO 3 8	varón
+T2	EDAD 12 19	67 años
+T3	ENFERMEDAD 144 173	diplopia en la mirada extrema
+T4	ENFERMEDAD 363 385	edema de la conjuntiva
+T5	ENFERMEDAD 375 403	conjuntiva que se prolapsaba
+T6	PROCEDIMIENTO 456 468	TC de órbita
+T7	ENFERMEDAD 483 508	afectación intraorbitaria
+T8	PROCEDIMIENTO 1545 1619	exploración pulmonar, cardiaca, abdominal y de las extremidades inferiores
+T9	PROCEDIMIENTO 1710 1732	estudio de coagulación
+T10	PROCEDIMIENTO 1766 1786	marcadores tumorales
+T11	PROCEDIMIENTO 1835 1855	radiografía de tórax
+T12	PROCEDIMIENTO 1933 1952	TC cérvico-torácica
+T13	ENFERMEDAD 2038 2094	conglomerado adenopático ocupando el mediastino anterior
+T14	PROCEDIMIENTO 2251 2270	TC cráneo-orbitaria
+T15	ENFERMEDAD 2291 2301	exoftalmos
+T16	ENFERMEDAD 2373 2388	tumor orbitario
+T17	ENFERMEDAD 2434 2466	masa adenopática latero-cervical
+T18	ENFERMEDAD 2494 2537	metástasis de carcinoma de células pequeñas

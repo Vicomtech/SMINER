@@ -1,0 +1,18 @@
+T1	EDAD 39 46	26 años
+T2	PROCEDIMIENTO 588 606	imagen radiológica
+T3	ENFERMEDAD 620 626	lesión
+T4	PROCEDIMIENTO 724 727	TAC
+T5	ENFERMEDAD 781 787	lesión
+T6	PROCEDIMIENTO 840 842	RM
+T7	ENFERMEDAD 872 899	edema óseo en el escafoides
+T8	ENFERMEDAD 931 940	sinovitis
+T9	ENFERMEDAD 990 996	lesión
+T10	ENFERMEDAD 1006 1016	encondroma
+T11	ENFERMEDAD 1018 1036	ganglión intraóseo
+T12	ENFERMEDAD 1081 1087	lesión
+T13	ENFERMEDAD 1469 1475	lesión
+T14	ENFERMEDAD 2197 2219	quistes aneurismáticos
+T15	ENFERMEDAD 2258 2295	condroblastoma de escafoides carpiano
+T16	PROCEDIMIENTO 2579 2597	imagen radiológica
+T17	PROCEDIMIENTO 2624 2652	autoinjerto de cresta iliaca
+T18	PROCEDIMIENTO 2842 2875	imagen radiológica del escafoides

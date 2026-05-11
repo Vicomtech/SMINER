@@ -1,0 +1,10 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	75 años
+T3	ENFERMEDAD 70 94	trauma cráneo-encefálico
+T4	ENFERMEDAD 96 161	fracturas en extremidades superior e inferior derechas y costales
+T5	ENFERMEDAD 167 186	enfisema subcutáneo
+T6	PROCEDIMIENTO 293 324	estudios de imagen de la pelvis
+T7	ENFERMEDAD 341 420	fractura cerrada de huesos pelvianos con esquirla ósea improntando en la vejiga
+T8	PROCEDIMIENTO 460 463	TAC
+T9	ENFERMEDAD 485 510	lesión vesical penetrante
+T10	ENFERMEDAD 608 669	perforación de la pared vesical anterior por la esquirla ósea

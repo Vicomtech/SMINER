@@ -1,0 +1,14 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	38 años
+T3	PROCEDIMIENTO 613 659	tomografía computarizada (TC) abdomino-pélvico
+T4	PROCEDIMIENTO 639 641	TC
+T5	ENFERMEDAD 675 704	hematoma subcapsular hepático
+T6	ENFERMEDAD 977 1006	hematoma subcapsular hepático
+T7	PROCEDIMIENTO 1025 1027	TC
+T8	PROCEDIMIENTO 1296 1306	ecográfica
+T9	ENFERMEDAD 1853 1866	Hemoperitoneo
+T10	ENFERMEDAD 1969 2002	desgarro de la cápsula de Glisson
+T11	ENFERMEDAD 2102 2212	hematoma subcapsular extendido a casi la totalidad de la cara superior y posterior del lóbulo derecho hepático
+T12	ENFERMEDAD 2651 2679	rotura espontánea del hígado
+T13	ENFERMEDAD 2812 2838	rotura espontánea hepática
+T14	ENFERMEDAD 2857 2877	hematoma subcapsular

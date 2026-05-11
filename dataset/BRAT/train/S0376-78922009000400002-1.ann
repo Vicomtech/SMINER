@@ -1,0 +1,7 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	70 años
+T3	ENFERMEDAD 257 299	cuadro séptico con origen en el mediastino
+T4	ENFERMEDAD 327 344	herida quirúrgica
+T5	ENFERMEDAD 850 882	herniación de un lóbulo pulmonar
+T6	ENFERMEDAD 1068 1087	herniación pulmonar
+T7	ENFERMEDAD 1409 1417	neumonía

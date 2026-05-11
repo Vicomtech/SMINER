@@ -1,0 +1,10 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 21 28	65 años
+T3	ENFERMEDAD 377 392	edema de papila
+T4	ENFERMEDAD 403 423	exudado subretiniano
+T5	PROCEDIMIENTO 428 453	TAC y RNM órbito-cerebral
+T6	PROCEDIMIENTO 533 553	radiografía de tórax
+T7	PROCEDIMIENTO 750 770	radiografía de tórax
+T8	PROCEDIMIENTO 805 819	punción de LCR
+T9	PROCEDIMIENTO 911 933	electroforesis del LCR
+T10	ENFERMEDAD 1105 1124	tuberculosis ocular

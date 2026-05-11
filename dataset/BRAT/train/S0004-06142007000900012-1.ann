@@ -1,0 +1,9 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	67 años
+T3	ENFERMEDAD 72 96	hernia discal y de hiato
+T4	ENFERMEDAD 98 124	fractura de tibia y peroné
+T5	PROCEDIMIENTO 214 232	estudio ecográfico
+T6	PROCEDIMIENTO 307 310	TAC
+T7	ENFERMEDAD 493 504	adenopatías
+T8	ENFERMEDAD 575 587	hipernefroma
+T9	ENFERMEDAD 930 939	quísticas

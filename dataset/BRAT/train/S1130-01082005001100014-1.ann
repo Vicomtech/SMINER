@@ -1,0 +1,12 @@
+T1	EDAD 12 19	67 años
+T2	ENFERMEDAD 454 489	lesión submucosa en fundus gástrico
+T3	ENFERMEDAD 535 545	ulceración
+T4	ENFERMEDAD 634 668	lesión submucosa gástrica ulcerada
+T5	ENFERMEDAD 717 735	sangrado digestivo
+T6	PROCEDIMIENTO 755 775	ecoendoscopia radial
+T7	ENFERMEDAD 1019 1077	gástrica presentaba una excavación secundaria a una úlcera
+T8	PROCEDIMIENTO 1179 1205	diagnóstico ecoendoscópico
+T9	ENFERMEDAD 1209 1255	tumor gástrico submucoso estromal (tumor GIST)
+T10	ENFERMEDAD 1244 1254	tumor GIST
+T11	ENFERMEDAD 1377 1401	complicación hemorrágica
+T12	ENFERMEDAD 1563 1582	schwannoma gástrico

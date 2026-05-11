@@ -1,0 +1,14 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	26 años
+T3	PROCEDIMIENTO 92 108	prueba de imagen
+T4	ENFERMEDAD 217 220	EII
+T5	ENFERMEDAD 287 315	púrpura de Schonleich-Henoch
+T6	ENFERMEDAD 332 357	enfermedad de Crohn ileal
+T7	ENFERMEDAD 504 507	EII
+T8	PROCEDIMIENTO 545 569	tomografía computerizada
+T9	PROCEDIMIENTO 571 573	TC
+T10	ENFERMEDAD 675 694	enfermedad de Crohn
+T11	ENFERMEDAD 706 712	lesión
+T12	PROCEDIMIENTO 815 893	crura diafragmática izquierda. Se realizó una punción percutánea guiada por TC
+T13	ENFERMEDAD 1545 1564	quiste broncogénico
+T14	ENFERMEDAD 1695 1713	formación quística

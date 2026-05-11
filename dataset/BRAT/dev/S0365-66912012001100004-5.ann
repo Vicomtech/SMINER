@@ -1,0 +1,9 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	21 años
+T3	ENFERMEDAD 57 84	hemangioblastoma cerebeloso
+T4	PROCEDIMIENTO 187 212	exploración oftalmológica
+T5	ENFERMEDAD 234 255	HCR temporal superior
+T6	ENFERMEDAD 311 314	HCR
+T7	PROCEDIMIENTO 426 437	angiografía
+T8	PROCEDIMIENTO 504 529	exploración oftalmológica
+T9	PROCEDIMIENTO 559 572	OCT de mácula

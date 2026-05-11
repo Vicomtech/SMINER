@@ -1,0 +1,6 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	61 años
+T3	PROCEDIMIENTO 1056 1090	tomografía computarizada abdominal
+T4	ENFERMEDAD 1150 1173	líquido libre abdominal
+T5	ENFERMEDAD 1189 1207	pancreatitis aguda
+T6	ENFERMEDAD 1322 1337	litiasis biliar

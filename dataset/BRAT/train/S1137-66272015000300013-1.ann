@@ -1,0 +1,24 @@
+T1	SEXO 15 20	varón
+T2	EDAD 24 31	59 años
+T3	ENFERMEDAD 50 79	carcinoma escamoso de laringe
+T4	ENFERMEDAD 334 381	carcinoma escamoso infiltrante en hemiepiglotis
+T5	ENFERMEDAD 404 509	ganglios linfáticos positivos de la cadena yugular interna, subdigástricos y supraclaviculares izquierdos
+T6	ENFERMEDAD 724 742	diplopia binocular
+T7	ENFERMEDAD 792 839	oftalmoparesia del III, IV y VI pares craneales
+T8	PROCEDIMIENTO 854 888	resonancia magnética (RM) cerebral
+T9	PROCEDIMIENTO 876 878	RM
+T10	PROCEDIMIENTO 1110 1132	ventana ósea de la TAC
+T11	ENFERMEDAD 1153 1169	lesiones líticas
+T12	ENFERMEDAD 1173 1207	invasión del ala o seno esfenoidal
+T13	PROCEDIMIENTO 1212 1239	TAC toraco-abdomino-pélvica
+T14	ENFERMEDAD 1300 1310	schwannoma
+T15	ENFERMEDAD 1312 1322	meningioma
+T16	ENFERMEDAD 1325 1335	metástasis
+T17	ENFERMEDAD 1453 1492	invasión tumoral del espacio intradural
+T18	ENFERMEDAD 1532 1550	carcinoma escamoso
+T19	PROCEDIMIENTO 1581 1612	radioterapia a titulo paliativo
+T20	PROCEDIMIENTO 1726 1738	RM de raquis
+T21	ENFERMEDAD 1746 1790	lesiones focales en los cuerpos D4, D6 y D10
+T22	ENFERMEDAD 1806 1828	implantes metastásicos
+T23	ENFERMEDAD 1905 1918	oftalmoplejía
+T24	ENFERMEDAD 2032 2063	metástasis en el seno cavernoso

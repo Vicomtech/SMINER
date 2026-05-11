@@ -1,0 +1,8 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	38 años
+T3	ENFERMEDAD 57 124	traumatismo penetrante ocular por un fragmento de una pinza de ropa
+T4	ENFERMEDAD 150 218	perforación a nivel corneal con afectación del iris y del cristalino
+T5	ENFERMEDAD 451 457	lesión
+T6	PROCEDIMIENTO 468 511	imágenes del segmento anterior mediante OCT
+T7	PROCEDIMIENTO 516 519	OCT
+T8	PROCEDIMIENTO 553 575	iridectomía traumática

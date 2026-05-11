@@ -1,0 +1,13 @@
+T1	SEXO 9 18	masculino
+T2	EDAD 22 29	14 años
+T3	EDAD 22 24	14
+T4	PROCEDIMIENTO 483 501	estudio ecográfico
+T5	PROCEDIMIENTO 699 706	doppler
+T6	ENFERMEDAD 739 763	lesiones en el epidídimo
+T7	ENFERMEDAD 821 845	testículo supernumerario
+T8	PROCEDIMIENTO 901 929	resonancia nuclear magnética
+T9	PROCEDIMIENTO 931 934	RNM
+T10	ENFERMEDAD 1055 1081	testículos y uno adicional
+T11	ENFERMEDAD 1109 1120	adenopatías
+T12	ENFERMEDAD 1464 1486	adenopatías inguinales
+T13	ENFERMEDAD 2062 2068	lesión

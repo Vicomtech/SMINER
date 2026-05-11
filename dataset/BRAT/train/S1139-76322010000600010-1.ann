@@ -1,0 +1,11 @@
+T1	SEXO 0 4	Niño
+T2	EDAD 8 17	ocho años
+T3	ENFERMEDAD 121 154	tumoración en el párpado inferior
+T4	ENFERMEDAD 419 488	ulceraciones en la superficie cutánea y en la mucosa de dicho párpado
+T5	ENFERMEDAD 507 544	adenopatías en ambos lados del cuello
+T6	ENFERMEDAD 795 813	proceso infeccioso
+T7	ENFERMEDAD 1040 1060	proceso neoformativo
+T8	ENFERMEDAD 1412 1418	úlcera
+T9	ENFERMEDAD 1822 1837	lesión ulcerada
+T10	ENFERMEDAD 1873 1899	infección por herpes virus
+T11	ENFERMEDAD 2080 2109	cicatrizaron las ulceraciones

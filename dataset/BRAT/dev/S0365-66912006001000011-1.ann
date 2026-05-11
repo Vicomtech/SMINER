@@ -1,0 +1,6 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	46 años
+T3	PROCEDIMIENTO 480 505	exploración oftalmológica
+T4	ENFERMEDAD 692 698	ptosis
+T5	PROCEDIMIENTO 1017 1081	tomografía computada de ambas órbitas con cortes axial y coronal
+T6	ENFERMEDAD 2191 2216	mucocele del seno frontal

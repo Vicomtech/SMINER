@@ -1,0 +1,23 @@
+T1	EDAD 12 19	35 años
+T2	PROCEDIMIENTO 120 130	ecográfico
+T3	ENFERMEDAD 146 168	neoplasia de testículo
+T4	ENFERMEDAD 216 239	criptorquidia bilateral
+T5	EDAD 280 281	6
+T6	EDAD 284 290	8 años
+T7	EDAD 354 361	20 años
+T8	ENFERMEDAD 430 438	litiasis
+T9	EDAD 511 518	28 años
+T10	PROCEDIMIENTO 789 817	ecografía-doppler testicular
+T11	ENFERMEDAD 931 947	tumor testicular
+T12	ENFERMEDAD 950 966	quiste de cordón
+T13	ENFERMEDAD 1059 1088	quiste de epidídimo en cabeza
+T14	PROCEDIMIENTO 1217 1228	Rx de tórax
+T15	PROCEDIMIENTO 1248 1275	TAC toraco-abdómino-pélvico
+T16	ENFERMEDAD 1293 1303	metástasis
+T17	PROCEDIMIENTO 1398 1418	marcadores tumorales
+T18	ENFERMEDAD 2100 2126	Tumor de células de Leydig
+T19	ENFERMEDAD 2157 2201	infiltración del epidídimo, túnica albugínea
+T20	ENFERMEDAD 2489 2534	hiperplasia de células de Leydig intersticial
+T21	PROCEDIMIENTO 2624 2645	evidencia radiológica
+T22	ENFERMEDAD 2649 2659	metástasis
+T23	PROCEDIMIENTO 2662 2682	marcadores tumorales

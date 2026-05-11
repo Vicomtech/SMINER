@@ -1,0 +1,17 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	47 años
+T3	PROCEDIMIENTO 426 447	exploración abdominal
+T4	ENFERMEDAD 459 503	cicatriz de laparotomía media infraumbilical
+T5	ENFERMEDAD 636 665	hernias inguinales o crurales
+T6	PROCEDIMIENTO 842 871	radiografía simple de abdomen
+T7	ENFERMEDAD 890 922	suboclusión de intestino delgado
+T8	ENFERMEDAD 926 938	colelitiasis
+T9	PROCEDIMIENTO 943 946	TAC
+T10	ENFERMEDAD 1051 1069	torsión intestinal
+T11	ENFERMEDAD 1442 1472	oclusión intestinal por bridas
+T12	ENFERMEDAD 1643 1692	asa de intestino delgado estrangulada y necrosada
+T13	ENFERMEDAD 2186 2196	herniación
+T14	ENFERMEDAD 2515 2526	perforación
+T15	ENFERMEDAD 2796 2834	obstrucción y estrangulación del ileon
+T16	ENFERMEDAD 2843 2915	hernia interna a través de la hoja derecha del ligamento ancho del útero
+T17	ENFERMEDAD 2979 2994	ileon necrosado

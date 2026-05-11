@@ -1,0 +1,39 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	73 años
+T3	ENFERMEDAD 397 423	Adenocarcinoma de Próstata
+T4	PROCEDIMIENTO 612 631	TC tóraco-abdominal
+T5	PROCEDIMIENTO 832 903	RT. Se programa una dosis de 70 Gy sobre próstata y vesículas seminales
+T6	PROCEDIMIENTO 1062 1064	TC
+T7	ENFERMEDAD 1234 1250	masa adenopática
+T8	ENFERMEDAD 1257 1276	neoplasia primitiva
+T9	ENFERMEDAD 1401 1413	hipernefroma
+T10	ENFERMEDAD 1456 1485	adenopatías retroperitoneales
+T11	PROCEDIMIENTO 1556 1558	TC
+T12	PROCEDIMIENTO 1583 1612	irradiación sobre la próstata
+T13	ENFERMEDAD 1760 1775	lesión torácica
+T14	ENFERMEDAD 1877 1904	carcinoma de células claras
+T15	ENFERMEDAD 1921 1950	metástasis de Carcinoma Renal
+T16	ENFERMEDAD 2080 2108	carcinoma de células renales
+T17	ENFERMEDAD 2127 2159	invade tejido adiposo perirrenal
+T18	PROCEDIMIENTO 2206 2246	cirugía sobre la metástasis mediastínica
+T19	ENFERMEDAD 2223 2246	metástasis mediastínica
+T20	PROCEDIMIENTO 2265 2267	TC
+T21	ENFERMEDAD 2381 2409	infiltra región mediastínica
+T22	ENFERMEDAD 2718 2810	tumor mediastínico de 5 cm que invade parénquima pulmonar y cara superior del cayado aórtico
+T23	ENFERMEDAD 2826 2852	placa de arterioesclerosis
+T24	ENFERMEDAD 3032 3051	lesión mediastínica
+T25	PROCEDIMIENTO 3444 3460	gammagrafía ósea
+T26	PROCEDIMIENTO 3575 3577	TC
+T27	PROCEDIMIENTO 3588 3590	TC
+T28	ENFERMEDAD 3881 3902	metástasis pulmonares
+T29	ENFERMEDAD 4020 4050	infiltración del músculo psoas
+T30	PROCEDIMIENTO 4112 4114	TC
+T31	ENFERMEDAD 4214 4224	metástasis
+T32	PROCEDIMIENTO 4332 4357	confirmación gammagráfica
+T33	PROCEDIMIENTO 4578 4601	TC torácica y abdominal
+T34	ENFERMEDAD 4644 4664	adenopatías axilares
+T35	ENFERMEDAD 4721 4729	lesiones
+T36	PROCEDIMIENTO 4741 4752	radiológica
+T37	PROCEDIMIENTO 4805 4807	TC
+T38	ENFERMEDAD 4901 4917	tumor prostático
+T39	PROCEDIMIENTO 5006 5022	gammagrafía ósea

@@ -1,0 +1,14 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 18 25	36 años
+T3	PROCEDIMIENTO 395 417	angiofluoresceingrafía
+T4	PROCEDIMIENTO 419 422	AFG
+T5	PROCEDIMIENTO 877 897	radiografía de tórax
+T6	ENFERMEDAD 1062 1076	pérdida visual
+T7	ENFERMEDAD 1567 1629	alteración del epitelio pigmentario retiniano (EPR) macular AO
+T8	ENFERMEDAD 2073 2124	levantamiento del neuroepitelio yuxtafoveolar nasal
+T9	PROCEDIMIENTO 2138 2169	tomografía de coherencia óptica
+T10	ENFERMEDAD 2213 2218	MNVSR
+T11	ENFERMEDAD 2338 2343	MNVSR
+T12	ENFERMEDAD 2714 2736	atrofia peripapilar AO
+T13	ENFERMEDAD 2742 2774	afectación del haz papilomacular
+T14	ENFERMEDAD 2793 2855	lesiones blanquecinas inactivas, inferiores a la mácula del OI

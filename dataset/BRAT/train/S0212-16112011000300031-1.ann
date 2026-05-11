@@ -1,0 +1,9 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	31 años
+T3	PROCEDIMIENTO 621 624	EDA
+T4	PROCEDIMIENTO 704 733	estudio gastroesofagoduodenal
+T5	ENFERMEDAD 750 791	dilatación de la segunda porción duodenal
+T6	ENFERMEDAD 845 868	pinza aorto-mesentérica
+T7	PROCEDIMIENTO 918 952	angioTAC de la arteria mesentérica
+T8	PROCEDIMIENTO 1996 2025	estudio esofagogastroduodenal
+T9	PROCEDIMIENTO 2526 2542	estudio baritado

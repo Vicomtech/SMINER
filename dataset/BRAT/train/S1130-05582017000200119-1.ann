@@ -1,0 +1,12 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	21 años
+T3	ENFERMEDAD 204 246	lesión sólida a nivel de glándula parótida
+T4	PROCEDIMIENTO 296 343	ecografía con punción-aspiración con aguja fina
+T5	PROCEDIMIENTO 544 557	Doppler color
+T6	PROCEDIMIENTO 609 620	ecográficos
+T7	PROCEDIMIENTO 653 718	tomografía computarizada (TC) de cuello con contraste intravenoso
+T8	PROCEDIMIENTO 679 681	TC
+T9	PROCEDIMIENTO 726 728	TC
+T10	ENFERMEDAD 982 1009	teratoma quístico parotídeo
+T11	ENFERMEDAD 1201 1207	lesión
+T12	ENFERMEDAD 1519 1573	teratoma quístico maduro benigno de glándula parotídea

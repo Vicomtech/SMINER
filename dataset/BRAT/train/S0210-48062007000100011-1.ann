@@ -1,0 +1,11 @@
+T1	SEXO 24 33	masculino
+T2	EDAD 37 44	70 años
+T3	PROCEDIMIENTO 799 817	electrocardiograma
+T4	PROCEDIMIENTO 1001 1021	electrocardiográfica
+T5	ENFERMEDAD 1691 1711	bloqueo A-V completo
+T6	PROCEDIMIENTO 1742 1745	EKG
+T7	PROCEDIMIENTO 2025 2040	coronariografía
+T8	ENFERMEDAD 2052 2210	enfermedad difusa de la arteria descendente anterior con lesión en el tercio distal del 50% y lesión del 40% en el tercio proximal de la primera rama diagonal
+T9	ENFERMEDAD 2215 2330	arteria circunfleja tenía una lesión del 50% en el tercio medio y enfermedad difusa de sus ramas obtusas marginales
+T10	ENFERMEDAD 2335 2382	arteria coronaria derecha presentaba una lesión
+T11	ENFERMEDAD 2488 2541	arteria descendente posterior presentaba dos lesiones

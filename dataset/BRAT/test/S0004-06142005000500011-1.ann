@@ -1,0 +1,17 @@
+T1	EDAD 12 19	70 años
+T2	ENFERMEDAD 158 190	fracturas vertebrales y costales
+T3	ENFERMEDAD 444 480	hematuria macroscópica postmiccional
+T4	ENFERMEDAD 685 704	adenoma de próstata
+T5	PROCEDIMIENTO 1062 1085	placa simple de abdomen
+T6	ENFERMEDAD 1097 1136	cambios degenerativos en columna lumbar
+T7	ENFERMEDAD 1139 1199	calcificaciones vasculares en ambos hipocondrios y en pelvis
+T8	PROCEDIMIENTO 1204 1223	ecografía urológica
+T9	ENFERMEDAD 1260 1295	quistes corticales simples en riñón
+T10	PROCEDIMIENTO 1387 1390	UIV
+T11	ENFERMEDAD 1438 1492	calcificaciones sobre silueta renal derecha y uréteres
+T12	ENFERMEDAD 1585 1614	pseudodiverticulosis ureteral
+T13	PROCEDIMIENTO 1619 1629	cistograma
+T14	ENFERMEDAD 1712 1730	vejiga de esfuerzo
+T15	PROCEDIMIENTO 1735 1747	TC abdominal
+T16	ENFERMEDAD 1810 1832	tumoraciones vesicales
+T17	ENFERMEDAD 1908 1949	carcinoma urotelial superficial de vejiga

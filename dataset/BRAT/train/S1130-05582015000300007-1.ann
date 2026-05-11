@@ -1,0 +1,12 @@
+T1	SEXO 15 20	varón
+T2	EDAD 24 31	43 años
+T3	ENFERMEDAD 145 156	traumatismo
+T4	PROCEDIMIENTO 605 607	TC
+T5	PROCEDIMIENTO 614 668	punción-aspiración con aguja fina guiada por ecografía
+T6	PROCEDIMIENTO 670 678	ECO-PAAF
+T7	PROCEDIMIENTO 711 713	TC
+T8	PROCEDIMIENTO 885 921	ECO-PAAF de la región costal derecha
+T9	ENFERMEDAD 900 945	región costal derecha fue informada de lipoma
+T10	ENFERMEDAD 1063 1137	lesión firmemente adherida a la fascia del músculo frontal y al pericráneo
+T11	ENFERMEDAD 1632 1646	lesión nodular
+T12	ENFERMEDAD 2278 2325	neoplasia benigna de origen mesenquimal tipo FN

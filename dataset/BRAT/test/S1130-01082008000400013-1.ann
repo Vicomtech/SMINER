@@ -1,0 +1,11 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	33 años
+T3	ENFERMEDAD 81 90	trombosis
+T4	PROCEDIMIENTO 761 780	ecografía abdominal
+T5	PROCEDIMIENTO 891 906	estudio doppler
+T6	PROCEDIMIENTO 912 946	tomografía computerizada abdominal
+T7	ENFERMEDAD 960 986	trombosis de la vena porta
+T8	ENFERMEDAD 960 1020	trombosis de la vena porta y de la vena mesentérica superior
+T9	PROCEDIMIENTO 1561 1577	angiorresonancia
+T10	ENFERMEDAD 1635 1649	esplenomegalia
+T11	ENFERMEDAD 1759 1789	vasos colaterales periportales

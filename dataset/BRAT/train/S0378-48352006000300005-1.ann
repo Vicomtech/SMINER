@@ -1,0 +1,23 @@
+T1	EDAD 25 32	72 años
+T2	ENFERMEDAD 331 342	adenopatías
+T3	PROCEDIMIENTO 502 522	radiografía de tórax
+T4	PROCEDIMIENTO 633 663	tomografía axial computerizada
+T5	PROCEDIMIENTO 665 668	TAC
+T6	ENFERMEDAD 785 807	neumonía de la língula
+T7	PROCEDIMIENTO 1217 1239	citología del aspirado
+T8	PROCEDIMIENTO 1295 1350	punción-aspiración con aguja fina (PAAF) guiada por TAC
+T9	ENFERMEDAD 1412 1430	linfoma no Hodgkin
+T10	ENFERMEDAD 1432 1435	LNH
+T11	ENFERMEDAD 1511 1552	Linfoma linfocítico B de células pequeñas
+T12	PROCEDIMIENTO 1802 1826	estudio de autoinmunidad
+T13	PROCEDIMIENTO 1856 1875	ecografía abdominal
+T14	PROCEDIMIENTO 1937 1950	TAC abdominal
+T15	ENFERMEDAD 1963 1974	adenopatías
+T16	PROCEDIMIENTO 1986 1998	TAC torácica
+T17	ENFERMEDAD 2217 2229	atelectásico
+T18	ENFERMEDAD 2286 2310	infiltración por linfoma
+T19	ENFERMEDAD 2334 2379	linfoma pulmonar primario (LPP) de bajo grado
+T20	ENFERMEDAD 2596 2608	masa tumoral
+T21	PROCEDIMIENTO 2798 2810	TAC torácica
+T22	PROCEDIMIENTO 3167 3196	radiografía y la TAC torácica
+T23	PROCEDIMIENTO 3327 3360	estudio gammagráfico con galio-67

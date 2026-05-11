@@ -1,0 +1,19 @@
+T1	SEXO 9 14	varón
+T2	EDAD 18 25	41 años
+T3	ENFERMEDAD 76 139	lesión tumoral recidivante en lado izquierdo de base del cuello
+T4	ENFERMEDAD 282 294	neurofibroma
+T5	ENFERMEDAD 425 488	cicatriz queloide retráctil en zona lateral izquierda de cuello
+T6	PROCEDIMIENTO 522 534	radioterapia
+T7	ENFERMEDAD 681 687	lesión
+T8	PROCEDIMIENTO 697 832	resonancia magnética con cortes axiales coronales y sagitales en secuencia Fast Spin Eco, potenciadas en T1, T2, GRE y T1 con gadolinio
+T9	ENFERMEDAD 1273 1320	compromiso de estructuras vasculares del cuello
+T10	ENFERMEDAD 1324 1347	extensión intratorácica
+T11	PROCEDIMIENTO 1357 1384	administración de gadolinio
+T12	ENFERMEDAD 1625 1637	neurofibroma
+T13	ENFERMEDAD 1733 1745	neurofibroma
+T14	ENFERMEDAD 2377 2383	lesión
+T15	PROCEDIMIENTO 2827 2918	localizar 2 vasos perforantes en la zona del muslo izquierdo con un doppler acústico manual
+T16	PROCEDIMIENTO 2895 2918	doppler acústico manual
+T17	ENFERMEDAD 3097 3109	neurofibroma
+T18	ENFERMEDAD 3294 3300	lesión
+T19	PROCEDIMIENTO 3917 3931	doppler manual

@@ -1,0 +1,11 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	12 años
+T3	ENFERMEDAD 52 95	absceso facial izquierdo de origen dentario
+T4	PROCEDIMIENTO 238 241	TAC
+T5	PROCEDIMIENTO 250 278	Resonancia Magnética Nuclear
+T6	PROCEDIMIENTO 280 283	RMN
+T7	ENFERMEDAD 337 435	deformidad mandibular con fusión de sus pared posterior al maxilar superior y apófisis pterigoidea
+T8	ENFERMEDAD 467 577	desplazamiento anterior de los cóndilos mandibulares por displasia severa de la articulación témporomandibular
+T9	ENFERMEDAD 524 577	displasia severa de la articulación témporomandibular
+T10	ENFERMEDAD 690 718	anquilosis máxilo-mandibular
+T11	ENFERMEDAD 1159 1180	osteomielitis crónica

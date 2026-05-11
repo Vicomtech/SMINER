@@ -1,0 +1,17 @@
+T1	SEXO 9 14	varón
+T2	EDAD 18 25	38 años
+T3	ENFERMEDAD 64 79	ascitis quilosa
+T4	ENFERMEDAD 240 303	seminoma testicular izquierdo con adenopatías retroperitoneales
+T5	ENFERMEDAD 274 303	adenopatías retroperitoneales
+T6	ENFERMEDAD 626 642	masa adenopática
+T7	ENFERMEDAD 739 750	adenopatías
+T8	ENFERMEDAD 1067 1074	ascitis
+T9	PROCEDIMIENTO 1082 1102	ecografía de abdomen
+T10	ENFERMEDAD 1125 1132	ascitis
+T11	PROCEDIMIENTO 1140 1174	tomografía computarizada abdominal
+T12	ENFERMEDAD 1273 1302	líquido libre intra-abdominal
+T13	ENFERMEDAD 1369 1385	líquido ascítico
+T14	ENFERMEDAD 1572 1583	adenopatías
+T15	PROCEDIMIENTO 1639 1659	marcadores tumorales
+T16	ENFERMEDAD 2174 2189	derrame pleural
+T17	PROCEDIMIENTO 2192 2213	exploración abdominal

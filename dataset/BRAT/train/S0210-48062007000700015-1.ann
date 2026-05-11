@@ -1,0 +1,12 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	72 años
+T3	ENFERMEDAD 141 178	carcinoma papilar urotelial de vejiga
+T4	ENFERMEDAD 225 230	tumor
+T5	PROCEDIMIENTO 996 1016	radiografía de tórax
+T6	ENFERMEDAD 1091 1123	adenopatías gruesas calcificadas
+T7	ENFERMEDAD 1141 1151	TBC miliar
+T8	PROCEDIMIENTO 1159 1189	tomografía axial computerizada
+T9	PROCEDIMIENTO 1191 1194	TAC
+T10	ENFERMEDAD 1210 1273	adenopatías groseras calcificadas en hilio y ligamento pulmonar
+T11	PROCEDIMIENTO 1815 1818	TAC
+T12	ENFERMEDAD 1887 1898	adenopatías

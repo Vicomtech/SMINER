@@ -1,0 +1,17 @@
+T1	EDAD 12 19	76 años
+T2	ENFERMEDAD 234 254	hidrocele testicular
+T3	PROCEDIMIENTO 833 847	ECOcardiograma
+T4	ENFERMEDAD 863 903	leve hipertrofia de ventrículo izquierdo
+T5	PROCEDIMIENTO 948 960	TC abdominal
+T6	ENFERMEDAD 1312 1324	traumatismos
+T7	PROCEDIMIENTO 3169 3180	TAC craneal
+T8	ENFERMEDAD 3333 3341	lesiones
+T9	ENFERMEDAD 3432 3439	colitis
+T10	ENFERMEDAD 3454 3495	En todo el colon orificios diverticulares
+T11	PROCEDIMIENTO 3649 3663	Ecocardiograma
+T12	ENFERMEDAD 3665 3698	ventrículo izquierdo hipertrófico
+T13	ENFERMEDAD 4004 4052	bloqueo AV completo con estimulación ventricular
+T14	PROCEDIMIENTO 4188 4196	Rx tórax
+T15	PROCEDIMIENTO 4227 4246	TAC abdominopélvico
+T16	ENFERMEDAD 4252 4260	lesiones
+T17	PROCEDIMIENTO 4276 4339	Niveles de catecolaminas en plasma en decúbito y en sedestación

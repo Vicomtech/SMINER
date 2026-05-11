@@ -1,0 +1,14 @@
+T1	SEXO 177 182	varón
+T2	EDAD 186 193	77 años
+T3	PROCEDIMIENTO 210 220	ecográfico
+T4	ENFERMEDAD 332 336	EPOC
+T5	ENFERMEDAD 363 381	estenosis pilórica
+T6	PROCEDIMIENTO 421 440	TC abdomino-pélvico
+T7	ENFERMEDAD 466 576	lesión infiltrante que interesa los 2/3 superiores del riñón izquierdo con afectación del espacio pericapsular
+T8	PROCEDIMIENTO 833 843	serie ósea
+T9	ENFERMEDAD 848 864	lesiones líticas
+T10	ENFERMEDAD 1130 1167	tumor linfoide asociado a las mucosas
+T11	PROCEDIMIENTO 1522 1524	TC
+T12	ENFERMEDAD 1638 1660	lesiones inflamatorias
+T13	PROCEDIMIENTO 1791 1803	radiológicos
+T14	PROCEDIMIENTO 1888 1890	TC

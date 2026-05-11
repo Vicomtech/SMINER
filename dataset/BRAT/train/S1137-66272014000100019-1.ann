@@ -1,0 +1,12 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	32 años
+T3	PROCEDIMIENTO 299 318	ecografía abdominal
+T4	PROCEDIMIENTO 473 491	RM de pelvis menor
+T5	ENFERMEDAD 507 522	lesión quística
+T6	PROCEDIMIENTO 537 546	ecografía
+T7	ENFERMEDAD 866 884	anomalía congénita
+T8	ENFERMEDAD 999 1030	hamartoma quístico retrorrectal
+T9	ENFERMEDAD 1032 1035	HQR
+T10	ENFERMEDAD 1053 1083	tumoración de aspecto quístico
+T11	ENFERMEDAD 1433 1448	lesión quística
+T12	ENFERMEDAD 1676 1679	HQR

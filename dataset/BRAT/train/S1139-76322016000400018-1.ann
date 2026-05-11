@@ -1,0 +1,16 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	26 días
+T3	EDAD 104 116	tres semanas
+T4	ENFERMEDAD 410 442	estenosis hipertrófica de píloro
+T5	PROCEDIMIENTO 510 521	ultrasonido
+T6	PROCEDIMIENTO 1046 1060	pulsioximetría
+T7	ENFERMEDAD 1181 1227	intubación operatoria y el edema postraumático
+T8	PROCEDIMIENTO 1508 1535	radiografía simple de tórax
+T9	PROCEDIMIENTO 1674 1704	nasolaringoendoscopia flexible
+T10	PROCEDIMIENTO 1882 1920	serie fluoroscópica con contraste oral
+T11	ENFERMEDAD 2468 2489	malformación vascular
+T12	PROCEDIMIENTO 2567 2607	angiografía por tomografía computarizada
+T13	PROCEDIMIENTO 2609 2617	angio-TC
+T14	ENFERMEDAD 2653 2680	doble arco aórtico completo
+T15	ENFERMEDAD 2734 2755	constricción traqueal
+T16	PROCEDIMIENTO 2760 2775	ecocardiografía

@@ -1,0 +1,12 @@
+T1	EDAD 12 19	13 años
+T2	SEXO 102 106	niño
+T3	ENFERMEDAD 165 206	braquidactilia en las cuatro extremidades
+T4	ENFERMEDAD 672 698	iridofacodonesis bilateral
+T5	ENFERMEDAD 713 730	microesferofaquia
+T6	PROCEDIMIENTO 965 1006	exploración mediante topógrafo Orbscan-II
+T7	PROCEDIMIENTO 1056 1079	examen del fondo de ojo
+T8	ENFERMEDAD 1127 1141	cierre angular
+T9	PROCEDIMIENTO 1157 1194	iridotomía láser Nd:YAG en ambos ojos
+T10	PROCEDIMIENTO 1467 1497	realización de campos visuales
+T11	ENFERMEDAD 1528 1545	daño glaucomatoso
+T12	ENFERMEDAD 1757 1771	braquidactilia

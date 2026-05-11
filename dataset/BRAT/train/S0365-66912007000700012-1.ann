@@ -1,0 +1,21 @@
+T1	SEXO 3 8	varón
+T2	EDAD 12 19	32 años
+T3	ENFERMEDAD 129 135	lesión
+T4	ENFERMEDAD 208 230	traumatismo penetrante
+T5	PROCEDIMIENTO 362 373	estenopéico
+T6	ENFERMEDAD 426 440	quiste de iris
+T7	ENFERMEDAD 542 558	cicatriz corneal
+T8	ENFERMEDAD 736 742	lesión
+T9	PROCEDIMIENTO 766 815	ecografía ocular en modo B del segmento posterior
+T10	PROCEDIMIENTO 845 856	Stratus OCT
+T11	ENFERMEDAD 960 966	quiste
+T12	ENFERMEDAD 971 977	lesión
+T13	ENFERMEDAD 1015 1039	quiste epitelial de iris
+T14	ENFERMEDAD 1101 1107	quiste
+T15	ENFERMEDAD 1145 1151	quiste
+T16	ENFERMEDAD 1513 1537	atrofia extensa del iris
+T17	ENFERMEDAD 1582 1614	inflamación intraocular moderada
+T18	ENFERMEDAD 1683 1701	sinequia posterior
+T19	ENFERMEDAD 1737 1745	catarata
+T20	ENFERMEDAD 1892 1949	pupila ovalada en sentido vertical con sinequia posterior
+T21	ENFERMEDAD 2014 2020	lesión

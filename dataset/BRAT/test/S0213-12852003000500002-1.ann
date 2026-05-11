@@ -1,0 +1,16 @@
+T1	EDAD 12 19	76 años
+T2	SEXO 28 36	femenino
+T3	ENFERMEDAD 250 269	artrosis mandibular
+T4	ENFERMEDAD 454 484	desórdenes temporomandibulares
+T5	ENFERMEDAD 486 489	DTM
+T6	PROCEDIMIENTO 539 556	ortopantomografía
+T7	PROCEDIMIENTO 1582 1599	ortopantomografía
+T8	ENFERMEDAD 1626 1686	artrosis leve en la articulación temporomandibular izquierda
+T9	PROCEDIMIENTO 2125 2143	electrocardiograma
+T10	PROCEDIMIENTO 2145 2148	ECG
+T11	PROCEDIMIENTO 2354 2374	radiografía de tórax
+T12	PROCEDIMIENTO 2376 2390	ecocardiograma
+T13	ENFERMEDAD 2430 2467	lesión severa en dos vasos coronarios
+T14	PROCEDIMIENTO 2484 2496	angioplastia
+T15	ENFERMEDAD 2590 2627	lesión severa de dos vasos coronarios
+T16	ENFERMEDAD 2630 2663	doble lesión aórtica degenerativa

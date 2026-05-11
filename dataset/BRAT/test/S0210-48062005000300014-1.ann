@@ -1,0 +1,17 @@
+T1	SEXO 9 14	mujer
+T2	EDAD 18 25	84 años
+T3	PROCEDIMIENTO 484 502	estudio ecográfico
+T4	PROCEDIMIENTO 685 705	estudio cistoscópico
+T5	PROCEDIMIENTO 751 770	TAC abdominopélvico
+T6	PROCEDIMIENTO 772 780	Rx torax
+T7	PROCEDIMIENTO 818 820	TC
+T8	ENFERMEDAD 833 845	masa tumoral
+T9	ENFERMEDAD 1071 1099	vena renal estaba trombosada
+T10	ENFERMEDAD 1111 1156	adenopatías locorregionales retroperitoneales
+T11	PROCEDIMIENTO 1353 1375	embolización selectiva
+T12	PROCEDIMIENTO 1381 1468	punción en la arteria femoral común derecha se realiza arteriografía de aorta abdominal
+T13	PROCEDIMIENTO 1436 1468	arteriografía de aorta abdominal
+T14	PROCEDIMIENTO 1486 1584	se cateteriza selectivamente la arteria renal derecha con un catéter angiográfico visceral Cobra 2
+T15	PROCEDIMIENTO 1630 1715	emboliza la arteria que irriga al tumor con partículas de alcohol de polivinilo (PVA)
+T16	ENFERMEDAD 1664 1669	tumor
+T17	PROCEDIMIENTO 2057 2068	TC cerebral

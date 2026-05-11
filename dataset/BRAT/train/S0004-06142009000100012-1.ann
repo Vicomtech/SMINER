@@ -1,0 +1,25 @@
+T1	SEXO 9 14	varón
+T2	EDAD 18 25	68 años
+T3	EDAD 18 20	68
+T4	PROCEDIMIENTO 57 72	RTU de próstata
+T5	ENFERMEDAD 178 192	adenocarcinoma
+T6	ENFERMEDAD 546 577	hernia inguinal derecha directa
+T7	ENFERMEDAD 652 661	hidrocele
+T8	ENFERMEDAD 958 969	adenopatías
+T9	ENFERMEDAD 1013 1027	leiomiosarcoma
+T10	PROCEDIMIENTO 1153 1173	estudio de extensión
+T11	ENFERMEDAD 1265 1271	lesión
+T12	ENFERMEDAD 1312 1339	cicatriz de la herniorrafia
+T13	ENFERMEDAD 1371 1397	recidiva de leiomiosarcoma
+T14	ENFERMEDAD 1514 1538	lesión nodular en flanco
+T15	PROCEDIMIENTO 1587 1593	T.A.C.
+T16	ENFERMEDAD 1844 1858	leiomiosarcoma
+T17	ENFERMEDAD 2001 2015	recidiva local
+T18	ENFERMEDAD 2113 2153	recidiva de leiomiosarcoma de alto grado
+T19	PROCEDIMIENTO 2158 2186	resonancia nuclear magnética
+T20	ENFERMEDAD 2212 2237	masa adenopática inguinal
+T21	ENFERMEDAD 2242 2271	adenopatías retroperitoneales
+T22	ENFERMEDAD 2549 2570	metástasis pulmonares
+T23	PROCEDIMIENTO 2577 2583	T.A.C.
+T24	PROCEDIMIENTO 2748 2757	ecografía
+T25	ENFERMEDAD 2789 2823	lesión excrecente en pared vesical

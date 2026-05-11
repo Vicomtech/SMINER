@@ -1,0 +1,18 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	43 años
+T3	EDAD 9 11	43
+T4	PROCEDIMIENTO 284 303	ecografía abdominal
+T5	ENFERMEDAD 316 370	riñón izquierdo desestructurado con imágenes quísticas
+T6	ENFERMEDAD 373 386	hidronefrosis
+T7	EDAD 504 511	12 años
+T8	PROCEDIMIENTO 864 886	Renograma MAG-3-Tc-99m
+T9	ENFERMEDAD 935 984	riñón izquierdo con dilatación calicilar superior
+T10	PROCEDIMIENTO 1122 1138	TC sin contraste
+T11	ENFERMEDAD 1140 1184	masa quística renal polar superior izquierda
+T12	ENFERMEDAD 1288 1305	múltiples quistes
+T13	ENFERMEDAD 1419 1448	nefroma quístico multinodular
+T14	ENFERMEDAD 1451 1488	carcinoma de células renales quístico
+T15	ENFERMEDAD 1631 1702	tumoración de 9x10 cm. multiquística que ocupa la mayor parte del riñón
+T16	ENFERMEDAD 1721 1727	quiste
+T17	ENFERMEDAD 1966 1972	Lesión
+T18	ENFERMEDAD 2055 2099	tumor quístico multilocular benigno de riñón

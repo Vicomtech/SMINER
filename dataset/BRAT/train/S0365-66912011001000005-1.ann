@@ -1,0 +1,20 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	52 años
+T3	ENFERMEDAD 489 509	mancha de Mittendorf
+T4	ENFERMEDAD 619 622	AHP
+T5	PROCEDIMIENTO 814 844	oftalmoscopia indirecta del OI
+T6	ENFERMEDAD 856 890	hemorragia intravítrea leve difusa
+T7	ENFERMEDAD 910 913	AHP
+T8	ENFERMEDAD 1083 1144	vítreo posterior estaba desprendido parcialmente de la retina
+T9	ENFERMEDAD 1161 1193	anomalías retinianas periféricas
+T10	ENFERMEDAD 1236 1261	desprendimiento de retina
+T11	ENFERMEDAD 1368 1371	AHP
+T12	PROCEDIMIENTO 1454 1485	tomografía de coherencia óptica
+T13	PROCEDIMIENTO 1487 1490	TCO
+T14	ENFERMEDAD 1587 1590	AHP
+T15	PROCEDIMIENTO 1665 1684	ecografía en modo B
+T16	ENFERMEDAD 1777 1780	AHP
+T17	ENFERMEDAD 1786 1829	desprendimiento parcial de vítreo posterior
+T18	PROCEDIMIENTO 1834 1845	eco-doppler
+T19	ENFERMEDAD 2022 2025	AHP
+T20	ENFERMEDAD 2102 2112	hemovítreo

@@ -1,0 +1,13 @@
+T1	SEXO 27 32	mujer
+T2	EDAD 36 43	26 años
+T3	ENFERMEDAD 325 365	ganglios en ambas zonas laterocervicales
+T4	ENFERMEDAD 516 561	adenopatías en ambas cadenas laterocervicales
+T5	ENFERMEDAD 661 672	adenopatías
+T6	ENFERMEDAD 719 724	bocio
+T7	PROCEDIMIENTO 968 988	radiografía de tórax
+T8	ENFERMEDAD 1105 1109	lúes
+T9	PROCEDIMIENTO 1421 1441	gammagrafía tiroidea
+T10	ENFERMEDAD 1502 1513	adenopatías
+T11	ENFERMEDAD 1796 1826	Enfermedad de Kikuchi-Fujimoto
+T12	ENFERMEDAD 2119 2184	tiroiditis subaguda linfocitaria asociada a enfermedad de Kikuchi
+T13	ENFERMEDAD 2163 2184	enfermedad de Kikuchi

@@ -1,0 +1,23 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	68 años
+T3	PROCEDIMIENTO 728 761	pruebas de diagnóstico por imagen
+T4	PROCEDIMIENTO 800 821	radiografía del brazo
+T5	ENFERMEDAD 861 874	invasión ósea
+T6	PROCEDIMIENTO 879 899	estudio de extensión
+T7	PROCEDIMIENTO 901 928	TAC tóraco-abdomino-pélvico
+T8	ENFERMEDAD 1103 1113	metástasis
+T9	ENFERMEDAD 1131 1151	adenopatías axilares
+T10	ENFERMEDAD 1234 1264	infiltración de toda la dermis
+T11	ENFERMEDAD 1448 1455	tumores
+T12	ENFERMEDAD 1461 1486	fibrohistiocitoma maligno
+T13	ENFERMEDAD 1488 1508	sarcoma fibromixoide
+T14	ENFERMEDAD 1511 1527	mixofibrosarcoma
+T15	ENFERMEDAD 1959 1964	tumor
+T16	ENFERMEDAD 2309 2319	ulceración
+T17	ENFERMEDAD 3550 3603	tumor de origen epitelial de alto grado de malignidad
+T18	ENFERMEDAD 3616 3643	siringoma condroide maligno
+T19	ENFERMEDAD 3745 3753	cicatriz
+T20	PROCEDIMIENTO 3795 3839	Resonancia Nuclear Magnética (RNM) del brazo
+T21	PROCEDIMIENTO 3825 3828	RNM
+T22	PROCEDIMIENTO 3877 3925	estudios de imagen de control tóraco-abdominales
+T23	ENFERMEDAD 3954 3974	adenopatías axilares

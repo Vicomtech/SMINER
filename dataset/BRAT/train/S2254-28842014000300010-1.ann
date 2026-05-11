@@ -1,0 +1,11 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	57 años
+T3	ENFERMEDAD 110 145	infarto agudo de miocardio inferior
+T4	ENFERMEDAD 249 320	isquemia aguda de extremidad inferior izquierda por oclusión de by-pass
+T5	PROCEDIMIENTO 536 564	FAVI radiocefálica izquierda
+T6	PROCEDIMIENTO 1415 1461	exploración, radiografía y ecografía abdominal
+T7	PROCEDIMIENTO 1848 1876	resonancia nuclear magnética
+T8	PROCEDIMIENTO 1878 1881	RNM
+T9	ENFERMEDAD 1902 1927	espondilodiscitis D10-D11
+T10	ENFERMEDAD 1942 1963	absceso paravertebral
+T11	PROCEDIMIENTO 2660 2663	RNM

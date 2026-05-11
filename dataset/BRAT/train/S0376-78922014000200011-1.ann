@@ -1,0 +1,9 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	54 años
+T3	PROCEDIMIENTO 809 837	Resonancia nuclear magnética
+T4	PROCEDIMIENTO 839 842	RNM
+T5	ENFERMEDAD 1347 1353	lipoma
+T6	ENFERMEDAD 1401 1426	liposarcoma de bajo grado
+T7	ENFERMEDAD 1470 1534	compresión del nervio ciático a nivel de tercio distal del muslo
+T8	PROCEDIMIENTO 1613 1616	RNM
+T9	PROCEDIMIENTO 1754 1780	resección de la tumoración

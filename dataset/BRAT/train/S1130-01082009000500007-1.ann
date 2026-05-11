@@ -1,0 +1,9 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	56 años
+T3	PROCEDIMIENTO 422 469	marcadores tumorales digestivos y ginecológicos
+T4	PROCEDIMIENTO 483 505	ecografía ginecológica
+T5	PROCEDIMIENTO 532 551	TAC abdominopélvico
+T6	ENFERMEDAD 570 663	dilatación gigante del recto y el colon izquierdo, ocupados en toda la luz por restos fecales
+T7	ENFERMEDAD 739 762	hidronefrosis bilateral
+T8	PROCEDIMIENTO 800 837	colonoscopia hasta ciego con biopsias
+T9	PROCEDIMIENTO 843 854	RMN pélvica

@@ -1,0 +1,11 @@
+T1	EDAD 12 19	33 años
+T2	ENFERMEDAD 69 137	corte sangrante en el cuello realizado al caerse sobre el escaparate
+T3	ENFERMEDAD 180 245	traumatismo inciso en la región antero-lateral derecha del cuello
+T4	ENFERMEDAD 470 476	herida
+T5	ENFERMEDAD 767 783	ptosis palpebral
+T6	ENFERMEDAD 954 965	traumatismo
+T7	PROCEDIMIENTO 997 1009	TAC cervical
+T8	ENFERMEDAD 1031 1039	hematoma
+T9	PROCEDIMIENTO 1145 1185	exploración y evacuación intraquirúrgica
+T10	ENFERMEDAD 1207 1257	solución de continuidad en la vena yugular externa
+T11	ENFERMEDAD 1322 1340	síndrome de Horner

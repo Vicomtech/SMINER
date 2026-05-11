@@ -1,0 +1,18 @@
+T1	SEXO 16 21	mujer
+T2	EDAD 25 32	79 años
+T3	ENFERMEDAD 84 96	osteoporosis
+T4	ENFERMEDAD 120 130	miomatosis
+T5	EDAD 144 151	50 años
+T6	ENFERMEDAD 219 248	carcinoma vesical infiltrante
+T7	PROCEDIMIENTO 285 297	radioterapia
+T8	ENFERMEDAD 342 354	masa tumoral
+T9	ENFERMEDAD 521 535	lesión vesical
+T10	ENFERMEDAD 538 559	metástasis en columna
+T11	PROCEDIMIENTO 575 578	TAC
+T12	PROCEDIMIENTO 596 612	gammagrafía ósea
+T13	ENFERMEDAD 697 709	rectorragias
+T14	ENFERMEDAD 1024 1042	proctitis actínica
+T15	ENFERMEDAD 1055 1099	lesiones neovasculares friables y sangrantes
+T16	ENFERMEDAD 1431 1443	rectorragias
+T17	ENFERMEDAD 2384 2402	progresión tumoral
+T18	ENFERMEDAD 2521 2533	rectorragias

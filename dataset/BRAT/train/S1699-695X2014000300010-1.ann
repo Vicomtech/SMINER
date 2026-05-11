@@ -1,0 +1,22 @@
+T1	EDAD 28 35	57 años
+T2	ENFERMEDAD 63 87	carcinoma ductal de mama
+T3	ENFERMEDAD 125 159	carcinoma ductal "in situ" de mama
+T4	PROCEDIMIENTO 931 940	ecografía
+T5	PROCEDIMIENTO 954 965	hematología
+T6	PROCEDIMIENTO 1068 1077	ecografía
+T7	ENFERMEDAD 1146 1180	ectasia en grupo calicial superior
+T8	PROCEDIMIENTO 1390 1399	ecografía
+T9	PROCEDIMIENTO 1513 1534	urografía intravenosa
+T10	ENFERMEDAD 1554 1591	dilatación pielocalicial y del uréter
+T11	PROCEDIMIENTO 1607 1631	Tomografía Computerizada
+T12	PROCEDIMIENTO 1633 1635	TC
+T13	PROCEDIMIENTO 1749 1758	ecografía
+T14	PROCEDIMIENTO 1875 1877	TC
+T15	ENFERMEDAD 2038 2067	dilatación del cáliz superior
+T16	ENFERMEDAD 2072 2078	lesión
+T17	ENFERMEDAD 2105 2214	carcinoma de células transicionales en sistema colector derecho, infundíbulo superior y parte de pelvis renal
+T18	ENFERMEDAD 2379 2430	carcinoma de células transicionales de pelvis renal
+T19	ENFERMEDAD 2445 2483	carcinoma mucinoso que afecta a pelvis
+T20	PROCEDIMIENTO 2583 2594	TC torácico
+T21	ENFERMEDAD 2608 2647	lesiones ocupantes de espacio en hígado
+T22	ENFERMEDAD 2664 2692	metástasis hepáticas y óseas

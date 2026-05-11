@@ -1,0 +1,9 @@
+T1	SEXO 17 25	femenino
+T2	EDAD 30 37	62 años
+T3	ENFERMEDAD 92 112	litiasis coraliforme
+T4	PROCEDIMIENTO 511 530	ecografía abdominal
+T5	PROCEDIMIENTO 533 563	radiografía directa de abdomen
+T6	PROCEDIMIENTO 643 664	TAC abdómino-pelviana
+T7	ENFERMEDAD 866 901	contaminación de cavidad peritoneal
+T8	ENFERMEDAD 1204 1210	herida
+T9	ENFERMEDAD 1301 1320	neumonía nosocomial

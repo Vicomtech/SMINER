@@ -1,0 +1,17 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	33 años
+T3	ENFERMEDAD 34 36	SK
+T4	ENFERMEDAD 80 95	bronquiectasias
+T5	ENFERMEDAD 98 120	desprendimiento retina
+T6	ENFERMEDAD 417 426	neoplasia
+T7	ENFERMEDAD 441 452	adenopatías
+T8	PROCEDIMIENTO 461 470	ecografía
+T9	ENFERMEDAD 506 536	tumor testicular tipo seminoma
+T10	PROCEDIMIENTO 573 584	Rx de tórax
+T11	ENFERMEDAD 596 610	situs inversus
+T12	ENFERMEDAD 741 775	bronquiectasias en lóbulo inferior
+T13	ENFERMEDAD 1110 1175	seminoma clásico de 2.5 cms de diámetro que afecta a la albugínea
+T14	ENFERMEDAD 1318 1349	Neoplasia germinal intratubular
+T15	ENFERMEDAD 1351 1396	Fibrosis e hialinización tubular de testículo
+T16	ENFERMEDAD 1431 1439	seminoma
+T17	PROCEDIMIENTO 1699 1719	pruebas por imágenes

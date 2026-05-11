@@ -1,0 +1,23 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	70 años
+T3	ENFERMEDAD 48 74	adenocarcinoma de próstata
+T4	ENFERMEDAD 97 99	M0
+T5	PROCEDIMIENTO 135 147	radioterapia
+T6	ENFERMEDAD 329 346	neoplasia de mama
+T7	ENFERMEDAD 361 380	neoplasia de pulmón
+T8	PROCEDIMIENTO 1035 1060	radiografía (RX) de tórax
+T9	PROCEDIMIENTO 1130 1132	TC
+T10	ENFERMEDAD 1372 1397	derrame pleural bilateral
+T11	PROCEDIMIENTO 1465 1481	prueba de imagen
+T12	PROCEDIMIENTO 1561 1574	ecoendoscopia
+T13	ENFERMEDAD 1588 1594	lesión
+T14	PROCEDIMIENTO 2433 2444	RX de tórax
+T15	ENFERMEDAD 2528 2543	derrame pleural
+T16	PROCEDIMIENTO 2561 2587	toracocentesis diagnóstica
+T17	ENFERMEDAD 2616 2625	neoplasia
+T18	ENFERMEDAD 2746 2784	complicación vascular a nivel torácico
+T19	PROCEDIMIENTO 2803 2805	TC
+T20	ENFERMEDAD 2927 2959	hematoma en mediastino posterior
+T21	PROCEDIMIENTO 2986 2997	angiografía
+T22	ENFERMEDAD 3015 3066	dilatación pseudoaneurismática de arteria bronquial
+T23	PROCEDIMIENTO 3100 3124	embolización terapéutica

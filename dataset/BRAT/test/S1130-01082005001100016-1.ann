@@ -1,0 +1,12 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	59 años
+T3	PROCEDIMIENTO 599 618	ecografía abdominal
+T4	ENFERMEDAD 639 682	lóbulo hepático derecho una lesión quística
+T5	ENFERMEDAD 728 745	quiste hidatídico
+T6	ENFERMEDAD 765 782	litiasis biliares
+T7	ENFERMEDAD 1116 1133	lesiones cutaneas
+T8	PROCEDIMIENTO 1165 1177	TC abdominal
+T9	PROCEDIMIENTO 1231 1240	ecografía
+T10	ENFERMEDAD 1391 1408	quiste hidatídico
+T11	PROCEDIMIENTO 1497 1522	ecografía intraoperatoria
+T12	ENFERMEDAD 1533 1595	quiste en contacto con vena cava inferior y vena suprahepática

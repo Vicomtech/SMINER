@@ -1,0 +1,22 @@
+T1	SEXO 9 14	varón
+T2	EDAD 18 25	54 años
+T3	ENFERMEDAD 112 129	sinusitis maxilar
+T4	ENFERMEDAD 132 144	pansinusitis
+T5	ENFERMEDAD 170 209	plasmocitoma del seno frontal izquierdo
+T6	ENFERMEDAD 526 538	plasmocitoma
+T7	ENFERMEDAD 649 671	mucocele abscesificado
+T8	ENFERMEDAD 673 684	mucopiocele
+T9	PROCEDIMIENTO 804 820	gammagrafía ósea
+T10	ENFERMEDAD 953 960	mieloma
+T11	PROCEDIMIENTO 1712 1724	Rx de cráneo
+T12	PROCEDIMIENTO 1790 1792	TC
+T13	PROCEDIMIENTO 1795 1797	RM
+T14	ENFERMEDAD 1943 1956	osteomielitis
+T15	ENFERMEDAD 2184 2232	región glabelar incluyendo el trayecto fistuloso
+T16	ENFERMEDAD 3101 3118	herida quirúrgica
+T17	ENFERMEDAD 3180 3188	cicatriz
+T18	ENFERMEDAD 3426 3438	plasmocitoma
+T19	ENFERMEDAD 3465 3503	osteomielitis crónica del seno frontal
+T20	PROCEDIMIENTO 3765 3767	TC
+T21	PROCEDIMIENTO 3836 3871	relleno total de la cavidad sinusal
+T22	ENFERMEDAD 4023 4040	herida quirúrgica

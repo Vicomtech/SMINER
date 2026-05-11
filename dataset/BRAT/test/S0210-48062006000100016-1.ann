@@ -1,0 +1,10 @@
+T1	EDAD 0 13	Recién nacida
+T2	SEXO 14 20	hembra
+T3	ENFERMEDAD 267 273	lesión
+T4	ENFERMEDAD 363 374	Ureterocele
+T5	PROCEDIMIENTO 388 397	ecografía
+T6	PROCEDIMIENTO 455 473	ecografía perineal
+T7	ENFERMEDAD 515 521	lesión
+T8	ENFERMEDAD 554 581	quiste parauretral de Skene
+T9	ENFERMEDAD 648 654	lesión
+T10	EDAD 761 764	mes

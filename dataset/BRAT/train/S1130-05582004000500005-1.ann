@@ -1,0 +1,14 @@
+T1	SEXO 4 9	mujer
+T2	EDAD 23 30	56 años
+T3	ENFERMEDAD 658 670	ulceraciones
+T4	ENFERMEDAD 685 707	adenopatías cervicales
+T5	PROCEDIMIENTO 721 723	RM
+T6	ENFERMEDAD 821 837	tiroides lingual
+T7	ENFERMEDAD 821 878	tiroides lingual con obstrucción severa de la línea aérea
+T8	PROCEDIMIENTO 911 941	gammagrafía isotópica con Tc99
+T9	ENFERMEDAD 1159 1175	tiroides lingual
+T10	ENFERMEDAD 1407 1433	tumoral en la base lingual
+T11	ENFERMEDAD 1814 1820	lesión
+T12	ENFERMEDAD 2066 2082	tiroides lingual
+T13	PROCEDIMIENTO 2087 2089	RM
+T14	ENFERMEDAD 2122 2145	tejido tiroideo lingual

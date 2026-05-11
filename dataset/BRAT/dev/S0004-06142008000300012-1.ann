@@ -1,0 +1,29 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	41 años
+T3	ENFERMEDAD 769 794	trombosis venosa profunda
+T4	PROCEDIMIENTO 1080 1082	TC
+T5	ENFERMEDAD 1100 1247	trombo con densidad grasa que se extiende desde riñón izquierdo a vena renal izquierda (VRI), vena cava inferior (VCI) y ostium de aurícula derecha
+T6	ENFERMEDAD 1281 1315	oclusión completa de la luz de VCI
+T7	PROCEDIMIENTO 1396 1398	TC
+T8	PROCEDIMIENTO 1453 1473	ECO abdómino-pélvica
+T9	ENFERMEDAD 1539 1552	Lipoma en VCI
+T10	PROCEDIMIENTO 1561 1572	ecográficos
+T11	ENFERMEDAD 1576 1588	colecistitis
+T12	ENFERMEDAD 1624 1636	pancreatitis
+T13	PROCEDIMIENTO 1746 1748	TC
+T14	ENFERMEDAD 1799 1826	patología bilio-pancreática
+T15	PROCEDIMIENTO 1893 1895	TC
+T16	ENFERMEDAD 1907 1932	derrame pleural bilateral
+T17	ENFERMEDAD 2013 2027	angiomiolipoma
+T18	ENFERMEDAD 2038 2050	lipoma renal
+T19	ENFERMEDAD 2256 2275	congestión hepática
+T20	ENFERMEDAD 2535 2549	trombo en cava
+T21	PROCEDIMIENTO 2561 2597	paracentesis bajo control ecográfico
+T22	ENFERMEDAD 2639 2677	proceso peritoneal infeccioso/ tumoral
+T23	PROCEDIMIENTO 2791 2815	ecografía transesofágica
+T24	ENFERMEDAD 2931 2950	derrame pericárdico
+T25	ENFERMEDAD 2983 3034	Síndrome de Budd-Chiari secundario a trombo en cava
+T26	ENFERMEDAD 3020 3034	trombo en cava
+T27	ENFERMEDAD 3044 3050	Lipoma
+T28	ENFERMEDAD 3258 3369	trombo con nivel quirúrgico IV al presentar situación supradiafragmática llegando al ostium de aurícula derecha
+T29	ENFERMEDAD 4415 4495	angiomiolipoma de predominio lipomatoso del seno renal con infiltración vascular

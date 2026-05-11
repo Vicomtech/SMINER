@@ -1,0 +1,10 @@
+T1	SEXO 9 14	varón
+T2	EDAD 18 25	73 años
+T3	ENFERMEDAD 215 222	SCACEST
+T4	ENFERMEDAD 255 273	angina postinfarto
+T5	ENFERMEDAD 328 379	obstrucción del 90% de la arteria coronaria derecha
+T6	PROCEDIMIENTO 2194 2220	radiología simple de tórax
+T7	PROCEDIMIENTO 2349 2367	electrocardiograma
+T8	PROCEDIMIENTO 2369 2372	ECG
+T9	PROCEDIMIENTO 2710 2734	control ecocardiográfico
+T10	ENFERMEDAD 2918 2943	vasoplejía postoperatoria

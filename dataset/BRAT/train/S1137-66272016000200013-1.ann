@@ -1,0 +1,28 @@
+T1	SEXO 27 32	mujer
+T2	EDAD 36 43	54 años
+T3	EDAD 70 77	23 años
+T4	ENFERMEDAD 104 120	coledocolitiasis
+T5	ENFERMEDAD 415 440	coledocolitiasis residual
+T6	PROCEDIMIENTO 415 466	coledocolitiasis residual resuelta endoscópicamente
+T7	PROCEDIMIENTO 525 571	colangio pancreatografía retrógada endoscópica
+T8	PROCEDIMIENTO 573 577	CPRE
+T9	PROCEDIMIENTO 1076 1085	ecografía
+T10	ENFERMEDAD 1117 1146	lesiones ocupantes de espacio
+T11	ENFERMEDAD 1161 1179	abscesos hepáticos
+T12	PROCEDIMIENTO 1238 1258	resonancia magnética
+T13	ENFERMEDAD 1284 1319	lesiones en ambos lóbulos hepáticos
+T14	PROCEDIMIENTO 1493 1534	estudio dinámico con contraste endovenoso
+T15	ENFERMEDAD 1563 1581	abscesos hepáticos
+T16	ENFERMEDAD 1606 1643	dilatación de la vía biliar principal
+T17	PROCEDIMIENTO 1872 1911	drenaje percutáneo guiado por ecografía
+T18	PROCEDIMIENTO 2094 2114	resonancia magnética
+T19	ENFERMEDAD 2177 2195	lesiones hepáticas
+T20	ENFERMEDAD 2388 2404	coledocolitiasis
+T21	PROCEDIMIENTO 2426 2430	CPRE
+T22	PROCEDIMIENTO 2426 2472	CPRE de la que se extrajeron dos microcálculos
+T23	PROCEDIMIENTO 2662 2690	biopsia guiada por ecografía
+T24	ENFERMEDAD 2772 2778	lesión
+T25	ENFERMEDAD 3186 3245	pseudotumor inflamatorio hepático de tipo linfoplasmocítico
+T26	ENFERMEDAD 3365 3371	lesión
+T27	ENFERMEDAD 3385 3406	daño del ducto biliar
+T28	PROCEDIMIENTO 3606 3610	CPRE

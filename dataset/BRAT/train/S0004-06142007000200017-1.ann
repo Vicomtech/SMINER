@@ -1,0 +1,22 @@
+T1	SEXO 9 14	varón
+T2	EDAD 18 25	29 años
+T3	PROCEDIMIENTO 207 216	ecografía
+T4	ENFERMEDAD 339 348	neoplasia
+T5	PROCEDIMIENTO 951 978	ecografía con flujo Doppler
+T6	ENFERMEDAD 1036 1042	lesión
+T7	ENFERMEDAD 1232 1238	lesión
+T8	ENFERMEDAD 1324 1362	microlitiasis testiculares bilaterales
+T9	PROCEDIMIENTO 1390 1410	Radiografía de tórax
+T10	PROCEDIMIENTO 1469 1510	TAC toraco-abdomino-pélvico con contraste
+T11	ENFERMEDAD 1538 1549	adenopatías
+T12	ENFERMEDAD 1553 1563	metástasis
+T13	ENFERMEDAD 1630 1656	tumor testicular bilateral
+T14	ENFERMEDAD 1799 1881	testículo izquierdo atrófico con múltiples focos microscópicos de seminoma clásico
+T15	ENFERMEDAD 1910 1954	neoplasia intratubular de células germinales
+T16	ENFERMEDAD 1956 1960	NICG
+T17	ENFERMEDAD 1978 2059	infiltración tumoral en albugínea, rete testis, epidídimo o infiltración vascular
+T18	ENFERMEDAD 2125 2141	seminoma clásico
+T19	ENFERMEDAD 2206 2250	neoplasia intratubular de células germinales
+T20	ENFERMEDAD 2252 2256	NICG
+T21	ENFERMEDAD 2269 2292	atrofia en el testículo
+T22	ENFERMEDAD 2373 2378	tumor

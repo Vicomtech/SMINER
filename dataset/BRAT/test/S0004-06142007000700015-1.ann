@@ -1,0 +1,14 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	28 años
+T3	PROCEDIMIENTO 307 318	cistografía
+T4	PROCEDIMIENTO 336 357	ecografía renovesical
+T5	ENFERMEDAD 391 413	quísticas parapiélicas
+T6	ENFERMEDAD 467 475	lesiones
+T7	ENFERMEDAD 524 531	quistes
+T8	PROCEDIMIENTO 544 557	TAC-abdominal
+T9	ENFERMEDAD 581 616	quiste parapiélico en riñón derecho
+T10	PROCEDIMIENTO 691 711	resonancia magnética
+T11	ENFERMEDAD 765 780	lesión quística
+T12	ENFERMEDAD 870 910	celda renal izquierda existía una lesión
+T13	ENFERMEDAD 997 1024	linfangioma renal bilateral
+T14	ENFERMEDAD 1174 1186	lesión renal

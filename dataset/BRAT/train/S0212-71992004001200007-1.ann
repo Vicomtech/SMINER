@@ -1,0 +1,11 @@
+T1	SEXO 9 14	mujer
+T2	EDAD 18 25	62 años
+T3	ENFERMEDAD 535 570	edema parpebral superior con ptosis
+T4	ENFERMEDAD 634 649	edema orbitario
+T5	ENFERMEDAD 651 671	quemosis conjuntival
+T6	PROCEDIMIENTO 1455 1458	TAC
+T7	PROCEDIMIENTO 1465 1475	RM craneal
+T8	PROCEDIMIENTO 1550 1560	RM columna
+T9	ENFERMEDAD 1611 1637	espondilitis a nivel L4-L5
+T10	PROCEDIMIENTO 1642 1687	Ecocardiograma transtorácico y transesofágico
+T11	ENFERMEDAD 1719 1731	endocarditis

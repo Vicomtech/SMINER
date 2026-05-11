@@ -1,0 +1,16 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	75 años
+T3	PROCEDIMIENTO 168 178	ecográfico
+T4	ENFERMEDAD 193 205	lesión renal
+T5	PROCEDIMIENTO 207 216	Ecografía
+T6	ENFERMEDAD 218 233	lesión quística
+T7	PROCEDIMIENTO 402 423	T.C. abdomino-pélvico
+T8	ENFERMEDAD 426 438	lesión renal
+T9	ENFERMEDAD 535 564	adenopatías retroperitoneales
+T10	ENFERMEDAD 611 640	nefroma multilocular quístico
+T11	ENFERMEDAD 665 702	carcinoma de células renales quístico
+T12	PROCEDIMIENTO 716 746	renograma isotópico con Tc-99m
+T13	ENFERMEDAD 853 859	lesión
+T14	PROCEDIMIENTO 893 909	Gammagrafía ósea
+T15	ENFERMEDAD 963 975	lesión renal
+T16	ENFERMEDAD 1075 1104	Nefroma quístico multilocular

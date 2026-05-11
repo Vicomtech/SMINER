@@ -1,0 +1,25 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	77 años
+T3	ENFERMEDAD 106 157	adenocarcinoma de próstata con metástasis vertebral
+T4	ENFERMEDAD 137 157	metástasis vertebral
+T5	PROCEDIMIENTO 179 191	radioterapia
+T6	PROCEDIMIENTO 339 369	tomografía axial computerizada
+T7	PROCEDIMIENTO 371 374	TAC
+T8	ENFERMEDAD 393 413	patología prostática
+T9	ENFERMEDAD 504 537	sarcoma mixoide de partes blandas
+T10	ENFERMEDAD 601 634	infiltración de tejido subcutáneo
+T11	ENFERMEDAD 909 914	tumor
+T12	PROCEDIMIENTO 983 1000	pruebas de imagen
+T13	ENFERMEDAD 2170 2180	escoliosis
+T14	ENFERMEDAD 2474 2482	cicatriz
+T15	ENFERMEDAD 2540 2562	extrusión del expansor
+T16	PROCEDIMIENTO 2573 2590	pruebas de imagen
+T17	PROCEDIMIENTO 2665 2677	radiografías
+T18	ENFERMEDAD 2738 2755	convexidad lumbar
+T19	ENFERMEDAD 2995 3035	sarcoma de la vaina neural de bajo grado
+T20	ENFERMEDAD 3127 3134	Tumores
+T21	PROCEDIMIENTO 3355 3383	resonancia nuclear magnética
+T22	PROCEDIMIENTO 3385 3388	RNM
+T23	PROCEDIMIENTO 3392 3395	TAC
+T24	ENFERMEDAD 3499 3589	progresión local de la enfermedad que afectó a los músculos psoas iliaco y cuadrado lumbar
+T25	ENFERMEDAD 3593 3624	diseminación linfática regional

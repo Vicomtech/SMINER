@@ -1,0 +1,10 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	59 años
+T3	ENFERMEDAD 70 94	quilotórax posquirúrgico
+T4	ENFERMEDAD 112 127	cáncer de sigma
+T5	ENFERMEDAD 268 278	quilotórax
+T6	PROCEDIMIENTO 427 443	radiológicamente
+T7	ENFERMEDAD 444 459	derrame pleural
+T8	ENFERMEDAD 658 668	quilotórax
+T9	PROCEDIMIENTO 2355 2364	ecografía
+T10	ENFERMEDAD 2372 2396	derrame pleural loculado

@@ -1,0 +1,25 @@
+T1	SEXO 3 8	varón
+T2	EDAD 12 19	62 años
+T3	PROCEDIMIENTO 418 421	ECG
+T4	PROCEDIMIENTO 423 433	TC cerebra
+T5	ENFERMEDAD 475 492	atelectasia basal
+T6	PROCEDIMIENTO 507 518	Rx de tórax
+T7	PROCEDIMIENTO 631 634	EEG
+T8	PROCEDIMIENTO 694 706	RNM cerebral
+T9	ENFERMEDAD 717 769	lesión de hiperseñal sobre lóbulo temporal izquierdo
+T10	PROCEDIMIENTO 771 798	secuencias FLAIR y difusión
+T11	PROCEDIMIENTO 828 869	administración de contraste paramagnético
+T12	ENFERMEDAD 1033 1041	neumonía
+T13	ENFERMEDAD 1772 1776	lúes
+T14	ENFERMEDAD 1844 1853	neoplasia
+T15	PROCEDIMIENTO 1875 1894	TAC toracoabdominal
+T16	ENFERMEDAD 1913 1937	atelectasia/neumonía LDI
+T17	PROCEDIMIENTO 1940 1978	broncoscopio con lavado broncoalveolar
+T18	PROCEDIMIENTO 2025 2044	tránsito intestinal
+T19	PROCEDIMIENTO 2068 2084	gammografía ósea
+T20	ENFERMEDAD 2174 2177	ELP
+T21	PROCEDIMIENTO 2190 2221	estudio de TEP de cuerpo entero
+T22	ENFERMEDAD 2289 2343	a nivel faringolaríngeo, así como pequeñas adenopatías
+T23	PROCEDIMIENTO 2382 2385	TEP
+T24	PROCEDIMIENTO 2393 2407	TAC del cuello
+T25	ENFERMEDAD 2473 2513	carcinoma epidermoide del seno piriforme

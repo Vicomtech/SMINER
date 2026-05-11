@@ -1,0 +1,15 @@
+T1	ENFERMEDAD 29 44	hernia de hiato
+T2	EDAD 66 68	22
+T3	EDAD 71 78	24 años
+T4	EDAD 86 93	31 años
+T5	PROCEDIMIENTO 540 555	ecografía renal
+T6	ENFERMEDAD 1148 1178	focos endometriósicos pélvicos
+T7	ENFERMEDAD 1188 1261	cuadro adherencial a paredes pélvicas y vejiga solidaria a cuerpo uterino
+T8	PROCEDIMIENTO 1324 1333	ecografía
+T9	PROCEDIMIENTO 1336 1339	TAC
+T10	PROCEDIMIENTO 1344 1379	ecografía abdominal, y transvaginal
+T11	PROCEDIMIENTO 1445 1464	TAC abdominopélvico
+T12	ENFERMEDAD 1480 1520	patología a nivel de órganos abdominales
+T13	EDAD 1654 1661	34 años
+T14	PROCEDIMIENTO 2491 2511	ecografías vesicales
+T15	PROCEDIMIENTO 2518 2530	cistoscopias

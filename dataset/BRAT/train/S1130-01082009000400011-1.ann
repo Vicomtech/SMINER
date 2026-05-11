@@ -1,0 +1,9 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	54 años
+T3	ENFERMEDAD 224 236	traumatismos
+T4	PROCEDIMIENTO 663 687	tomografía computerizada
+T5	PROCEDIMIENTO 689 691	TC
+T6	ENFERMEDAD 787 804	apendicitis aguda
+T7	ENFERMEDAD 817 837	proceso neoformativo
+T8	ENFERMEDAD 908 916	hematoma
+T9	ENFERMEDAD 1155 1245	extravasación hemática a nivel de tejidos subserosos de ciego con focos de abscesificación

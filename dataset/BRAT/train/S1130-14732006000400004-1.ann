@@ -1,0 +1,21 @@
+T1	EDAD 15 22	14 años
+T2	ENFERMEDAD 60 96	hernia discal cervical a nivel C4-C5
+T3	ENFERMEDAD 165 199	contracturas musculares cervicales
+T4	PROCEDIMIENTO 576 608	radiografías de columna cervical
+T5	ENFERMEDAD 619 675	pérdida de altura en los cuerpos vertebrales de C4-C5-C6
+T6	ENFERMEDAD 690 727	calcificación a nivel del disco C4-C5
+T7	PROCEDIMIENTO 732 743	RM cervical
+T8	ENFERMEDAD 779 798	hernia discal C4-C5
+T9	PROCEDIMIENTO 848 886	tomografía computarizada (TC) cervical
+T10	PROCEDIMIENTO 874 876	TC
+T11	ENFERMEDAD 878 928	cervical demostró que la hernia estaba calcificada
+T12	PROCEDIMIENTO 1105 1116	gammagrafía
+T13	EDAD 1204 1211	10 años
+T14	ENFERMEDAD 1215 1259	calcificaciones intervertebrales idiopáticas
+T15	PROCEDIMIENTO 1273 1293	estudio radiográfico
+T16	ENFERMEDAD 1365 1395	calcificación a nivel de C4-C5
+T17	ENFERMEDAD 1405 1435	calcificaciones a nivel dorsal
+T18	PROCEDIMIENTO 1441 1443	RM
+T19	ENFERMEDAD 1463 1480	herniación discal
+T20	ENFERMEDAD 1677 1690	hernia discal
+T21	ENFERMEDAD 1764 1804	disco intervertebral con calcificaciones

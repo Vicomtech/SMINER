@@ -1,0 +1,14 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	34 años
+T3	ENFERMEDAD 207 223	proptosis ocular
+T4	ENFERMEDAD 389 400	traumatismo
+T5	PROCEDIMIENTO 419 444	exploración oftalmológica
+T6	ENFERMEDAD 471 481	exoftalmos
+T7	ENFERMEDAD 486 497	hipoftalmos
+T8	PROCEDIMIENTO 711 739	exploración del fondo de ojo
+T9	PROCEDIMIENTO 910 954	resonancia magnética nuclear (RMN) orbitaria
+T10	PROCEDIMIENTO 940 943	RMN
+T11	ENFERMEDAD 1020 1054	hematoma intraorbitario extraconal
+T12	ENFERMEDAD 1383 1391	hematoma
+T13	ENFERMEDAD 1753 1772	hematoma extraconal
+T14	ENFERMEDAD 1797 1805	hematoma

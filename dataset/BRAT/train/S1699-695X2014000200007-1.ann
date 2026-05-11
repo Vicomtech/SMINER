@@ -1,0 +1,13 @@
+T1	SEXO 15 20	varón
+T2	EDAD 24 31	22 años
+T3	PROCEDIMIENTO 489 522	gastroscopía con biopsia gástrica
+T4	SEXO 549 550	H
+T5	ENFERMEDAD 1476 1487	adenopatías
+T6	PROCEDIMIENTO 1743 1765	radiografía de abdomen
+T7	ENFERMEDAD 1783 1805	obstrucción intestinal
+T8	PROCEDIMIENTO 1843 1887	ecografía abdominal total en decúbito supino
+T9	PROCEDIMIENTO 2031 2059	tránsito intestinal baritado
+T10	ENFERMEDAD 2312 2331	compresión vascular
+T11	PROCEDIMIENTO 2378 2397	angioTAC de abdomen
+T12	ENFERMEDAD 2423 2473	pinza vascular que producía compresión del duodeno
+T13	ENFERMEDAD 2495 2512	pinza mesentérica

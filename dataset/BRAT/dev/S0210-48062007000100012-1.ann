@@ -1,0 +1,16 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	25 años
+T3	PROCEDIMIENTO 327 339	Eco escrotal
+T4	ENFERMEDAD 406 431	lesiones sólidas en teste
+T5	ENFERMEDAD 577 621	neoplasia testicular bilateral multicéntrica
+T6	ENFERMEDAD 623 633	Varicocele
+T7	ENFERMEDAD 903 981	seminoma con elevado índice mitótico e invasión vascular (pT2) en ambos testes
+T8	ENFERMEDAD 983 1002	seminoma anaplásico
+T9	PROCEDIMIENTO 1006 1026	Estudio de extensión
+T10	PROCEDIMIENTO 1028 1053	TAC toracoabdominopélvico
+T11	ENFERMEDAD 1056 1105	crecimientos adenopáticos a nivel retroperitoneal
+T12	ENFERMEDAD 1113 1144	lesiones metastásicas hepáticas
+T13	ENFERMEDAD 1146 1148	M1
+T14	PROCEDIMIENTO 1320 1340	marcadores tumorales
+T15	ENFERMEDAD 1357 1386	adenopatías retroperitoneales
+T16	ENFERMEDAD 1389 1409	metástasis hepáticas

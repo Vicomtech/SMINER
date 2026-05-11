@@ -1,0 +1,11 @@
+T1	SEXO 26 31	varón
+T2	EDAD 36 43	32 años
+T3	PROCEDIMIENTO 790 810	radiografía de tórax
+T4	ENFERMEDAD 826 849	contusión pulmonar leve
+T5	ENFERMEDAD 854 882	fracturas costales de pelvis
+T6	PROCEDIMIENTO 885 915	TAC cervical y abdominopélvico
+T7	ENFERMEDAD 940 1002	fractura de la rama isquiopubiana izquierda sin desplazamiento
+T8	ENFERMEDAD 1004 1076	diástasis de 10 mm en la porción superior de la articulación sacroiliaca
+T9	ENFERMEDAD 1097 1140	avulsión ósea del borde iliaco superomedial
+T10	ENFERMEDAD 1240 1274	prominencia discal difusa en L4-L5
+T11	PROCEDIMIENTO 3470 3498	radiografía en bipedestación

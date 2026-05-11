@@ -1,0 +1,9 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	60 años
+T3	ENFERMEDAD 91 118	hematoma parietal izquierdo
+T4	PROCEDIMIENTO 325 350	TAC toracoabdominopélvico
+T5	ENFERMEDAD 374 452	adenopatías a nivel cervical, axilar, mediastínico, retroperitoneal e inguinal
+T6	ENFERMEDAD 628 648	neoplasia prostática
+T7	PROCEDIMIENTO 742 763	ecografía transrectal
+T8	PROCEDIMIENTO 766 786	biopsias prostáticas
+T9	PROCEDIMIENTO 994 1015	ecografía transrectal

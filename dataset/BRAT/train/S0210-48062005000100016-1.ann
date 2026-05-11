@@ -1,0 +1,23 @@
+T1	SEXO 9 14	varón
+T2	EDAD 18 25	78 años
+T3	EDAD 18 20	78
+T4	ENFERMEDAD 103 117	litiasis renal
+T5	ENFERMEDAD 160 187	neoplasia maligna de cuello
+T6	PROCEDIMIENTO 205 207	RT
+T7	PROCEDIMIENTO 1076 1115	radiografías simples de tórax y abdomen
+T8	PROCEDIMIENTO 1197 1217	ecografía de abdomen
+T9	PROCEDIMIENTO 1960 1987	ecografía vésico-prostática
+T10	ENFERMEDAD 2120 2137	prostatitis aguda
+T11	PROCEDIMIENTO 2709 2730	ecografía transrectal
+T12	PROCEDIMIENTO 2973 2987	método doppler
+T13	ENFERMEDAD 3001 3019	absceso prostático
+T14	PROCEDIMIENTO 3041 3052	ecográficos
+T15	PROCEDIMIENTO 3077 3120	punción transrectal ecodirigida del absceso
+T16	ENFERMEDAD 3113 3120	absceso
+T17	PROCEDIMIENTO 3399 3401	TC
+T18	ENFERMEDAD 3463 3470	absceso
+T19	PROCEDIMIENTO 3478 3480	TC
+T20	ENFERMEDAD 3518 3563	glándula prostática con una colección líquida
+T21	PROCEDIMIENTO 3650 3652	TC
+T22	ENFERMEDAD 4088 4114	adenocarcinoma microacinar
+T23	ENFERMEDAD 4181 4222	prostatitis crónica y aguda abscesificada

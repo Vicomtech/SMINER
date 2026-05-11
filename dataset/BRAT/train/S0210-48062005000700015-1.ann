@@ -1,0 +1,15 @@
+T1	ENFERMEDAD 94 119	espondilitis anquilosante
+T2	PROCEDIMIENTO 383 414	estudio urográfico y ecográfico
+T3	ENFERMEDAD 678 700	carcinoma transicional
+T4	PROCEDIMIENTO 762 782	estudios ecográficos
+T5	ENFERMEDAD 939 1008	recidiva tumoral papilar, de aspecto superficial, en el suelo vesical
+T6	ENFERMEDAD 1337 1359	carcinoma transicional
+T7	PROCEDIMIENTO 2001 2011	ecográfico
+T8	ENFERMEDAD 2052 2095	pared vesical anterior, con abscesificación
+T9	ENFERMEDAD 2128 2136	cistitis
+T10	ENFERMEDAD 2291 2310	recurrencia tumoral
+T11	PROCEDIMIENTO 2746 2755	ecografía
+T12	ENFERMEDAD 3069 3075	lesión
+T13	ENFERMEDAD 3126 3147	neoplasia infiltrante
+T14	ENFERMEDAD 3572 3592	infiltración tumoral
+T15	ENFERMEDAD 3674 3694	cistitis incrustante

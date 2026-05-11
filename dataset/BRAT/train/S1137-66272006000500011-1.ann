@@ -1,0 +1,7 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	46 años
+T3	PROCEDIMIENTO 1193 1210	pruebas de imagen
+T4	PROCEDIMIENTO 1242 1262	radiografía de tórax
+T5	PROCEDIMIENTO 1338 1356	ecografía tiroidea
+T6	PROCEDIMIENTO 1456 1468	TAC cervical
+T7	ENFERMEDAD 1922 1942	infiltración tumoral

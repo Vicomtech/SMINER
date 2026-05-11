@@ -1,0 +1,24 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	66 años
+T3	PROCEDIMIENTO 117 136	ecografía abdominal
+T4	ENFERMEDAD 220 241	tuberculosis pulmonar
+T5	PROCEDIMIENTO 775 794	ecografía abdominal
+T6	ENFERMEDAD 808 823	lesión quística
+T7	PROCEDIMIENTO 949 963	urografía i.v.
+T8	PROCEDIMIENTO 965 968	UIV
+T9	ENFERMEDAD 1175 1211	ectasia del tracto urinario superior
+T10	PROCEDIMIENTO 1229 1292	TAC abdomino-pélvico realizado con contraste oral e intravenoso
+T11	ENFERMEDAD 1318 1360	masa quística polilobulada retroperitoneal
+T12	PROCEDIMIENTO 1931 1934	TAC
+T13	ENFERMEDAD 1970 2008	hemirriñón inferior derecho displásico
+T14	ENFERMEDAD 2013 2040	agenesia parcial del uréter
+T15	PROCEDIMIENTO 2090 2111	estudios radiológicos
+T16	ENFERMEDAD 2208 2223	lesión quística
+T17	ENFERMEDAD 2390 2403	masa quística
+T18	ENFERMEDAD 2680 2693	masa quística
+T19	ENFERMEDAD 2846 2863	apéndice dilatado
+T20	ENFERMEDAD 3010 3043	cistoadenoma mucinoso de apéndice
+T21	PROCEDIMIENTO 3095 3098	UIV
+T22	PROCEDIMIENTO 3432 3435	TAC
+T23	ENFERMEDAD 3464 3484	lesiones abdominales
+T24	ENFERMEDAD 3499 3522	pseudomixoma peritoneal

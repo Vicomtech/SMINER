@@ -1,0 +1,24 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	64 años
+T3	ENFERMEDAD 70 86	ptosis palpebral
+T4	ENFERMEDAD 99 108	proptosis
+T5	ENFERMEDAD 264 282	poliposis laríngea
+T6	ENFERMEDAD 333 358	adenocarcinoma prostático
+T7	PROCEDIMIENTO 333 387	adenocarcinoma prostático mediante biopsia ecodirigida
+T8	PROCEDIMIENTO 462 474	rastreo óseo
+T9	ENFERMEDAD 499 515	metástasis óseas
+T10	ENFERMEDAD 838 854	ptosis palpebral
+T11	ENFERMEDAD 873 890	protrusión ocular
+T12	ENFERMEDAD 1031 1047	ptosis palpebral
+T13	ENFERMEDAD 1062 1076	salida del ojo
+T14	ENFERMEDAD 1117 1154	paresia del III y VI pares izquierdos
+T15	PROCEDIMIENTO 1442 1466	RMN cerebral y angio RMN
+T16	ENFERMEDAD 1483 1519	lesiones isquémicas supratentoriales
+T17	ENFERMEDAD 1959 1968	proptosis
+T18	ENFERMEDAD 2121 2164	interrupción del suelo de la órbita derecha
+T19	PROCEDIMIENTO 2314 2368	tomografía axial computerizada toraco-abdomino-pélvica
+T20	ENFERMEDAD 2403 2441	infiltración blástico-lítica vertebral
+T21	ENFERMEDAD 2490 2568	metástasis de adenocarcinoma prostático en seno maxilar derecho y seno frontal
+T22	ENFERMEDAD 2584 2615	afectación orbitaria extraconal
+T23	ENFERMEDAD 3119 3128	proptosis
+T24	PROCEDIMIENTO 3275 3278	RMN

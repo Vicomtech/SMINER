@@ -1,0 +1,23 @@
+T1	SEXO 9 14	varón
+T2	EDAD 18 25	54 años
+T3	ENFERMEDAD 184 210	diplopia de mirada lateral
+T4	ENFERMEDAD 363 382	exoftalmos moderado
+T5	PROCEDIMIENTO 701 729	exploración del fondo de ojo
+T6	PROCEDIMIENTO 754 767	TAC orbitario
+T7	PROCEDIMIENTO 1068 1079	RMN craneal
+T8	ENFERMEDAD 1111 1194	meningioma hiperostósico en placa periorbitaria derecha del ala mayor de esfenoides
+T9	ENFERMEDAD 1215 1247	lesiones fibroóseas esfenoidales
+T10	ENFERMEDAD 1556 1603	hueso se apreciaba metástasis de adenocarcinoma
+T11	ENFERMEDAD 2003 2021	cáncer de próstata
+T12	ENFERMEDAD 2096 2121	adenocarcinoma prostático
+T13	PROCEDIMIENTO 2177 2199	Rastreo óseo con Tc99m
+T14	ENFERMEDAD 2533 2604	Adenocarcinoma de próstata Gleason 4+4=8 con metástasis óseas múltiples
+T15	ENFERMEDAD 2578 2604	metástasis óseas múltiples
+T16	ENFERMEDAD 3291 3316	adenocarcinoma prostático
+T17	PROCEDIMIENTO 3579 3604	TAC toracoabdominopélvico
+T18	ENFERMEDAD 3618 3668	derrame pleural derecho con atelectasia compresiva
+T19	ENFERMEDAD 3680 3705	adenopatías mediastínicas
+T20	ENFERMEDAD 3707 3728	metástasis pulmonares
+T21	ENFERMEDAD 3740 3771	dilatación ureteropielocalicial
+T22	ENFERMEDAD 3821 3865	lesiones óseas metastásicas de tipo blástico
+T23	PROCEDIMIENTO 3878 3900	pleurocentesis derecha

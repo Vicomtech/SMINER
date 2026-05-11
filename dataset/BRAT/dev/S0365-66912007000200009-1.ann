@@ -1,0 +1,10 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	76 años
+T3	PROCEDIMIENTO 467 492	exploración oftalmológica
+T4	ENFERMEDAD 695 734	cataratas córtico-nucleares bilaterales
+T5	PROCEDIMIENTO 998 1018	campimetría Humphrey
+T6	PROCEDIMIENTO 1142 1177	test de colores, Farnsworth-Munsell
+T7	ENFERMEDAD 1279 1327	lesión que afectara la vía visual prequiasmática
+T8	PROCEDIMIENTO 1355 1400	resonancia nuclear magnética cráneo-orbitaria
+T9	ENFERMEDAD 1413 1543	lesiones desmielinizantes múltiples de la sustancia blanca subcortical y periventricular con afectación de la unión calloso-septal
+T10	ENFERMEDAD 1696 1715	esclerosis múltiple

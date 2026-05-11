@@ -1,0 +1,8 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	57 años
+T3	PROCEDIMIENTO 1756 1774	electrocardiograma
+T4	PROCEDIMIENTO 3259 3289	tomografía axial computerizada
+T5	ENFERMEDAD 3308 3335	patología endocraneal aguda
+T6	ENFERMEDAD 3367 3393	atrofia corticosubcortical
+T7	PROCEDIMIENTO 3556 3576	electroencefalograma
+T8	PROCEDIMIENTO 3695 3710	electromiograma

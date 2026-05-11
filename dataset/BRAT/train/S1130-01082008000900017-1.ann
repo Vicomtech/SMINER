@@ -1,0 +1,17 @@
+T1	SEXO 9 14	varón
+T2	EDAD 18 25	60 años
+T3	ENFERMEDAD 112 132	hemorragia digestiva
+T4	ENFERMEDAD 163 174	hematemesis
+T5	PROCEDIMIENTO 445 462	fibrogastroscopia
+T6	ENFERMEDAD 493 499	lesión
+T7	PROCEDIMIENTO 791 808	fibrogastroscopia
+T8	PROCEDIMIENTO 1022 1112	arteriografía vía transfemoral de tronco celiaco y arteria mesentérica superior e inferior
+T9	PROCEDIMIENTO 1222 1276	cateterización y embolización selectiva con microcoils
+T10	PROCEDIMIENTO 1279 1404	se mantiene in situ el microcatéter supraselectivo (2.7 Fr) para una posterior identificación del segmento yeyunal patológico
+T11	ENFERMEDAD 1559 1581	divertículos yeyunales
+T12	ENFERMEDAD 1747 1753	lesión
+T13	ENFERMEDAD 1784 1803	divertículo yeyunal
+T14	PROCEDIMIENTO 1913 1931	radiografía simple
+T15	ENFERMEDAD 1981 1995	diverticulosis
+T16	ENFERMEDAD 2030 2066	divertículo responsable del sangrado
+T17	ENFERMEDAD 2424 2467	diverticulosis yeyunal con ulceración focal

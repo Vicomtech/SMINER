@@ -1,0 +1,12 @@
+T1	EDAD 43 50	30 años
+T2	ENFERMEDAD 590 631	inclusión parcial mucosa del elemento 2.8
+T3	PROCEDIMIENTO 731 774	análisis radiográfico con ortopantomografía
+T4	PROCEDIMIENTO 757 774	ortopantomografía
+T5	ENFERMEDAD 1116 1140	ameloblastoma plexiforme
+T6	PROCEDIMIENTO 1161 1185	diagnóstico radiográfico
+T7	PROCEDIMIENTO 1201 1254	tomografía axial computarizada con programa Dentascan
+T8	ENFERMEDAD 1599 1615	tumores malignos
+T9	ENFERMEDAD 1760 1784	ameloblastoma plexiforme
+T10	PROCEDIMIENTO 1846 1888	se realizaron impresiones de los maxilares
+T11	PROCEDIMIENTO 2009 2012	TAC
+T12	PROCEDIMIENTO 2137 2185	correcto posicionamiento de la prótesis palatina

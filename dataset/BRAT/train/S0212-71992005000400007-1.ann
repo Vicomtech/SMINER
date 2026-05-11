@@ -1,0 +1,18 @@
+T1	SEXO 38 43	mujer
+T2	EDAD 47 54	75 años
+T3	ENFERMEDAD 405 433	múltiples hematomas cutáneos
+T4	ENFERMEDAD 447 459	traumatismos
+T5	ENFERMEDAD 549 577	múltiples hematomas cutáneos
+T6	ENFERMEDAD 703 717	esplenomegalia
+T7	ENFERMEDAD 756 778	adenopatía periféricas
+T8	PROCEDIMIENTO 1164 1191	Frotis de sangre periférica
+T9	PROCEDIMIENTO 1981 2001	Radiografía de torax
+T10	PROCEDIMIENTO 2039 2058	Ecografía abdominal
+T11	ENFERMEDAD 2070 2096	lesiones focales hepáticas
+T12	ENFERMEDAD 2179 2193	esplenomegalia
+T13	ENFERMEDAD 2391 2402	mieloptisis
+T14	ENFERMEDAD 2404 2432	reacción leucoeritroblástica
+T15	ENFERMEDAD 2498 2537	lesiones ocupantes de espacio hepáticas
+T16	ENFERMEDAD 2978 2991	mielofibrosis
+T17	ENFERMEDAD 3172 3185	mielofibrosis
+T18	ENFERMEDAD 3904 3924	sarcoma histiocítico

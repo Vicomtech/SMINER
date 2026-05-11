@@ -1,0 +1,11 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 15 22	20 años
+T3	EDAD 51 57	6 años
+T4	ENFERMEDAD 61 108	crisis epilépticas parciales con generalización
+T5	PROCEDIMIENTO 327 345	estudios de imagen
+T6	PROCEDIMIENTO 349 373	tomografía computarizada
+T7	PROCEDIMIENTO 375 377	TC
+T8	PROCEDIMIENTO 381 401	resonancia magnética
+T9	PROCEDIMIENTO 403 405	RM
+T10	ENFERMEDAD 790 795	tumor
+T11	ENFERMEDAD 1301 1311	TDN simple

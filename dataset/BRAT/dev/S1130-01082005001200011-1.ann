@@ -1,0 +1,16 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	58 años
+T3	ENFERMEDAD 192 194	EC
+T4	ENFERMEDAD 425 427	EC
+T5	ENFERMEDAD 1293 1295	EC
+T6	PROCEDIMIENTO 2546 2575	resonancia magnética cerebral
+T7	PROCEDIMIENTO 2577 2580	RMN
+T8	PROCEDIMIENTO 2587 2623	tomografía por emisión de positrones
+T9	PROCEDIMIENTO 2625 2628	PET
+T10	PROCEDIMIENTO 2650 2670	electroencefalograma
+T11	PROCEDIMIENTO 2672 2675	EEG
+T12	PROCEDIMIENTO 3001 3036	estudio del líquido céfalo-raquídeo
+T13	PROCEDIMIENTO 3145 3240	estudio de anticuerpos circulantes realizado mediante técnicas de immunofluorescencia indirecta
+T14	ENFERMEDAD 4058 4086	distonía en las extremidades
+T15	PROCEDIMIENTO 4503 4506	EEG
+T16	ENFERMEDAD 5031 5054	neumonía por aspiración

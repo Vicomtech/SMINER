@@ -1,0 +1,8 @@
+T1	SEXO 15 20	varón
+T2	EDAD 24 31	47 años
+T3	PROCEDIMIENTO 324 344	estudio campimétrico
+T4	ENFERMEDAD 358 430	malformaciones o anomalías asociadas a nivel de sistema nervioso central
+T5	PROCEDIMIENTO 452 476	tomografía computarizada
+T6	PROCEDIMIENTO 478 480	TC
+T7	PROCEDIMIENTO 532 593	RM que demostró, en secuencias T1 y en proyección parasagital
+T8	ENFERMEDAD 746 753	lipomas

@@ -1,0 +1,12 @@
+T1	SEXO 9 14	varón
+T2	EDAD 18 25	33 años
+T3	PROCEDIMIENTO 382 399	ortopantomografía
+T4	PROCEDIMIENTO 690 726	tomografía computarizada (TC) facial
+T5	PROCEDIMIENTO 716 718	TC
+T6	ENFERMEDAD 744 769	lesión tumoral mandibular
+T7	ENFERMEDAD 1058 1072	lesión mixoide
+T8	ENFERMEDAD 1310 1340	mixoma odontogénico mandibular
+T9	ENFERMEDAD 1433 1439	lesión
+T10	ENFERMEDAD 2320 2350	mixoma odontogénico mandibular
+T11	PROCEDIMIENTO 4232 4251	ortopantomográficos
+T12	PROCEDIMIENTO 4764 4781	ortopantomografía

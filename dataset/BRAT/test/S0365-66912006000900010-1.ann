@@ -1,0 +1,14 @@
+T1	SEXO 26 31	varón
+T2	EDAD 35 42	58 años
+T3	ENFERMEDAD 107 121	pérdida visual
+T4	PROCEDIMIENTO 157 182	exploración oftalmológica
+T5	ENFERMEDAD 328 394	glaucoma agudo secundario a dicha masa presente en cámara anterior
+T6	PROCEDIMIENTO 399 412	oftalmoscopía
+T7	PROCEDIMIENTO 544 560	ecografía ocular
+T8	ENFERMEDAD 587 602	melanoma ocular
+T9	PROCEDIMIENTO 641 669	Resonancia Nuclear Magnética
+T10	PROCEDIMIENTO 671 674	RNM
+T11	ENFERMEDAD 797 817	melanoma de coroides
+T12	PROCEDIMIENTO 859 879	estudio de extensión
+T13	ENFERMEDAD 1178 1195	invasión escleral
+T14	ENFERMEDAD 2027 2086	melanoma uveal difuso, con perforación de la pared escleral

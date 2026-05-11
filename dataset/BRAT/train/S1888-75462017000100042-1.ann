@@ -1,0 +1,11 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	34 años
+T3	PROCEDIMIENTO 305 315	radiología
+T4	PROCEDIMIENTO 321 330	ecografía
+T5	ENFERMEDAD 491 552	neuropatía compresiva del nervio cubital en el canal de Guyon
+T6	PROCEDIMIENTO 680 726	Tomografía Axial Computerizada (TAC) de muñeca
+T7	PROCEDIMIENTO 712 715	TAC
+T8	ENFERMEDAD 795 847	pseudoartrosis de la apófisis unciforme del ganchoso
+T9	PROCEDIMIENTO 1436 1439	TAC
+T10	PROCEDIMIENTO 1462 1473	radiografía
+T11	PROCEDIMIENTO 1526 1529	TAC

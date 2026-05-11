@@ -1,0 +1,27 @@
+T1	SEXO 26 31	varón
+T2	EDAD 35 42	59 años
+T3	PROCEDIMIENTO 171 188	TAC sin contraste
+T4	ENFERMEDAD 201 225	lesión frontal izquierda
+T5	ENFERMEDAD 312 336	hernia trans-subcifoidal
+T6	ENFERMEDAD 370 409	dilatación de los ventrículos laterales
+T7	ENFERMEDAD 472 510	menigioma del lóbulo frontal izquierdo
+T8	ENFERMEDAD 603 624	osteosarcoma meníngeo
+T9	ENFERMEDAD 698 715	Tumor osteogénico
+T10	PROCEDIMIENTO 903 930	gammagrafía con 99mTecnecio
+T11	PROCEDIMIENTO 1010 1022	TAC corporal
+T12	ENFERMEDAD 1032 1059	parálisis del hemidiafragma
+T13	ENFERMEDAD 1072 1082	hidrotórax
+T14	ENFERMEDAD 1126 1148	afectación metastásica
+T15	PROCEDIMIENTO 1256 1284	resonancia nuclear magnética
+T16	ENFERMEDAD 1318 1344	neoplasia meníngea frontal
+T17	ENFERMEDAD 1399 1418	colapso ventricular
+T18	ENFERMEDAD 1530 1612	osteosarcoma de la meninge dural, con infiltración del tejido cerebral y del hueso
+T19	PROCEDIMIENTO 1873 1885	RT adyuvante
+T20	PROCEDIMIENTO 2056 2059	RNM
+T21	PROCEDIMIENTO 2235 2239	RNMC
+T22	PROCEDIMIENTO 2353 2365	TAC torácica
+T23	ENFERMEDAD 2390 2428	nódulos metastásicos en ambos pulmones
+T24	PROCEDIMIENTO 2472 2474	RT
+T25	ENFERMEDAD 2742 2781	trombosis del sistema femoral izquierdo
+T26	PROCEDIMIENTO 2802 2816	placa de tórax
+T27	ENFERMEDAD 2827 2848	metástasis pulmonares

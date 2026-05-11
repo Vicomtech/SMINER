@@ -1,0 +1,7 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	69 años
+T3	PROCEDIMIENTO 983 1003	radiografía de tórax
+T4	ENFERMEDAD 1015 1029	cifoescoliosis
+T5	PROCEDIMIENTO 1060 1084	tomografía computarizada
+T6	ENFERMEDAD 1106 1147	enfisema y bronquiectasias en ambas bases
+T7	ENFERMEDAD 1117 1147	bronquiectasias en ambas bases

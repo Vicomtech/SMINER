@@ -1,0 +1,20 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	53 años
+T3	ENFERMEDAD 218 255	fractura de tercio medio de clavícula
+T4	ENFERMEDAD 266 346	fractura de arcos costales derechos producidos en accidente con caída en calzada
+T5	PROCEDIMIENTO 584 610	estudio radiológico simple
+T6	ENFERMEDAD 640 691	fractura de arcos costales derechos cuarto y quinto
+T7	ENFERMEDAD 709 718	hemotórax
+T8	ENFERMEDAD 722 732	neumotórax
+T9	ENFERMEDAD 736 776	fractura de tercio medio de la clavícula
+T10	PROCEDIMIENTO 824 854	tomografía axial computarizada
+T11	PROCEDIMIENTO 1407 1425	electrocardiograma
+T12	PROCEDIMIENTO 1431 1445	ecocardiograma
+T13	PROCEDIMIENTO 1651 1669	eco-Doppler venoso
+T14	ENFERMEDAD 1681 1738	trombosis venosa de las venas axilar, cefálica y basílica
+T15	ENFERMEDAD 1743 1834	compresión de la rama cubital del nervio cutáneo braquial medial a nivel del hiato basílico
+T16	PROCEDIMIENTO 1861 1876	vendaje en ocho
+T17	PROCEDIMIENTO 2026 2038	radiografías
+T18	PROCEDIMIENTO 2041 2063	utrasonografía-Doppler
+T19	ENFERMEDAD 2113 2134	fractura de clavícula
+T20	ENFERMEDAD 2171 2188	venas trombosadas

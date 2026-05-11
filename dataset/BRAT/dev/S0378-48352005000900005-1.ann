@@ -1,0 +1,11 @@
+T1	EDAD 15 22	40 años
+T2	ENFERMEDAD 118 150	carcinoma lobulillar infiltrante
+T3	ENFERMEDAD 175 189	tumor primario
+T4	ENFERMEDAD 211 277	axila se aislaron 14 ganglios, 4 de ellos infiltrados por el tumor
+T5	ENFERMEDAD 665 717	adenocarcinoma difuso con células en anillo de sello
+T6	ENFERMEDAD 791 798	ascitis
+T7	ENFERMEDAD 805 823	neoplasia gástrica
+T8	ENFERMEDAD 962 1001	invasión por células en anillo de sello
+T9	PROCEDIMIENTO 1115 1131	gammagrafía ósea
+T10	ENFERMEDAD 1185 1201	metástasis óseas
+T11	PROCEDIMIENTO 1230 1250	resonancia magnética

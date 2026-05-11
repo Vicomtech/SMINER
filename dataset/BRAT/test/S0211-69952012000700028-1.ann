@@ -1,0 +1,12 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	84 años
+T3	ENFERMEDAD 134 159	hernia inguinal bilateral
+T4	PROCEDIMIENTO 1728 1748	marcadores tumorales
+T5	PROCEDIMIENTO 2178 2198	radiografía de tórax
+T6	ENFERMEDAD 2212 2227	derrame pleural
+T7	PROCEDIMIENTO 2243 2258	ecografía renal
+T8	ENFERMEDAD 2307 2315	litiasis
+T9	PROCEDIMIENTO 2346 2386	tomografía axial computarizada abdominal
+T10	PROCEDIMIENTO 2691 2727	biopsia renal percutánea ecodirigida
+T11	ENFERMEDAD 3001 3009	lesiones
+T12	ENFERMEDAD 3071 3074	NCM

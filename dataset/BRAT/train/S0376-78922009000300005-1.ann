@@ -1,0 +1,17 @@
+T1	EDAD 12 19	42 años
+T2	EDAD 128 135	22 años
+T3	EDAD 270 277	34 años
+T4	EDAD 457 464	36 años
+T5	EDAD 583 590	38 años
+T6	ENFERMEDAD 669 681	ulceraciones
+T7	ENFERMEDAD 754 767	cicatrización
+T8	ENFERMEDAD 1089 1096	heridas
+T9	ENFERMEDAD 1125 1141	úlceras crónicas
+T10	ENFERMEDAD 1361 1368	heridas
+T11	ENFERMEDAD 1735 1748	cicatrización
+T12	ENFERMEDAD 2801 2818	úlceras vaginales
+T13	ENFERMEDAD 3382 3426	fisura junto a la comisura vaginal posterior
+T14	ENFERMEDAD 3930 3962	fisuras en la comisura posterior
+T15	ENFERMEDAD 3998 4004	herida
+T16	ENFERMEDAD 4198 4236	úlceras provocadas por la laserterapia
+T17	PROCEDIMIENTO 4550 4570	Resonancia Magnética

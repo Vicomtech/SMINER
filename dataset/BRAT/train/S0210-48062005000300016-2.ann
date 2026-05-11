@@ -1,0 +1,17 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	43 años
+T3	ENFERMEDAD 245 267	hematuria macroscópica
+T4	ENFERMEDAD 638 655	litiasis urinaria
+T5	PROCEDIMIENTO 1267 1282	ecografía renal
+T6	ENFERMEDAD 1321 1351	dilatación del tracto urinario
+T7	PROCEDIMIENTO 1534 1537	ECG
+T8	PROCEDIMIENTO 1636 1659	TAC abdominal y pélvico
+T9	ENFERMEDAD 1923 1941	dilatación aórtica
+T10	ENFERMEDAD 1944 1970	aneurisma de arteria renal
+T11	PROCEDIMIENTO 2457 2472	ecocardiografía
+T12	ENFERMEDAD 2481 2520	patología del aparato valvular cardiaco
+T13	ENFERMEDAD 2540 2563	vegetaciones valvulares
+T14	PROCEDIMIENTO 2612 2625	arteriografía
+T15	ENFERMEDAD 2843 2918	macro/ microaneurismas o alteraciones de la arteria renal principal o aorta
+T16	ENFERMEDAD 3300 3309	embolismo
+T17	PROCEDIMIENTO 3555 3567	cintilograma

@@ -1,0 +1,14 @@
+T1	SEXO 15 20	varón
+T2	EDAD 24 31	68 años
+T3	ENFERMEDAD 198 207	cataratas
+T4	PROCEDIMIENTO 443 528	parótidas, motivo por el que se solicita una ecografía de dichas glándulas y una PAAF
+T5	PROCEDIMIENTO 628 637	ecografía
+T6	PROCEDIMIENTO 657 667	ecográfico
+T7	ENFERMEDAD 707 770	glándula parótida derecha se identifican dos lesiones nodulares
+T8	ENFERMEDAD 938 989	parótida izquierda se identifica una lesión nodular
+T9	ENFERMEDAD 1261 1277	tumor de Warthin
+T10	ENFERMEDAD 1370 1386	tumor de Warthin
+T11	PROCEDIMIENTO 1417 1445	Resonancia Magnética Nuclear
+T12	ENFERMEDAD 1470 1531	lesiones nodulares heterogéneas, en ambas glándulas parótidas
+T13	ENFERMEDAD 1723 1765	tumor de Warthin multicéntrico y bilateral
+T14	ENFERMEDAD 1869 1908	tumor de Warthin multifocal y bilateral

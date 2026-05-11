@@ -1,0 +1,17 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 25	9 años y 8 meses
+T3	EDAD 9 15	9 años
+T4	ENFERMEDAD 143 152	proptosis
+T5	ENFERMEDAD 275 284	sinusitis
+T6	ENFERMEDAD 493 502	proptosis
+T7	ENFERMEDAD 570 579	proptosis
+T8	ENFERMEDAD 642 670	obstrucción de la fosa nasal
+T9	ENFERMEDAD 818 827	sinusitis
+T10	PROCEDIMIENTO 878 889	TAC craneal
+T11	PROCEDIMIENTO 967 970	TAC
+T12	ENFERMEDAD 985 997	pansinusitis
+T13	ENFERMEDAD 1002 1059	flemón subperióstico en pared medial de la órbita derecha
+T14	ENFERMEDAD 1065 1097	empiema subdural frontal derecho
+T15	ENFERMEDAD 1393 1405	pansinusitis
+T16	PROCEDIMIENTO 1665 1689	controles de imagen (RM)
+T17	PROCEDIMIENTO 1686 1688	RM

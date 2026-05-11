@@ -1,0 +1,18 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 15	3 años
+T3	ENFERMEDAD 56 79	deformidades congénitas
+T4	ENFERMEDAD 160 184	hipoplasia del antebrazo
+T5	ENFERMEDAD 197 249	ausencia de rayos digitales tercero, cuarto y quinto
+T6	ENFERMEDAD 252 281	desviación cubital de la mano
+T7	PROCEDIMIENTO 460 476	Radiológicamente
+T8	ENFERMEDAD 492 550	hipoplasia cubital y radial a expensas de su tercio distal
+T9	ENFERMEDAD 556 579	sinostosis radiohumeral
+T10	ENFERMEDAD 581 635	ausencia de los huesos del carpo de aparición temprana
+T11	ENFERMEDAD 638 681	ausencia del tercero, cuarto y quinto rayos
+T12	ENFERMEDAD 1056 1110	fallo en la formación longitudinal de miembro superior
+T13	ENFERMEDAD 1154 1196	moderado acortamiento longitudinal humeral
+T14	PROCEDIMIENTO 2379 2390	distracción
+T15	PROCEDIMIENTO 2391 2418	observamos radiológicamente
+T16	ENFERMEDAD 3635 3641	lesión
+T17	PROCEDIMIENTO 4238 4248	radiología
+T18	ENFERMEDAD 4261 4274	cicatrización

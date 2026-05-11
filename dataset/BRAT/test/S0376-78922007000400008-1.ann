@@ -1,0 +1,15 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	38 años
+T3	ENFERMEDAD 482 489	ascitis
+T4	ENFERMEDAD 610 619	petequias
+T5	PROCEDIMIENTO 1057 1077	radiografía de tórax
+T6	PROCEDIMIENTO 1099 1108	Ecografía
+T7	PROCEDIMIENTO 1111 1126	TAC abdominales
+T8	ENFERMEDAD 1146 1153	ascitis
+T9	ENFERMEDAD 1193 1207	esplenomegalia
+T10	ENFERMEDAD 1321 1353	celulitis en extremidad inferior
+T11	ENFERMEDAD 1629 1657	lesiones en miembro inferior
+T12	ENFERMEDAD 1712 1721	celulitis
+T13	ENFERMEDAD 1737 1745	ampollas
+T14	ENFERMEDAD 2360 2391	lesiones en extremidad inferior
+T15	ENFERMEDAD 2447 2508	ampollas hasta el tercio medio de muslo y afectación escrotal

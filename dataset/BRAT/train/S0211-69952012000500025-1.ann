@@ -1,0 +1,17 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	65 años
+T3	PROCEDIMIENTO 739 749	ecodoppler
+T4	ENFERMEDAD 849 858	aneurisma
+T5	ENFERMEDAD 864 879	pseudoaneurisma
+T6	PROCEDIMIENTO 908 943	angiotomografía computarizada axial
+T7	PROCEDIMIENTO 945 954	angio-TAC
+T8	ENFERMEDAD 982 1017	arteria humeral ectásica y elongada
+T9	ENFERMEDAD 1044 1053	aneurisma
+T10	ENFERMEDAD 1056 1071	pseudoaneurisma
+T11	ENFERMEDAD 1155 1186	arteria radial distal obstruida
+T12	ENFERMEDAD 1219 1305	aneurisma o pseudoaneurisma de la arteria radial secundaria a FAV radiocefálica ligada
+T13	ENFERMEDAD 1281 1305	FAV radiocefálica ligada
+T14	PROCEDIMIENTO 1281 1298	FAV radiocefálica
+T15	ENFERMEDAD 1545 1605	aneurisma verdadero en todo el trayecto de la arteria radial
+T16	ENFERMEDAD 1644 1653	aneurisma
+T17	ENFERMEDAD 2025 2065	aneurisma verdadero de la arteria radial

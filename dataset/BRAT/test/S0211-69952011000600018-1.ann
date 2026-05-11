@@ -1,0 +1,12 @@
+T1	SEXO 0 6	Hombre
+T2	EDAD 10 17	39 años
+T3	ENFERMEDAD 165 214	púrpura palpable en ambas extremidades inferiores
+T4	ENFERMEDAD 612 659	púrpura palpable en las extremidades inferiores
+T5	PROCEDIMIENTO 709 754	tomografía computarizada (TC) toracoabdominal
+T6	PROCEDIMIENTO 735 737	TC
+T7	ENFERMEDAD 784 795	adenopatías
+T8	ENFERMEDAD 842 860	vasculitis cutánea
+T9	ENFERMEDAD 984 992	lesiones
+T10	ENFERMEDAD 1119 1128	petequias
+T11	ENFERMEDAD 1619 1663	glomerulonefritis con patrón mesangiocapilar
+T12	ENFERMEDAD 2467 2490	linfoma B de bajo grado

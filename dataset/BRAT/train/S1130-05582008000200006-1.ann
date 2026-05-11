@@ -1,0 +1,27 @@
+T1	SEXO 12 17	varón
+T2	EDAD 21 28	33 años
+T3	ENFERMEDAD 251 270	esclerosis tuberosa
+T4	ENFERMEDAD 353 373	angiomiolipoma renal
+T5	ENFERMEDAD 431 477	adenoma sebáceo de Pringle a nivel nasogeniano
+T6	ENFERMEDAD 479 519	hamartomas retinianos en el fondo de ojo
+T7	ENFERMEDAD 522 568	lesiones fibróticas a nivel cervical posterior
+T8	ENFERMEDAD 610 647	lesión dura y adherida a la mandíbula
+T9	ENFERMEDAD 737 826	piel de la región cervical lateral y en la nuca se observaron múltiples pequeñas lesiones
+T10	ENFERMEDAD 928 948	hiperplasia gingival
+T11	PROCEDIMIENTO 1143 1165	radiografía panorámica
+T12	PROCEDIMIENTO 1259 1261	TC
+T13	ENFERMEDAD 1266 1301	excrescencia ósea de tipo condroide
+T14	ENFERMEDAD 1308 1341	erosión de la cortical mandibular
+T15	PROCEDIMIENTO 1419 1455	diagnóstico diferencial radiográfico
+T16	ENFERMEDAD 1465 1478	ameloblastoma
+T17	ENFERMEDAD 1480 1499	mixoma odontogénico
+T18	ENFERMEDAD 1501 1521	quiste aneurismático
+T19	ENFERMEDAD 1523 1544	fibroma condromixoide
+T20	ENFERMEDAD 1546 1564	hemangioma central
+T21	ENFERMEDAD 1567 1587	granuloma eosinófilo
+T22	ENFERMEDAD 1673 1679	lesión
+T23	ENFERMEDAD 1782 1801	fibromas cervicales
+T24	ENFERMEDAD 2028 2060	recidiva de la lesión mandibular
+T25	ENFERMEDAD 2116 2138	lesión ósea mandibular
+T26	ENFERMEDAD 2367 2401	infiltración ósea de la tumoración
+T27	ENFERMEDAD 2600 2620	fibroma desmoplásico

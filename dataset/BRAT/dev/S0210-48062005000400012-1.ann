@@ -1,0 +1,31 @@
+T1	EDAD 12 19	72 años
+T2	ENFERMEDAD 40 70	patología cardiovascular grave
+T3	ENFERMEDAD 72 118	cardiopatía isquémica con infarto de miocardio
+T4	ENFERMEDAD 163 233	arteriosclerosis de troncos supraaórticos y de extremidades inferiores
+T5	ENFERMEDAD 268 281	hernia discal
+T6	ENFERMEDAD 284 302	estenosis de canal
+T7	ENFERMEDAD 508 536	hematuria total con coágulos
+T8	ENFERMEDAD 638 661	cicatriz de toracotomía
+T9	PROCEDIMIENTO 862 871	ecografía
+T10	ENFERMEDAD 908 940	lesión exofítica en base vesical
+T11	ENFERMEDAD 1032 1057	lesión neoplásica vesical
+T12	ENFERMEDAD 1101 1281	carcinoma mixto, papilar de células transicionales grado II-III infiltrante de músculo liso con áreas de adenocarcinoma mucoide infiltrante asociado a lesiones de carcinoma in situ
+T13	ENFERMEDAD 1101 1116	carcinoma mixto
+T14	ENFERMEDAD 1101 1151	carcinoma mixto, papilar de células transicionales
+T15	ENFERMEDAD 1206 1240	adenocarcinoma mucoide infiltrante
+T16	ENFERMEDAD 1264 1281	carcinoma in situ
+T17	ENFERMEDAD 1284 1311	cistitis glandular quística
+T18	PROCEDIMIENTO 1340 1343	TAC
+T19	ENFERMEDAD 1410 1453	ateromatosis calcificada aorto-ilio-femoral
+T20	ENFERMEDAD 1507 1518	adenopatías
+T21	ENFERMEDAD 2038 2062	carcinoma seroso ovárico
+T22	ENFERMEDAD 2183 2222	carcinoma de próstata bien diferenciado
+T23	ENFERMEDAD 2311 2356	ganglios afectados por carcinoma micropapilar
+T24	PROCEDIMIENTO 2897 2900	QMT
+T25	PROCEDIMIENTO 2954 2973	controles de imagen
+T26	PROCEDIMIENTO 2983 2992	ecografía
+T27	PROCEDIMIENTO 2995 2998	TAC
+T28	PROCEDIMIENTO 3191 3194	TAC
+T29	ENFERMEDAD 3280 3325	recidiva mesentérica en hemiabdomen izquierdo
+T30	ENFERMEDAD 3328 3361	dilatación renoureteral bilateral
+T31	ENFERMEDAD 3484 3518	progresión intra y retroperitoneal

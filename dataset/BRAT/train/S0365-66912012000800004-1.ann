@@ -1,0 +1,21 @@
+T1	SEXO 9 14	varón
+T2	EDAD 18 25	42 años
+T3	ENFERMEDAD 73 93	contusión, en su ojo
+T4	PROCEDIMIENTO 262 273	vitrectomía
+T5	ENFERMEDAD 278 303	desprendimiento de retina
+T6	ENFERMEDAD 549 564	hifema moderado
+T7	ENFERMEDAD 570 598	diálisis importante del iris
+T8	ENFERMEDAD 650 684	hipotonía extrema del globo ocular
+T9	PROCEDIMIENTO 809 836	exploración de fondo de ojo
+T10	ENFERMEDAD 853 863	hemovítreo
+T11	ENFERMEDAD 931 957	herida penetrante anterior
+T12	ENFERMEDAD 1000 1025	rotura escleral posterior
+T13	PROCEDIMIENTO 1054 1100	tomografía axial computarizada (TAC) orbitaria
+T14	PROCEDIMIENTO 1086 1089	TAC
+T15	ENFERMEDAD 1220 1244	hemorragia supracoroidea
+T16	PROCEDIMIENTO 1672 1685	TAC orbitaria
+T17	ENFERMEDAD 1834 1844	hemovítreo
+T18	ENFERMEDAD 1890 1917	rotura coroidea cicatricial
+T19	ENFERMEDAD 2064 2080	estallido ocular
+T20	PROCEDIMIENTO 2116 2119	TAC
+T21	PROCEDIMIENTO 2246 2264	imagen tomográfica

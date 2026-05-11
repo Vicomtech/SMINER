@@ -1,0 +1,12 @@
+T1	EDAD 38 45	55 años
+T2	PROCEDIMIENTO 1368 1439	pruebas para afectación del psoas y la articulación sacroilíaca derecha
+T3	PROCEDIMIENTO 1506 1565	resonancia magnética (RM) de la columna músculo dorsolumbar
+T4	PROCEDIMIENTO 1528 1530	RM
+T5	ENFERMEDAD 1575 1631	polidiscopatía con cambios degenerativos en L4-L5, L5-S1
+T6	ENFERMEDAD 1694 1750	improntas discales significativas sobre el canal medular
+T7	ENFERMEDAD 1763 1799	artrosis interapofisaria dorsolumbar
+T8	PROCEDIMIENTO 2673 2688	ecocardiografía
+T9	ENFERMEDAD 2709 2731	dilatación ventricular
+T10	ENFERMEDAD 2738 2761	estenosis mitral severa
+T11	ENFERMEDAD 2766 2783	fuga perivalvular
+T12	ENFERMEDAD 2902 2934	válvula protésica malfuncionante

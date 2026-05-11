@@ -1,0 +1,10 @@
+T1	EDAD 12 14	58
+T2	ENFERMEDAD 836 844	lesiones
+T3	PROCEDIMIENTO 1005 1031	Rx aparato genito urinario
+T4	PROCEDIMIENTO 1121 1136	Ecografía renal
+T5	ENFERMEDAD 1138 1174	múltiples quistes en riñón izquierdo
+T6	PROCEDIMIENTO 1187 1205	TC abdominopélvico
+T7	ENFERMEDAD 1212 1230	lesiones quísticas
+T8	ENFERMEDAD 1267 1294	enfermedad hidatídica renal
+T9	PROCEDIMIENTO 1426 1429	RMN
+T10	ENFERMEDAD 1772 1789	quíste hidatídico

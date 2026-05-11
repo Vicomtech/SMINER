@@ -1,0 +1,18 @@
+T1	EDAD 12 18	4 años
+T2	ENFERMEDAD 113 162	exantema urticariforme en extremidades inferiores
+T3	ENFERMEDAD 343 426	erupción maculosa que afecta ahora ya, a extremidades inferiores, superiores y cara
+T4	ENFERMEDAD 517 546	edema periorbital y palpebral
+T5	ENFERMEDAD 639 683	adenopatías sub-maxilares y laterocervicales
+T6	ENFERMEDAD 696 717	amígdalas congestivas
+T7	ENFERMEDAD 745 759	esplenomegalia
+T8	ENFERMEDAD 762 775	hepatomegalia
+T9	ENFERMEDAD 785 807	Adenopatías inguinales
+T10	PROCEDIMIENTO 1440 1473	radiografía de tórax y de abdomen
+T11	ENFERMEDAD 1534 1542	neumonía
+T12	ENFERMEDAD 1553 1573	adenopatías hiliares
+T13	ENFERMEDAD 1596 1610	esplenomegalia
+T14	PROCEDIMIENTO 1875 1895	radiografía de tórax
+T15	PROCEDIMIENTO 2206 2226	Radiografía de tórax
+T16	ENFERMEDAD 2379 2402	atelectasia segmentaria
+T17	ENFERMEDAD 2429 2447	proceso infeccioso
+T18	ENFERMEDAD 2491 2499	neumonia

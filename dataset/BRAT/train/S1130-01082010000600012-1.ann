@@ -1,0 +1,20 @@
+T1	EDAD 39 46	58 años
+T2	ENFERMEDAD 108 127	hernia discal D3-D4
+T3	PROCEDIMIENTO 375 401	TAC cervicotoracoabdominal
+T4	PROCEDIMIENTO 658 674	TAC y RMN dorsal
+T5	ENFERMEDAD 686 731	lesiones vertebrales (en D7 y desde D9 a D12)
+T6	ENFERMEDAD 748 789	aplastamientos vertebrales osteoporóticos
+T7	PROCEDIMIENTO 793 809	Gammagrafía ósea
+T8	PROCEDIMIENTO 812 832	marcadores tumorales
+T9	ENFERMEDAD 879 951	lesiones vertebrales múltiples de origen osteoporótico en columna dorsal
+T10	ENFERMEDAD 1295 1308	hepatomegalia
+T11	PROCEDIMIENTO 1460 1473	Ecoendoscopia
+T12	ENFERMEDAD 1475 1516	lesión situada a 18 cm de arcada dentaria
+T13	ENFERMEDAD 1611 1622	adenopatías
+T14	PROCEDIMIENTO 1638 1657	Ecografía abdominal
+T15	ENFERMEDAD 1684 1724	metástasis hepáticas en segmento IV y II
+T16	PROCEDIMIENTO 1834 1870	Tomografía por emisión de positrones
+T17	ENFERMEDAD 1894 1906	masa tumoral
+T18	ENFERMEDAD 1941 1963	implantes mesentéricos
+T19	ENFERMEDAD 1965 2036	metástasis hepáticas múltiples y óseas en esqueleto axial y periféricas
+T20	ENFERMEDAD 2061 2077	melanoma maligno

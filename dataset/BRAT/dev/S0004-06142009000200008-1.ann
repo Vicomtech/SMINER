@@ -1,0 +1,15 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	32 años
+T3	PROCEDIMIENTO 412 435	estudios imagenológicos
+T4	PROCEDIMIENTO 455 476	ultrasonido abdominal
+T5	PROCEDIMIENTO 478 498	radiografía de tórax
+T6	PROCEDIMIENTO 500 520	urograma descendente
+T7	PROCEDIMIENTO 523 553	tomografía axial computarizada
+T8	PROCEDIMIENTO 561 581	radiografía de tórax
+T9	ENFERMEDAD 599 609	metástasis
+T10	PROCEDIMIENTO 648 671	estudios imagenológicos
+T11	ENFERMEDAD 910 933	infiltración del hígado
+T12	ENFERMEDAD 1158 1163	tumor
+T13	ENFERMEDAD 1228 1248	adenopatías hiliares
+T14	ENFERMEDAD 1428 1539	tumor infiltraba la cápsula y la grasa perirrenal de todo el polo superior del riñón izquierdo así como el bazo
+T15	ENFERMEDAD 1599 1635	carcinoma de la glándula suprarrenal

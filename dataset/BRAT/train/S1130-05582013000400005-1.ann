@@ -1,0 +1,19 @@
+T1	SEXO 0 6	Hombre
+T2	EDAD 20 27	53 años
+T3	ENFERMEDAD 94 111	obstrucción nasal
+T4	ENFERMEDAD 289 305	melanoma nodular
+T5	PROCEDIMIENTO 314 344	tomografía axial computarizada
+T6	PROCEDIMIENTO 346 349	TAC
+T7	ENFERMEDAD 365 370	tumor
+T8	PROCEDIMIENTO 457 495	se palpaban adenomegalias en el cuello
+T9	ENFERMEDAD 469 495	adenomegalias en el cuello
+T10	PROCEDIMIENTO 570 573	TAC
+T11	ENFERMEDAD 769 795	hemorragia intraoperatoria
+T12	PROCEDIMIENTO 1024 1044	rinotomía horizontal
+T13	ENFERMEDAD 1257 1302	tumor que se originaba en el cornete inferior
+T14	ENFERMEDAD 1524 1530	herida
+T15	ENFERMEDAD 1620 1669	parálisis del nervio motor ocular común izquierdo
+T16	ENFERMEDAD 1762 1801	melanoma mucoso epitelioide infiltrante
+T17	ENFERMEDAD 1815 1831	melanoma in situ
+T18	ENFERMEDAD 1874 1919	Ganglio cervical con infiltración de melanoma
+T19	PROCEDIMIENTO 1932 1978	radioterapia con reconstrucción tridimensional

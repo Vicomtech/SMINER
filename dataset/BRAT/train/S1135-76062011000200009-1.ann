@@ -1,0 +1,10 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	33 años
+T3	ENFERMEDAD 176 195	traumatismo craneal
+T4	ENFERMEDAD 176 223	traumatismo craneal ocasionando ictus isquémico
+T5	ENFERMEDAD 208 223	ictus isquémico
+T6	ENFERMEDAD 261 292	golpe con un balón en el cuello
+T7	PROCEDIMIENTO 375 386	TAC craneal
+T8	ENFERMEDAD 414 485	infarto isquémico en el territorio de la arteria cerebral media derecha
+T9	ENFERMEDAD 511 570	disección traumática de la arteria carótida interna derecha
+T10	ENFERMEDAD 608 627	herniación cerebral

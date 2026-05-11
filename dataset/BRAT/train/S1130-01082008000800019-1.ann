@@ -1,0 +1,9 @@
+T1	EDAD 59 66	46 años
+T2	ENFERMEDAD 436 452	vólvulo gástrico
+T3	ENFERMEDAD 570 581	dolicocolon
+T4	PROCEDIMIENTO 925 954	radiografía simple de abdomen
+T5	ENFERMEDAD 968 1004	dilatación masiva del colon proximal
+T6	PROCEDIMIENTO 1053 1077	tomografía computerizada
+T7	PROCEDIMIENTO 1079 1081	TC
+T8	PROCEDIMIENTO 1087 1101	enema de bario
+T9	ENFERMEDAD 1626 1664	vólvulo del ángulo esplénico del colon

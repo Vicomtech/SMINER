@@ -1,0 +1,11 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	42 años
+T3	PROCEDIMIENTO 677 699	radiografía panorámica
+T4	ENFERMEDAD 725 745	duplicación condilar
+T5	PROCEDIMIENTO 761 809	resonancia magnética nuclear (RMN ) de ambas ATM
+T6	PROCEDIMIENTO 791 794	RMN
+T7	ENFERMEDAD 972 1004	cóndilo: bifidez anteroposterior
+T8	ENFERMEDAD 1020 1037	derrame articular
+T9	PROCEDIMIENTO 1100 1143	tomografía computerizada (TC) de ambas ATMs
+T10	PROCEDIMIENTO 1126 1128	TC
+T11	ENFERMEDAD 1185 1225	cóndilo bífido izquierdo anteroposterior

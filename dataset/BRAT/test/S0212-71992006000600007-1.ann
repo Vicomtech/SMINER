@@ -1,0 +1,10 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	76 años
+T3	ENFERMEDAD 126 167	poliartritis crónica, simétrica y erosiva
+T4	ENFERMEDAD 525 539	esplenomegalia
+T5	ENFERMEDAD 1392 1423	derrame a tensión en la rodilla
+T6	PROCEDIMIENTO 2682 2702	radiografía de tórax
+T7	PROCEDIMIENTO 2730 2763	radiografía de la rodilla derecha
+T8	PROCEDIMIENTO 2819 2838	ecografía abdominal
+T9	ENFERMEDAD 2858 2877	esteatosis hepática
+T10	ENFERMEDAD 2889 2903	esplenomegalia

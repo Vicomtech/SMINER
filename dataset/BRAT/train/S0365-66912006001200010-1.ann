@@ -1,0 +1,16 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	56 años
+T3	ENFERMEDAD 45 65	neoplasia de laringe
+T4	ENFERMEDAD 186 196	exoftalmos
+T5	ENFERMEDAD 332 358	retinopatía diabética leve
+T6	PROCEDIMIENTO 413 426	TAC orbitario
+T7	ENFERMEDAD 454 482	retracción de ambos párpados
+T8	ENFERMEDAD 760 770	exoftalmos
+T9	ENFERMEDAD 969 978	proptosis
+T10	PROCEDIMIENTO 1005 1008	TAC
+T11	ENFERMEDAD 1091 1110	oftalmoplejía en AO
+T12	ENFERMEDAD 1113 1131	exposición corneal
+T13	ENFERMEDAD 1435 1445	exoftalmos
+T14	ENFERMEDAD 1793 1802	proptosis
+T15	PROCEDIMIENTO 1896 1913	exploración de OD
+T16	ENFERMEDAD 1998 2033	retinopatía diabética leve-moderada

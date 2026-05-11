@@ -1,0 +1,31 @@
+T1	SEXO 4 9	mujer
+T2	EDAD 13 20	35 años
+T3	EDAD 13 15	35
+T4	PROCEDIMIENTO 128 149	urografía intravenosa
+T5	PROCEDIMIENTO 158 179	cistografía miccional
+T6	ENFERMEDAD 221 240	divertículo uretral
+T7	SEXO 728 736	femenina
+T8	PROCEDIMIENTO 1229 1276	Exploración de cabeza, cuello y cardio-pulmonar
+T9	ENFERMEDAD 1370 1390	hepatoesplenomegalia
+T10	PROCEDIMIENTO 1392 1438	Examen pélvico en posición de litotomía dorsal
+T11	ENFERMEDAD 1440 1478	Introito vaginal relativamente angosto
+T12	ENFERMEDAD 1630 1649	divertículo uretral
+T13	PROCEDIMIENTO 1739 1860	resonancia magnética nuclear (RMN) de la pelvis en las secuencias T1 axial, T2 axial, T2 graso en imágenes en ambos lados
+T14	PROCEDIMIENTO 1769 1772	RMN
+T15	ENFERMEDAD 2297 2316	divertículo uretral
+T16	ENFERMEDAD 2416 2450	quiste de la glándula de Bartolino
+T17	PROCEDIMIENTO 2459 2485	cistouretroscopia flexible
+T18	ENFERMEDAD 2521 2540	divertículo uretral
+T19	PROCEDIMIENTO 2623 2670	cistouretroscopia con ópticas de 12 y 70 grados
+T20	ENFERMEDAD 2686 2715	dos ostium en la uretra media
+T21	ENFERMEDAD 3107 3126	divertículo uretral
+T22	ENFERMEDAD 3140 3202	dos ostium a las 7 del horario cistoscópico en la uretra media
+T23	ENFERMEDAD 3329 3350	fístula uretrovaginal
+T24	ENFERMEDAD 3352 3369	estenosis uretral
+T25	ENFERMEDAD 4394 4413	divertículo uretral
+T26	ENFERMEDAD 4466 4477	divertículo
+T27	ENFERMEDAD 4518 4529	divertículo
+T28	ENFERMEDAD 5016 5027	divertículo
+T29	ENFERMEDAD 5281 5292	divertículo
+T30	ENFERMEDAD 5413 5424	divertículo
+T31	ENFERMEDAD 5549 5602	divertículo uretral complejo, con inflamación crónica

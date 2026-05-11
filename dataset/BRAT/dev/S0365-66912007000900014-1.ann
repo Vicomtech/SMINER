@@ -1,0 +1,10 @@
+T1	SEXO 9 14	varón
+T2	EDAD 18 25	34 años
+T3	PROCEDIMIENTO 200 225	exploración oftalmológica
+T4	PROCEDIMIENTO 579 603	exploración fundoscópica
+T5	ENFERMEDAD 635 643	vitritis
+T6	ENFERMEDAD 871 945	retinitis necrotizante en el área temporal asociado a vasculitis retiniana
+T7	ENFERMEDAD 925 945	vasculitis retiniana
+T8	ENFERMEDAD 1225 1243	necrosis retiniana
+T9	ENFERMEDAD 1479 1487	vitritis
+T10	ENFERMEDAD 2001 2041	cicatrización de las lesiones retinianas

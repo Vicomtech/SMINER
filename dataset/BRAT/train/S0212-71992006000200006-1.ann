@@ -1,0 +1,22 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	64 años
+T3	ENFERMEDAD 560 581	accidentes vasculares
+T4	ENFERMEDAD 638 673	estenosis de válvula aórtica severa
+T5	PROCEDIMIENTO 975 1005	ecocardiografia transesofágica
+T6	ENFERMEDAD 1031 1043	endocarditis
+T7	ENFERMEDAD 1587 1599	endocarditis
+T8	PROCEDIMIENTO 1604 1634	ecocardiografía transesofágica
+T9	ENFERMEDAD 2233 2248	esplenomegalias
+T10	PROCEDIMIENTO 2253 2286	exploración otorrinolaringológica
+T11	ENFERMEDAD 2501 2512	adenopatías
+T12	PROCEDIMIENTO 2962 2982	radiografia de tórax
+T13	PROCEDIMIENTO 3034 3046	radiografias
+T14	PROCEDIMIENTO 3099 3131	radiografia de senos paranasales
+T15	ENFERMEDAD 3148 3174	hipoplasia de seno frontal
+T16	PROCEDIMIENTO 3189 3218	ecocardiograma transesofágico
+T17	ENFERMEDAD 3239 3251	endocarditis
+T18	ENFERMEDAD 3253 3261	abscesos
+T19	PROCEDIMIENTO 3355 3375	gammagrafía con Ga67
+T20	ENFERMEDAD 4349 4361	endocarditis
+T21	ENFERMEDAD 4382 4390	lesiones
+T22	PROCEDIMIENTO 4412 4442	ecocardiografía transesofágica

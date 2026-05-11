@@ -1,0 +1,11 @@
+T1	EDAD 9 11	58
+T2	ENFERMEDAD 173 234	glomerulonefritis tipo IgA con esclerosis focal y segmentaria
+T3	PROCEDIMIENTO 424 473	angioplastia transluminal de la coronaria derecha
+T4	ENFERMEDAD 591 614	criptorquídia bilateral
+T5	PROCEDIMIENTO 1685 1713	resonancia magnética nuclear
+T6	PROCEDIMIENTO 1715 1718	RMN
+T7	ENFERMEDAD 1730 1765	lesiones a nivel cerebral o espinal
+T8	PROCEDIMIENTO 1770 1806	análisis del líquido cefalorraquídeo
+T9	PROCEDIMIENTO 2654 2688	estudio radiográfico y urodinámico
+T10	ENFERMEDAD 2710 2731	vejiga hiperrefléxica
+T11	ENFERMEDAD 2743 2759	litiasis vesical

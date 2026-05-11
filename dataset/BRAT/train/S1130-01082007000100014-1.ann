@@ -1,0 +1,21 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	30 años
+T3	ENFERMEDAD 153 169	coledocolitiasis
+T4	PROCEDIMIENTO 267 286	Ecografía abdominal
+T5	ENFERMEDAD 288 300	colelitiasis
+T6	PROCEDIMIENTO 332 336	CPRE
+T7	ENFERMEDAD 371 387	coledocolitiasis
+T8	PROCEDIMIENTO 390 415	se realiza esfinterotomía
+T9	PROCEDIMIENTO 814 833	TAC abdominopélvico
+T10	ENFERMEDAD 1012 1049	Aerobilia en vía biliar extrahepática
+T11	ENFERMEDAD 1071 1085	neumoperitoneo
+T12	PROCEDIMIENTO 1203 1206	TAC
+T13	ENFERMEDAD 1221 1248	absceso adyacente al hígado
+T14	ENFERMEDAD 1311 1331	perforación duodenal
+T15	ENFERMEDAD 1399 1449	hematoma subcapsular en el lóbulo hepático derecho
+T16	PROCEDIMIENTO 1506 1536	colangiografía intraoperatoria
+T17	ENFERMEDAD 1645 1652	absceso
+T18	PROCEDIMIENTO 1665 1702	drenaje en espacio subfrénico derecho
+T19	PROCEDIMIENTO 1943 1953	ecografías
+T20	PROCEDIMIENTO 1956 1964	escáners
+T21	ENFERMEDAD 2011 2019	hematoma

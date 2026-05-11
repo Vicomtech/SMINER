@@ -1,0 +1,14 @@
+T1	SEXO 15 20	varón
+T2	EDAD 24 31	66 años
+T3	ENFERMEDAD 52 70	neoplasia pulmonar
+T4	ENFERMEDAD 52 99	neoplasia pulmonar (carcinoma no célula pequeña
+T5	PROCEDIMIENTO 142 154	radioterapia
+T6	ENFERMEDAD 218 237	metástasis cerebral
+T7	PROCEDIMIENTO 302 326	radioterapia holocraneal
+T8	ENFERMEDAD 617 649	insuficiencia respiratoria grave
+T9	PROCEDIMIENTO 871 891	radiografía de tórax
+T10	ENFERMEDAD 1726 1758	insuficiencia respiratoria grave
+T11	PROCEDIMIENTO 1837 1848	TC torácica
+T12	ENFERMEDAD 1861 1896	afectación parenquimatosa bilateral
+T13	ENFERMEDAD 1993 2011	proceso infeccioso
+T14	PROCEDIMIENTO 2511 2517	RT-PCR

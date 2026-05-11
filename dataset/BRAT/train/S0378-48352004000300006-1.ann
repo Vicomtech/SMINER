@@ -1,0 +1,14 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	24 años
+T3	ENFERMEDAD 155 169	granulomatosis
+T4	ENFERMEDAD 508 521	tumor ovárico
+T5	ENFERMEDAD 1436 1441	tumor
+T6	ENFERMEDAD 1606 1621	tumor del muslo
+T7	ENFERMEDAD 1721 1734	tumor ovárico
+T8	ENFERMEDAD 1759 1776	nódulos tumorales
+T9	ENFERMEDAD 1887 1915	melanoma maligno metastásico
+T10	ENFERMEDAD 1936 1972	tumor primario de origen desconocido
+T11	ENFERMEDAD 2031 2037	lesión
+T12	ENFERMEDAD 2272 2294	metástasis abdominales
+T13	ENFERMEDAD 2355 2384	adenopatias retroperitoneales
+T14	ENFERMEDAD 2387 2409	metástasis subcutaneas

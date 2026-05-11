@@ -1,0 +1,20 @@
+T1	SEXO 9 14	mujer
+T2	EDAD 18 25	74 años
+T3	ENFERMEDAD 472 487	cancer gástrico
+T4	ENFERMEDAD 501 518	cirrosis hepática
+T5	ENFERMEDAD 558 581	carcinoma hepatocelular
+T6	ENFERMEDAD 1029 1047	varices esofágicas
+T7	ENFERMEDAD 1218 1267	erosiones con fibrina a nivel gástrico y duodenal
+T8	PROCEDIMIENTO 1309 1333	tomografía computerizada
+T9	PROCEDIMIENTO 1342 1361	ecografía abdominal
+T10	ENFERMEDAD 1473 1502	lesiones ocupantes de espacio
+T11	ENFERMEDAD 1525 1539	esplenomegalia
+T12	ENFERMEDAD 1541 1548	ascitis
+T13	ENFERMEDAD 1551 1566	derrame pleural
+T14	ENFERMEDAD 1718 1764	trombo a nivel de la vena mesentérica superior
+T15	ENFERMEDAD 1782 1852	circulación colateral en los ligamentos gastrohepático y periesplénico
+T16	ENFERMEDAD 1782 1836	circulación colateral en los ligamentos gastrohepático
+T17	PROCEDIMIENTO 1970 1994	estudio de autoinmunidad
+T18	PROCEDIMIENTO 2226 2237	flebografía
+T19	ENFERMEDAD 2979 2999	fibrosis perinodular
+T20	ENFERMEDAD 3175 3200	trombosis portal primaria

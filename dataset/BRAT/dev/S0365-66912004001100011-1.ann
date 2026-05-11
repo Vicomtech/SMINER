@@ -1,0 +1,12 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	71 años
+T3	ENFERMEDAD 77 95	ulceración corneal
+T4	ENFERMEDAD 240 288	inflamación ocular asociada a dermatitis frontal
+T5	ENFERMEDAD 305 318	herpes zoster
+T6	ENFERMEDAD 458 481	catarata leve bilateral
+T7	ENFERMEDAD 598 616	ulceración corneal
+T8	ENFERMEDAD 1027 1045	queratitis fúngica
+T9	ENFERMEDAD 1151 1161	queratitis
+T10	ENFERMEDAD 1191 1210	perforación corneal
+T11	ENFERMEDAD 2455 2476	cicatrización corneal
+T12	ENFERMEDAD 2487 2504	leucoma adherente

@@ -1,0 +1,13 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	78 años
+T3	ENFERMEDAD 134 160	infarto agudo de miocardio
+T4	ENFERMEDAD 230 248	neoplasia de colon
+T5	ENFERMEDAD 243 298	colon con resultado anatomopatológico de adenocarcinoma
+T6	PROCEDIMIENTO 499 504	TOMOX
+T7	ENFERMEDAD 1281 1313	insuficiencia respiratoria grave
+T8	PROCEDIMIENTO 1318 1338	radiografía de tórax
+T9	ENFERMEDAD 1471 1485	neumonía grave
+T10	PROCEDIMIENTO 1585 1600	ecocardiografía
+T11	ENFERMEDAD 1849 1857	neumonía
+T12	PROCEDIMIENTO 2198 2231	tomografía computarizada de tórax
+T13	ENFERMEDAD 2257 2287	neumonitis intersticial difusa

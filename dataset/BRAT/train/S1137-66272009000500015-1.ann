@@ -1,0 +1,12 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	55 años
+T3	ENFERMEDAD 139 219	úlcera de aspecto necrótico de 4-5 cm de diámetro en pilar amigdalino y amígdala
+T4	ENFERMEDAD 263 284	carcinoma epidermoide
+T5	PROCEDIMIENTO 292 295	TAC
+T6	ENFERMEDAD 310 394	adenopatías laterocervicales ipsilaterales tanto submaxilares como yugulodigástricas
+T7	ENFERMEDAD 500 555	carcinoma epidermoide localmente avanzado de orofaringe
+T8	ENFERMEDAD 564 566	M0
+T9	PROCEDIMIENTO 652 681	radioterapia hiperfraccionada
+T10	PROCEDIMIENTO 917 920	TAC
+T11	ENFERMEDAD 1388 1409	carcinoma epidermoide
+T12	ENFERMEDAD 1425 1459	metástasis de carcinoma de laringe

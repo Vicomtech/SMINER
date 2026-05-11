@@ -1,0 +1,14 @@
+T1	SEXO 26 31	varón
+T2	EDAD 35 42	64 años
+T3	ENFERMEDAD 277 295	neoplasia gástrica
+T4	ENFERMEDAD 298 316	gastropatía antral
+T5	ENFERMEDAD 390 414	proliferación neoplásica
+T6	ENFERMEDAD 446 450	GIST
+T7	ENFERMEDAD 525 549	depósitos de amiloide AA
+T8	ENFERMEDAD 593 598	tumor
+T9	PROCEDIMIENTO 1245 1259	ecocardiograma
+T10	ENFERMEDAD 1483 1495	masa tumoral
+T11	PROCEDIMIENTO 1514 1575	tomografía por emisión de positrones/tomografía computarizada
+T12	ENFERMEDAD 1618 1673	afectación del estómago y el ángulo esplénico del colon
+T13	ENFERMEDAD 1724 1743	GIST de alto riesgo
+T14	ENFERMEDAD 1959 1963	GIST

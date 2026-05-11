@@ -1,0 +1,18 @@
+T1	SEXO 9 14	varón
+T2	EDAD 18 25	77 años
+T3	EDAD 18 20	77
+T4	ENFERMEDAD 106 137	hipertrofia benigna de próstata
+T5	PROCEDIMIENTO 437 454	estudio digestivo
+T6	PROCEDIMIENTO 484 497	ecoendoscopia
+T7	PROCEDIMIENTO 635 644	ecografía
+T8	ENFERMEDAD 669 688	hidrocele bilateral
+T9	ENFERMEDAD 821 836	proceso maligno
+T10	PROCEDIMIENTO 1037 1066	pruebas de imagen a distancia
+T11	PROCEDIMIENTO 1068 1071	TAC
+T12	PROCEDIMIENTO 1073 1076	RNM
+T13	PROCEDIMIENTO 1111 1142	marcadores tumorales germinales
+T14	ENFERMEDAD 1380 1413	masa tumoral sólida, multinodular
+T15	ENFERMEDAD 2013 2036	infiltraba el epidídimo
+T16	ENFERMEDAD 2145 2162	invasión vascular
+T17	ENFERMEDAD 2621 2656	tumor de células de Sertoli maligno
+T18	PROCEDIMIENTO 2883 2912	controles séricos y de imagen

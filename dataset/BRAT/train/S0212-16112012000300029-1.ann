@@ -1,0 +1,12 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	37 años
+T3	ENFERMEDAD 34 37	LAM
+T4	ENFERMEDAD 56 89	hemoneumotórax derecho espontáneo
+T5	ENFERMEDAD 129 138	hemotórax
+T6	ENFERMEDAD 251 266	ascitis quilosa
+T7	ENFERMEDAD 288 325	linfangioma quístico retro-peritoneal
+T8	PROCEDIMIENTO 332 378	tomografía axial computarizada (TAC) abdominal
+T9	ENFERMEDAD 442 457	derrame pleural
+T10	ENFERMEDAD 524 534	quilotórax
+T11	ENFERMEDAD 1443 1487	derrame pleural aumentó haciéndose bilateral
+T12	ENFERMEDAD 2559 2584	derrame pleural bilateral

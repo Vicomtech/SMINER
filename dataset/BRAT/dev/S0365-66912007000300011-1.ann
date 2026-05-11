@@ -1,0 +1,41 @@
+T1	SEXO 0 5	Mujer
+T2	PROCEDIMIENTO 92 115	intraútero en ecografía
+T3	ENFERMEDAD 130 162	ventriculomegalia bilateral leve
+T4	ENFERMEDAD 565 578	fascies tosca
+T5	ENFERMEDAD 580 594	hipertelorismo
+T6	ENFERMEDAD 596 616	narinas antevertidas
+T7	ENFERMEDAD 618 635	microrretrognatia
+T8	ENFERMEDAD 638 655	asimetría frontal
+T9	PROCEDIMIENTO 885 905	electroencefalograma
+T10	PROCEDIMIENTO 959 977	ecografia cerebral
+T11	ENFERMEDAD 989 1017	ventriculomegalia asimétrica
+T12	ENFERMEDAD 1044 1065	asimetría hemisférica
+T13	PROCEDIMIENTO 1100 1132	tomografía computarizada craneal
+T14	PROCEDIMIENTO 1189 1217	resonancia nuclear magnética
+T15	ENFERMEDAD 1229 1280	displasia cortical con focos de heterotopía nodular
+T16	EDAD 1354 1361	7 meses
+T17	ENFERMEDAD 1414 1423	esotropía
+T18	ENFERMEDAD 1486 1522	nistagmus en abducción en ambos ojos
+T19	ENFERMEDAD 1527 1563	retina muestra un aspecto distrófico
+T20	ENFERMEDAD 1593 1626	anomalías pigmentarias retinianas
+T21	ENFERMEDAD 1628 1655	Hipoplasia de nervio óptico
+T22	PROCEDIMIENTO 1920 1939	electrorretinograma
+T23	EDAD 1973 1981	14 meses
+T24	ENFERMEDAD 1991 2013	hipertofia hemicraneal
+T25	EDAD 2112 2120	10 meses
+T26	PROCEDIMIENTO 2354 2377	electroencefalográficos
+T27	ENFERMEDAD 2482 2514	aumento del hemicuerpo izquierdo
+T28	ENFERMEDAD 2516 2529	plagiocefalia
+T29	ENFERMEDAD 2532 2553	descenso de la órbita
+T30	ENFERMEDAD 2591 2603	deformidades
+T31	ENFERMEDAD 2605 2615	tibia vara
+T32	ENFERMEDAD 2617 2627	coxa valga
+T33	ENFERMEDAD 2630 2662	adelgazamiento femoral bilateral
+T34	EDAD 2670 2678	15 meses
+T35	ENFERMEDAD 2697 2710	macrocefálico
+T36	ENFERMEDAD 2715 2749	afectación del macizo craneofacial
+T37	ENFERMEDAD 2751 2768	Nevus epidérmicos
+T38	ENFERMEDAD 2771 2792	hemangiomas dispersos
+T39	EDAD 2877 2885	16 meses
+T40	ENFERMEDAD 2924 2945	laringotraqueomalacia
+T41	ENFERMEDAD 2991 2999	neumonía

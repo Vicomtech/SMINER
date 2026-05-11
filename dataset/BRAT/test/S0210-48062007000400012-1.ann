@@ -1,0 +1,16 @@
+T1	SEXO 16 21	mujer
+T2	EDAD 25 32	66 años
+T3	EDAD 25 27	66
+T4	ENFERMEDAD 293 310	carcinoma vesical
+T5	ENFERMEDAD 448 489	múltiples focos de carcinoma en la vejiga
+T6	ENFERMEDAD 525 573	carcinoma urotelial que invadía la capa muscular
+T7	ENFERMEDAD 745 808	carcinoma urotelial de alto grado con invasión de capa muscular
+T8	ENFERMEDAD 815 859	afectación de uno de los ganglios linfáticos
+T9	ENFERMEDAD 914 924	metástasis
+T10	PROCEDIMIENTO 1516 1535	ecografía abdominal
+T11	ENFERMEDAD 1555 1587	hidronefrosis bilateral moderada
+T12	PROCEDIMIENTO 1593 1605	TAC cerebral
+T13	PROCEDIMIENTO 2260 2280	electroencefalograma
+T14	PROCEDIMIENTO 2419 2431	TAC cerebral
+T15	PROCEDIMIENTO 3510 3522	TAC cerebral
+T16	PROCEDIMIENTO 3528 3548	radiografía de tórax

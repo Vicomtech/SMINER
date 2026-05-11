@@ -1,0 +1,16 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	70 años
+T3	ENFERMEDAD 144 146	M0
+T4	ENFERMEDAD 175 196	carcinoma epidermoide
+T5	PROCEDIMIENTO 255 275	radioterapia externa
+T6	ENFERMEDAD 673 701	fístula en ángulo mandibular
+T7	PROCEDIMIENTO 748 765	ortopantomografía
+T8	ENFERMEDAD 787 811	ORN de cuerpo mandibular
+T9	ENFERMEDAD 1233 1252	fractura patológica
+T10	PROCEDIMIENTO 1461 1473	radiológicos
+T11	ENFERMEDAD 1747 1759	defecto óseo
+T12	ENFERMEDAD 1850 1915	piezas 33 a 38 cariadas y con enfermedad periodontal y periapical
+T13	ENFERMEDAD 2053 2103	episodio inflamatorio fistulizado en hemimandíbula
+T14	PROCEDIMIENTO 2119 2135	radiológicamente
+T15	ENFERMEDAD 2151 2175	ORN de cuerpo mandibular
+T16	ENFERMEDAD 2491 2498	fístula

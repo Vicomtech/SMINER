@@ -1,0 +1,16 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	49 años
+T3	ENFERMEDAD 172 195	desgarro del canal anal
+T4	PROCEDIMIENTO 1332 1344	Western Blot
+T5	PROCEDIMIENTO 1797 1814	Pruebas de imagen
+T6	PROCEDIMIENTO 1816 1824	Rx tórax
+T7	PROCEDIMIENTO 1826 1845	ecografía abdominal
+T8	PROCEDIMIENTO 1847 1867	esofago-gastroscopia
+T9	PROCEDIMIENTO 1884 1909	tránsito gastrointestinal
+T10	PROCEDIMIENTO 1945 1956	TAC craneal
+T11	ENFERMEDAD 2102 2180	cápsula interna y ganglios basales izquierdos, con importante edema vasogénico
+T12	ENFERMEDAD 2215 2228	toxoplasmosis
+T13	ENFERMEDAD 2229 2236	linfoma
+T14	PROCEDIMIENTO 2595 2606	TAC craneal
+T15	ENFERMEDAD 2664 2670	lesión
+T16	ENFERMEDAD 2703 2725	toxoplasmosis cerebral

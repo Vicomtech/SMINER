@@ -1,0 +1,10 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	47 años
+T3	PROCEDIMIENTO 152 191	estudio esofagogastroduodenal con bario
+T4	ENFERMEDAD 227 250	reflujo gastroesofágico
+T5	PROCEDIMIENTO 301 346	colonoscopia que alcanza hasta íleon terminal
+T6	PROCEDIMIENTO 385 418	radiografía y ecografía abdominal
+T7	PROCEDIMIENTO 452 468	estudio baritado
+T8	ENFERMEDAD 495 528	bario en el interior del apéndice
+T9	ENFERMEDAD 543 560	apendicitis aguda
+T10	ENFERMEDAD 1180 1207	apendicitis crónica fibrosa

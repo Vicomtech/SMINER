@@ -1,0 +1,11 @@
+T1	SEXO 26 31	varón
+T2	EDAD 35 42	32 años
+T3	ENFERMEDAD 431 456	adenopatía laterocervical
+T4	PROCEDIMIENTO 1306 1326	Radiografía de tórax
+T5	ENFERMEDAD 2129 2150	lesiones osteolíticas
+T6	PROCEDIMIENTO 2475 2494	Ecografía abdominal
+T7	ENFERMEDAD 2496 2509	Hepatomegalia
+T8	ENFERMEDAD 2515 2548	lesiones focales hepatoesplénicas
+T9	ENFERMEDAD 2602 2631	líquido libre intraperitoneal
+T10	ENFERMEDAD 2719 2735	mieloma múltiple
+T11	ENFERMEDAD 2751 2791	leucemia de células plasmáticas primaria

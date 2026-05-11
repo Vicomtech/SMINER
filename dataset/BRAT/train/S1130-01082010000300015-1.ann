@@ -1,0 +1,8 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	83 años
+T3	PROCEDIMIENTO 654 693	tomografía computerizada (TC) abdominal
+T4	PROCEDIMIENTO 680 682	TC
+T5	ENFERMEDAD 865 885	uropatía obstructiva
+T6	ENFERMEDAD 889 911	afectación metastásica
+T7	ENFERMEDAD 1060 1081	edema agudo de pulmón
+T8	ENFERMEDAD 1314 1331	liposarcoma mixto

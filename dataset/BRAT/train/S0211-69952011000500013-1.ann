@@ -1,0 +1,11 @@
+T1	SEXO 27 32	mujer
+T2	EDAD 36 43	48 años
+T3	PROCEDIMIENTO 822 844	ecografía paratiroidea
+T4	ENFERMEDAD 974 1013	hipertrofia de la glándula paratiroidea
+T5	PROCEDIMIENTO 1019 1036	serie radiológica
+T6	ENFERMEDAD 1115 1159	CV en las arterias radiales e interdigitales
+T7	PROCEDIMIENTO 1167 1177	mamografía
+T8	ENFERMEDAD 1202 1228	CV lineales en ambas mamas
+T9	PROCEDIMIENTO 2839 2856	serie radiológica
+T10	ENFERMEDAD 2861 2903	calcificaciones de la arteria interdigital
+T11	PROCEDIMIENTO 2990 3000	mamografía

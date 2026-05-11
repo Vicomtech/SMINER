@@ -1,0 +1,15 @@
+T1	SEXO 47 55	femenino
+T2	EDAD 60 67	34 años
+T3	ENFERMEDAD 1193 1251	lesiones en evolución: una a la altura del canino superior
+T4	ENFERMEDAD 1460 1466	úlcera
+T5	ENFERMEDAD 1568 1576	lesiones
+T6	PROCEDIMIENTO 1959 1970	ECO doppler
+T7	PROCEDIMIENTO 1973 1982	angio TAC
+T8	ENFERMEDAD 2168 2174	úlcera
+T9	ENFERMEDAD 2570 2586	lesiones bucales
+T10	ENFERMEDAD 3034 3039	tumor
+T11	ENFERMEDAD 3107 3152	Linfoma difuso histiocítico a células grandes
+T12	ENFERMEDAD 3392 3424	lesión perianal por herpes virus
+T13	PROCEDIMIENTO 3811 3831	resonancia magnética
+T14	ENFERMEDAD 3906 3913	Linfoma
+T15	ENFERMEDAD 4066 4142	linfoma No Hodgkin oro facial diagnosticado como de alto grado de malignidad

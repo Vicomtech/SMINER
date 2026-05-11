@@ -1,0 +1,16 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	29 años
+T3	ENFERMEDAD 53 57	GEFS
+T4	EDAD 91 98	25 años
+T5	PROCEDIMIENTO 338 355	ecocardiográficas
+T6	PROCEDIMIENTO 368 393	ecografía de paratiroides
+T7	PROCEDIMIENTO 414 439	centelleo con 99Tc y MIBI
+T8	ENFERMEDAD 891 926	paratiroides: hiperplasia bilateral
+T9	ENFERMEDAD 1025 1075	pérdida parcial de la visión del OD y total del OI
+T10	ENFERMEDAD 1327 1340	toxoplasmosis
+T11	PROCEDIMIENTO 1775 1797	RMN de cerebro y bulbo
+T12	PROCEDIMIENTO 2037 2048	Campimetría
+T13	ENFERMEDAD 2345 2372	edema papilar en ambos ojos
+T14	ENFERMEDAD 2413 2429	amaurosis del OI
+T15	ENFERMEDAD 2475 2519	atrofia casi total del nervio óptico derecho
+T16	ENFERMEDAD 2558 2598	atrofia total de nervio óptico izquierdo

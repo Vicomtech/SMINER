@@ -1,0 +1,16 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	58 años
+T3	PROCEDIMIENTO 352 372	radiografía de tórax
+T4	ENFERMEDAD 397 412	derrame pleural
+T5	ENFERMEDAD 1160 1175	derrame pleural
+T6	PROCEDIMIENTO 1212 1232	radiografía de tórax
+T7	ENFERMEDAD 1265 1275	hidrotórax
+T8	PROCEDIMIENTO 1296 1322	toracocentesis diagnóstica
+T9	ENFERMEDAD 1506 1516	hidrotórax
+T10	ENFERMEDAD 1721 1736	derrame pleural
+T11	ENFERMEDAD 1962 1972	hidrotórax
+T12	ENFERMEDAD 2222 2232	hidrotórax
+T13	ENFERMEDAD 2734 2744	hidrotórax
+T14	PROCEDIMIENTO 3031 3051	radiografía de tórax
+T15	ENFERMEDAD 3119 3134	derrame pleural
+T16	ENFERMEDAD 3463 3473	hidrotórax

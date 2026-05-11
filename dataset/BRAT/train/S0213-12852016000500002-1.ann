@@ -1,0 +1,30 @@
+T1	SEXO 17 26	masculino
+T2	EDAD 43 50	21 años
+T3	PROCEDIMIENTO 634 656	radiografía panorámica
+T4	ENFERMEDAD 802 850	rizólisis la raíz mesial del 46 y la raíz del 45
+T5	ENFERMEDAD 864 879	necrosis pulpar
+T6	ENFERMEDAD 1555 1589	tumor odontogénico queratoquístico
+T7	ENFERMEDAD 1670 1692	lesión se sobreinfectó
+T8	ENFERMEDAD 2055 2084	quiste radicular inflamatorio
+T9	ENFERMEDAD 2214 2248	tumor odontogénico queratoquístico
+T10	ENFERMEDAD 2250 2265	exqueratoquiste
+T11	ENFERMEDAD 2627 2633	lesión
+T12	ENFERMEDAD 3340 3356	cavidad quística
+T13	ENFERMEDAD 3419 3431	defecto óseo
+T14	ENFERMEDAD 3523 3535	defecto óseo
+T15	ENFERMEDAD 3580 3616	perforaciones de la cortical lingual
+T16	ENFERMEDAD 3695 3709	lesión tumoral
+T17	ENFERMEDAD 3852 3882	fractura intra o posoperatoria
+T18	ENFERMEDAD 3923 3935	defecto óseo
+T19	ENFERMEDAD 4192 4217	quiste óseo aneurismático
+T20	ENFERMEDAD 4590 4615	quiste óseo aneurismático
+T21	ENFERMEDAD 4759 4799	necrosis pulpar y fístula a nivel del 47
+T22	ENFERMEDAD 5212 5231	secuela de oclusión
+T23	ENFERMEDAD 5307 5319	defecto óseo
+T24	ENFERMEDAD 5374 5389	mordida abierta
+T25	PROCEDIMIENTO 5429 5460	revisión clínica y radiográfica
+T26	ENFERMEDAD 5492 5537	dientes 44 a 33 permanecen en mordida abierta
+T27	ENFERMEDAD 5542 5584	44 además está ligeramente vestibularizado
+T28	PROCEDIMIENTO 5592 5614	radiografía panorámica
+T29	PROCEDIMIENTO 5659 5684	tomografía tridimensional
+T30	ENFERMEDAD 5937 5994	lesión de la tabla lingual a nivel de dientes 43, 44 y 45

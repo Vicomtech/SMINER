@@ -1,0 +1,14 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	46 años
+T3	ENFERMEDAD 132 216	lesión submucosa de 1 cm de diámetro, localizada en cara posterior de antro gástrico
+T4	ENFERMEDAD 231 241	ulceración
+T5	PROCEDIMIENTO 344 369	tránsito gastrointestinal
+T6	PROCEDIMIENTO 371 374	TGI
+T7	PROCEDIMIENTO 384 408	tomografía computerizada
+T8	PROCEDIMIENTO 410 413	TAC
+T9	PROCEDIMIENTO 578 593	eco-endoscopias
+T10	PROCEDIMIENTO 595 597	EE
+T11	ENFERMEDAD 771 803	tumor del estroma tipo leiomioma
+T12	ENFERMEDAD 794 803	leiomioma
+T13	PROCEDIMIENTO 816 827	ecográficos
+T14	ENFERMEDAD 856 867	adenopatías

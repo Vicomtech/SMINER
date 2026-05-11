@@ -1,0 +1,13 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	58 años
+T3	PROCEDIMIENTO 873 882	ecografía
+T4	ENFERMEDAD 913 946	tumoración en el área suprarrenal
+T5	ENFERMEDAD 997 1017	metástasis hepáticas
+T6	PROCEDIMIENTO 1022 1025	TAC
+T7	ENFERMEDAD 1252 1262	metástasis
+T8	PROCEDIMIENTO 1375 1378	RMN
+T9	PROCEDIMIENTO 1485 1488	TAC
+T10	ENFERMEDAD 1719 1780	suprarrenal derecha, evidenciándose una voluminosa tumoración
+T11	ENFERMEDAD 2770 2800	invasión de tejido suprarrenal
+T12	ENFERMEDAD 2862 2884	LEIOMIOSARCOMA DE CAVA
+T13	PROCEDIMIENTO 3082 3147	tratamiento radioterápico de consolidación sobre lecho quirúrgico

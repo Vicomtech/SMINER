@@ -1,0 +1,15 @@
+T1	SEXO 15 20	varón
+T2	EDAD 24 31	35 años
+T3	PROCEDIMIENTO 101 121	radiológica de tórax
+T4	EDAD 268 275	14 años
+T5	ENFERMEDAD 1011 1022	adenopatías
+T6	ENFERMEDAD 1026 1037	acropaquias
+T7	PROCEDIMIENTO 1085 1110	radiografía (Rx) de tórax
+T8	PROCEDIMIENTO 1323 1336	autoinmunidad
+T9	PROCEDIMIENTO 1394 1397	PFR
+T10	PROCEDIMIENTO 1442 1480	tomografía computarizada (TC) de tórax
+T11	PROCEDIMIENTO 1468 1470	TC
+T12	ENFERMEDAD 1539 1567	lesiones cavitadas-quísticas
+T13	PROCEDIMIENTO 1975 2063	broncoaspirados de secreciones (BAS) para hongos, Pneumocystis, cultivo y bacilo de Koch
+T14	ENFERMEDAD 2448 2475	histiocitosis de Langerhans
+T15	PROCEDIMIENTO 2690 2701	Rx de tórax

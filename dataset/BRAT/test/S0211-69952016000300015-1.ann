@@ -1,0 +1,18 @@
+T1	SEXO 26 31	varón
+T2	EDAD 35 42	47 años
+T3	PROCEDIMIENTO 190 209	ecografía abdominal
+T4	PROCEDIMIENTO 215 235	resonancia magnética
+T5	PROCEDIMIENTO 237 239	RM
+T6	ENFERMEDAD 309 351	múltiples quistes parapiélicos bilaterales
+T7	PROCEDIMIENTO 493 527	biopsia renal guiada por ecografía
+T8	ENFERMEDAD 565 609	moderada-grave nefritis intersticial crónica
+T9	ENFERMEDAD 703 720	lesiones cutáneas
+T10	PROCEDIMIENTO 875 889	ecocardiograma
+T11	PROCEDIMIENTO 898 909	RM cardiaca
+T12	ENFERMEDAD 933 974	miocardiopatía por enfermedad de depósito
+T13	PROCEDIMIENTO 1182 1203	estudio oftalmológico
+T14	ENFERMEDAD 1215 1234	córnea verticillata
+T15	PROCEDIMIENTO 1892 1986	secuenciación directa de los 7 exones del gen de GLA se realizó usando un secuenciador capilar
+T16	SEXO 2868 2874	esposa
+T17	ENFERMEDAD 3305 3324	fibrosis miocárdica
+T18	PROCEDIMIENTO 3339 3358	resonancia cardiaca

@@ -1,0 +1,10 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	46 años
+T3	PROCEDIMIENTO 406 423	ileo-colonoscopia
+T4	PROCEDIMIENTO 496 499	ECE
+T5	ENFERMEDAD 1101 1119	sangrado digestivo
+T6	ENFERMEDAD 1387 1412	hemorragia digestiva alta
+T7	PROCEDIMIENTO 1502 1505	ECE
+T8	ENFERMEDAD 1587 1633	lesión gástrica de origen submucoso y ulcerada
+T9	ENFERMEDAD 1871 1900	origen submucoso de la lesión
+T10	ENFERMEDAD 1902 1915	GIST gástrico

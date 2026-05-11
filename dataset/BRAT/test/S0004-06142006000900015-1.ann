@@ -1,0 +1,20 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	47 años
+T3	EDAD 9 11	47
+T4	PROCEDIMIENTO 68 83	ecográficamente
+T5	PROCEDIMIENTO 179 199	TAC abdomino-pélvica
+T6	ENFERMEDAD 435 446	adenopatías
+T7	ENFERMEDAD 488 521	carcinoma renal de células claras
+T8	ENFERMEDAD 757 766	neoplasia
+T9	PROCEDIMIENTO 964 967	TAC
+T10	ENFERMEDAD 983 1022	recidiva tumoral en el lecho quirúrgico
+T11	ENFERMEDAD 1028 1085	infiltraba pilar diafragmático derecho posterior e hígado
+T12	ENFERMEDAD 1113 1135	implantes peritoneales
+T13	ENFERMEDAD 1241 1256	masas tumorales
+T14	ENFERMEDAD 1309 1351	implantes peritoneales y retroperitoneales
+T15	ENFERMEDAD 1422 1463	carcinoma de células claras de alto grado
+T16	PROCEDIMIENTO 1892 1906	TAC de abdomen
+T17	ENFERMEDAD 1988 2006	lesiones hepáticas
+T18	ENFERMEDAD 2021 2031	metástasis
+T19	ENFERMEDAD 2060 2089	recidiva del lecho quirúrgico
+T20	ENFERMEDAD 2099 2132	implantes peritoneales en epiplon

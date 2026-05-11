@@ -1,0 +1,16 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	40 años
+T3	ENFERMEDAD 78 137	lesiones nodulares glúteas dolorosas, con drenaje purulento
+T4	ENFERMEDAD 177 217	foliculitis quística profunda supurativa
+T5	ENFERMEDAD 234 249	acné conglobata
+T6	ENFERMEDAD 634 756	región glútea y perianal múltiples lesiones nodulares con zonas cicatriciales entre ellas, que drenaban material purulento
+T7	ENFERMEDAD 987 1071	pseudopólipos, úlceras y un aspecto mucoso en empedrado en recto y colon transverso,
+T8	ENFERMEDAD 1046 1105	recto y colon transverso, así como dos orificios fistulosos
+T9	ENFERMEDAD 1141 1200	enfermedad inflamatoria intestinal tipo enfermedad de Crohn
+T10	ENFERMEDAD 1202 1204	EC
+T11	PROCEDIMIENTO 1214 1225	RMN pélvica
+T12	ENFERMEDAD 1243 1299	fístula perianal izquierda con extensión a raíz de muslo
+T13	ENFERMEDAD 1539 1554	acné conglobata
+T14	ENFERMEDAD 1588 1590	EC
+T15	ENFERMEDAD 1617 1620	EPA
+T16	ENFERMEDAD 1723 1731	lesiones

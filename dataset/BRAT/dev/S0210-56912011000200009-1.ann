@@ -1,0 +1,15 @@
+T1	EDAD 12 19	42 años
+T2	ENFERMEDAD 245 279	recurrencia de la lesión herpética
+T3	PROCEDIMIENTO 383 404	exploración del tórax
+T4	PROCEDIMIENTO 894 905	Rx de tórax
+T5	ENFERMEDAD 975 990	neumomediastino
+T6	ENFERMEDAD 1079 1110	neumonía por P. jirovecii (PJP)
+T7	PROCEDIMIENTO 1173 1185	Western Blot
+T8	PROCEDIMIENTO 1201 1240	broncoscopia con biopsia transbronquial
+T9	PROCEDIMIENTO 1266 1269	LBA
+T10	ENFERMEDAD 1804 1830	neumonía intrahospitalaria
+T11	PROCEDIMIENTO 2171 2197	Swan-Ganz se mide una POAP
+T12	PROCEDIMIENTO 2212 2232	radiografía de tórax
+T13	PROCEDIMIENTO 2273 2276	LBA
+T14	ENFERMEDAD 2328 2347	hemorragia alveolar
+T15	PROCEDIMIENTO 2379 2385	rt-PCR

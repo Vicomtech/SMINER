@@ -1,0 +1,17 @@
+T1	SEXO 9 14	mujer
+T2	EDAD 18 25	43 años
+T3	ENFERMEDAD 152 178	adenoma de células basales
+T4	ENFERMEDAD 270 297	carcinoma adenoide quístico
+T5	ENFERMEDAD 303 305	M0
+T6	ENFERMEDAD 442 475	invasión perineural e intraneural
+T7	ENFERMEDAD 591 618	carcinoma adenoide quístico
+T8	PROCEDIMIENTO 722 749	radioterapia postoperatoria
+T9	PROCEDIMIENTO 789 816	radioterapia postoperatoria
+T10	PROCEDIMIENTO 833 840	PET-TAC
+T11	ENFERMEDAD 922 940	enfermedad maligna
+T12	ENFERMEDAD 1139 1151	masa tumoral
+T13	ENFERMEDAD 1393 1402	neoplasia
+T14	ENFERMEDAD 1468 1501	invasión perineural e intraneural
+T15	ENFERMEDAD 1515 1520	tumor
+T16	PROCEDIMIENTO 1536 1563	radioterapia postoperatoria
+T17	ENFERMEDAD 1601 1620	invasión perineural

@@ -1,0 +1,13 @@
+T1	EDAD 12 19	67 años
+T2	ENFERMEDAD 110 168	trombosis venosa profunda de extremidad inferior izquierda
+T3	PROCEDIMIENTO 620 639	ecografía abdominal
+T4	ENFERMEDAD 651 688	trombosis venosa mesentérica y portal
+T5	PROCEDIMIENTO 714 727	TAC abdominal
+T6	ENFERMEDAD 743 800	trombosis venosa portal, esplénica y mesentérica superior
+T7	ENFERMEDAD 1368 1392	trombosis del eje portal
+T8	ENFERMEDAD 1902 1927	derrame pleural bilateral
+T9	PROCEDIMIENTO 1940 1957	angioTAC torácico
+T10	ENFERMEDAD 1972 2006	tromboembolismo pulmonar bilateral
+T11	ENFERMEDAD 2389 2404	derrame pleural
+T12	ENFERMEDAD 2503 2521	émbolos pulmonares
+T13	PROCEDIMIENTO 2525 2533	angioTAC

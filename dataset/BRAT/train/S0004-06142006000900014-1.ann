@@ -1,0 +1,16 @@
+T1	SEXO 9 14	mujer
+T2	EDAD 18 25	81 años
+T3	EDAD 18 20	81
+T4	PROCEDIMIENTO 767 791	radiografía reno-vesical
+T5	ENFERMEDAD 812 855	cálculos radiopacos localizados en el riñón
+T6	PROCEDIMIENTO 868 953	tomografía axial computerizada abdomino-pélvica con inyección de contraste endovenoso
+T7	ENFERMEDAD 1063 1131	formaciones litiásicas de gran tamaño localizadas en la pelvis renal
+T8	ENFERMEDAD 1765 1800	dilatación del árbol pielo-calicial
+T9	ENFERMEDAD 1803 1839	atrofia marcada del parénquima renal
+T10	ENFERMEDAD 1860 1928	arbol piélico presenta contenido purulento y se identifican cálculos
+T11	ENFERMEDAD 1989 2055	abcedificación del parénquima renal y del tejido adiposo perirenal
+T12	ENFERMEDAD 2242 2256	adenocarcinoma
+T13	ENFERMEDAD 2345 2354	neoplasia
+T14	ENFERMEDAD 2383 2416	adenocarcinoma de tipo intestinal
+T15	ENFERMEDAD 2746 2796	neoplasia invade el tejido conjuntivo subepitelial
+T16	ENFERMEDAD 2856 2899	metaplasia glandular del epitelio urotelial

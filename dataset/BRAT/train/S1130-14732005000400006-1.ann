@@ -1,0 +1,15 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	69 años
+T3	ENFERMEDAD 610 650	neuropraxia del ciático poplíteo externo
+T4	PROCEDIMIENTO 818 820	RM
+T5	ENFERMEDAD 825 858	lesión intramedular a nivel de L1
+T6	PROCEDIMIENTO 963 990	administración de gadolinio
+T7	ENFERMEDAD 1129 1155	ependimoma de cono medular
+T8	ENFERMEDAD 1197 1208	astrocitoma
+T9	PROCEDIMIENTO 1293 1295	RM
+T10	PROCEDIMIENTO 1645 1664	radiología de tórax
+T11	ENFERMEDAD 1903 1944	metástasis de carcinoma de células claras
+T12	PROCEDIMIENTO 2026 2046	TAC tóraco-abdominal
+T13	ENFERMEDAD 2122 2157	metástasis abdominales y pulmonares
+T14	PROCEDIMIENTO 2206 2223	radiología simple
+T15	PROCEDIMIENTO 2358 2360	RM

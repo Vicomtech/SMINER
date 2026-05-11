@@ -1,0 +1,9 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	44 años
+T3	ENFERMEDAD 114 135	tuberculosis pulmonar
+T4	PROCEDIMIENTO 526 546	radiografía de tórax
+T5	ENFERMEDAD 640 679	lesión cavitaria de pared gruesa en LSI
+T6	PROCEDIMIENTO 715 727	TAC de tórax
+T7	ENFERMEDAD 808 832	adenopatías calcificadas
+T8	ENFERMEDAD 952 1015	lesión del lóbulo superior izquierdo (LSI) con nueva cavitación
+T9	ENFERMEDAD 1078 1089	aspergiloma

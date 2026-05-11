@@ -1,0 +1,18 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	27 años
+T3	PROCEDIMIENTO 713 790	tomografía computerizada (TC) y resonancia magnética nuclear (RMN) cerebrales
+T4	PROCEDIMIENTO 739 741	TC
+T5	PROCEDIMIENTO 775 778	RMN
+T6	ENFERMEDAD 805 843	trombosis del seno venoso longitudinal
+T7	ENFERMEDAD 949 972	colitis ulcerosa activa
+T8	ENFERMEDAD 1270 1277	ascitis
+T9	PROCEDIMIENTO 1468 1489	eco-doppler abdominal
+T10	ENFERMEDAD 1491 1504	hepatomegalia
+T11	PROCEDIMIENTO 1531 1538	doppler
+T12	ENFERMEDAD 1685 1692	Ascitis
+T13	PROCEDIMIENTO 1724 1750	TC y angio-RMN abdominales
+T14	ENFERMEDAD 1753 1827	cava intrahepática disminuida de calibre con imagen de trombo intraluminal
+T15	ENFERMEDAD 1924 1937	Hepatomegalia
+T16	ENFERMEDAD 1939 1946	Ascitis
+T17	ENFERMEDAD 2635 2652	ascitis a tensión
+T18	ENFERMEDAD 3102 3121	hemorragia cerebral

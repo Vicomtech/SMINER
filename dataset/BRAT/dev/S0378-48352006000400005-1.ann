@@ -1,0 +1,62 @@
+T1	EDAD 12 19	53 años
+T2	PROCEDIMIENTO 326 335	ecografía
+T3	PROCEDIMIENTO 353 406	tomografía axial computerizada (TAC) abdómino-pélvica
+T4	PROCEDIMIENTO 385 388	TAC
+T5	ENFERMEDAD 498 514	trombosis venosa
+T6	ENFERMEDAD 546 571	adenopatías para-aórticas
+T7	ENFERMEDAD 598 609	tumor renal
+T8	PROCEDIMIENTO 652 672	estudio de extensión
+T9	PROCEDIMIENTO 774 794	radiografía de tórax
+T10	PROCEDIMIENTO 814 830	gammagrafía ósea
+T11	ENFERMEDAD 1227 1242	afectación ósea
+T12	PROCEDIMIENTO 1295 1325	resonancia magnética abdominal
+T13	PROCEDIMIENTO 1359 1362	TAC
+T14	ENFERMEDAD 1400 1462	carcinoma de células renales con adenopatías retroperitoneales
+T15	ENFERMEDAD 1433 1462	adenopatías retroperitoneales
+T16	ENFERMEDAD 1750 1786	infiltración de mesocolon transverso
+T17	ENFERMEDAD 1750 1805	infiltración de mesocolon transverso y cola de páncreas
+T18	ENFERMEDAD 1901 1924	Tumor renal de colisión
+T19	ENFERMEDAD 1926 1940	Leiomiosarcoma
+T20	ENFERMEDAD 1955 1983	Carcinoma renal tipo papilar
+T21	ENFERMEDAD 2221 2241	infiltración tumoral
+T22	ENFERMEDAD 2307 2327	infiltración tumoral
+T23	ENFERMEDAD 2598 2644	cadena para-aórtica se aislaron 16 adenopatías
+T24	ENFERMEDAD 2678 2688	metástasis
+T25	ENFERMEDAD 2709 2718	carcinoma
+T26	ENFERMEDAD 2727 2763	metástasis mixta (sarcoma+carcinoma)
+T27	ENFERMEDAD 2745 2752	sarcoma
+T28	ENFERMEDAD 2753 2762	carcinoma
+T29	ENFERMEDAD 2807 2818	adenopatías
+T30	ENFERMEDAD 2847 2871	metástasis del carcinoma
+T31	ENFERMEDAD 2933 2947	leiomiosarcoma
+T32	ENFERMEDAD 2955 3011	tejido adiposo perisuprarrenal se aislaron 4 adenopatías
+T33	ENFERMEDAD 3028 3052	metástasis del carcinoma
+T34	ENFERMEDAD 3064 3100	metástasis mixta (carcinoma+sarcoma)
+T35	ENFERMEDAD 3082 3091	carcinoma
+T36	ENFERMEDAD 3092 3099	sarcoma
+T37	ENFERMEDAD 3237 3260	tumor de colisión renal
+T38	ENFERMEDAD 3280 3305	cáncer renal tipo papilar
+T39	ENFERMEDAD 3360 3380	leiomiosarcoma renal
+T40	ENFERMEDAD 3480 3496	metástasis óseas
+T41	PROCEDIMIENTO 3501 3517	gammagrafía ósea
+T42	ENFERMEDAD 3801 3833	componente sarcomatoso del tumor
+T43	PROCEDIMIENTO 3859 3862	TAC
+T44	PROCEDIMIENTO 4197 4210	TAC abdominal
+T45	PROCEDIMIENTO 4264 4280	gammagrafía ósea
+T46	PROCEDIMIENTO 4396 4416	radiografía de tórax
+T47	ENFERMEDAD 4459 4492	metástasis pulmonares bilaterales
+T48	PROCEDIMIENTO 4514 4517	TAC
+T49	ENFERMEDAD 4550 4583	metástasis pulmonares bilaterales
+T50	ENFERMEDAD 4639 4649	metástasis
+T51	PROCEDIMIENTO 4704 4752	videotoracoscopia izquierda con toma de biopsias
+T52	ENFERMEDAD 4781 4861	metástasis de Carcinoma pobremente diferenciado con componente epitelial (renal)
+T53	ENFERMEDAD 5099 5114	carcinoma renal
+T54	PROCEDIMIENTO 5675 5687	TAC corporal
+T55	ENFERMEDAD 5731 5752	metástasis pulmonares
+T56	ENFERMEDAD 5770 5802	metástasis hepáticas, esplénicas
+T57	PROCEDIMIENTO 6252 6255	TAC
+T58	PROCEDIMIENTO 6385 6388	TAC
+T59	ENFERMEDAD 6421 6431	metástasis
+T60	ENFERMEDAD 6718 6723	tumor
+T61	ENFERMEDAD 6785 6800	carcinoma renal
+T62	ENFERMEDAD 6881 6913	componente sarcomatoso del tumor

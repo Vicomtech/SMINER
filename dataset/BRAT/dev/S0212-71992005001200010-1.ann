@@ -1,0 +1,17 @@
+T1	SEXO 34 39	varón
+T2	EDAD 43 50	42 años
+T3	ENFERMEDAD 165 183	fractura del brazo
+T4	ENFERMEDAD 228 247	esteatosis hepática
+T5	PROCEDIMIENTO 1063 1102	tomografía computerizada cervico-facial
+T6	ENFERMEDAD 1148 1215	celda submaxilar izquierda, con áreas de necrosis o abscesificación
+T7	ENFERMEDAD 1270 1292	componente adenopático
+T8	ENFERMEDAD 1444 1466	quiste paralateronasal
+T9	ENFERMEDAD 1495 1512	lesión intranasal
+T10	ENFERMEDAD 1978 2082	tumoración submandibular evidenciaba una infiltración masiva por células neoplásicas de estirpe linfoide
+T11	ENFERMEDAD 2520 2557	Linfoma NK extraganglionar tipo nasal
+T12	ENFERMEDAD 2791 2818	obstrucción nasal izquierda
+T13	PROCEDIMIENTO 2835 2855	estudio de extensión
+T14	PROCEDIMIENTO 2860 2901	tomografía computerizada toraco-abdominal
+T15	PROCEDIMIENTO 3040 3062	perfil renal, hepático
+T16	ENFERMEDAD 3433 3457	infiltración linfomatosa
+T17	ENFERMEDAD 3922 3959	Linfoma NK extraganglionar tipo nasal

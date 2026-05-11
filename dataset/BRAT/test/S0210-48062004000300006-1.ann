@@ -1,0 +1,17 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	69 años
+T3	ENFERMEDAD 223 246	traumatismo costolumbar
+T4	ENFERMEDAD 383 431	próstata es de características fibroadenomatosas
+T5	PROCEDIMIENTO 680 689	Rx simple
+T6	ENFERMEDAD 938 974	Tumores retroperitoneales primitivos
+T7	ENFERMEDAD 977 998	Tumores suprarrenales
+T8	ENFERMEDAD 1001 1016	Tumores renales
+T9	ENFERMEDAD 1019 1039	Tumores metastásicos
+T10	ENFERMEDAD 1436 1461	tumor adrenal funcionante
+T11	ENFERMEDAD 1627 1656	quiste hidatídico calcificado
+T12	ENFERMEDAD 1714 1737	traumatismo costolumbar
+T13	ENFERMEDAD 1921 1966	lesión sobresaliente en hipocondrio izquierdo
+T14	ENFERMEDAD 2023 2072	lesiones difusas repartidas por todo el peritoneo
+T15	ENFERMEDAD 2143 2188	grasa peritoneal infiltrada por tumor maligno
+T16	ENFERMEDAD 2277 2303	proceso maligno diseminado
+T17	ENFERMEDAD 2344 2367	liposarcoma pleomórfico

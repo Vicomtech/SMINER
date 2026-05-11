@@ -1,0 +1,17 @@
+T1	EDAD 28 35	63 años
+T2	PROCEDIMIENTO 225 234	ecografía
+T3	PROCEDIMIENTO 423 446	urografías intravenosas
+T4	PROCEDIMIENTO 669 672	TAC
+T5	ENFERMEDAD 785 814	nefroma quístico multilocular
+T6	ENFERMEDAD 828 839	adenopatías
+T7	PROCEDIMIENTO 844 860	gammagrafía DMSA
+T8	PROCEDIMIENTO 981 990	ecografía
+T9	ENFERMEDAD 1038 1055	quiste hidatídico
+T10	PROCEDIMIENTO 1133 1153	serología hidatídica
+T11	PROCEDIMIENTO 1222 1225	RMN
+T12	ENFERMEDAD 1439 1462	quiste hidatídico renal
+T13	ENFERMEDAD 1465 1494	nefroma quístico multilocular
+T14	PROCEDIMIENTO 1573 1609	punción ecodirigida de la masa renal
+T15	PROCEDIMIENTO 1641 1667	serología para hidatidosis
+T16	ENFERMEDAD 1656 1667	hidatidosis
+T17	ENFERMEDAD 1820 1843	quiste hidatídico renal

@@ -1,0 +1,22 @@
+T1	EDAD 27 34	66 años
+T2	ENFERMEDAD 97 120	adenocarcinoma gástrico
+T3	ENFERMEDAD 587 610	adenocarcinoma gástrico
+T4	ENFERMEDAD 724 750	ascitis por carcinomatosis
+T5	ENFERMEDAD 752 782	obstrucción intestinal tumoral
+T6	ENFERMEDAD 1091 1128	pólipo inflamatorio en muñón gástrico
+T7	ENFERMEDAD 1147 1163	recidiva tumoral
+T8	PROCEDIMIENTO 1283 1308	ecografía abdominopélvica
+T9	ENFERMEDAD 1336 1355	tumoración quística
+T10	ENFERMEDAD 1592 1633	lesión quística voluminosa intraabdominal
+T11	PROCEDIMIENTO 1680 1701	urografía intravenosa
+T12	PROCEDIMIENTO 1909 1919	cistograma
+T13	PROCEDIMIENTO 1924 1927	TAC
+T14	ENFERMEDAD 1946 1959	masa quística
+T15	ENFERMEDAD 2271 2336	hidronefrosis gigante secundaria a uropatía obstructiva litiásica
+T16	ENFERMEDAD 2591 2602	adenopatías
+T17	PROCEDIMIENTO 2719 2730	radiológica
+T18	ENFERMEDAD 2864 2900	dilatación del sistema pielocalicial
+T19	ENFERMEDAD 2903 2932	atrofia parenquimatosa severa
+T20	ENFERMEDAD 3071 3104	infiltración del parénquima renal
+T21	ENFERMEDAD 3247 3320	infiltración ganglionar de carcinoma de células renales tipo célula clara
+T22	ENFERMEDAD 3381 3401	metástasis hepáticas

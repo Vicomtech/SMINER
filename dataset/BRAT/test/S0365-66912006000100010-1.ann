@@ -1,0 +1,22 @@
+T1	SEXO 9 14	varón
+T2	EDAD 18 25	72 años
+T3	ENFERMEDAD 47 110	traumatismo craneoencefálico grave, por un accidente de tráfico
+T4	ENFERMEDAD 226 262	traumatismo grave torácico y pélvico
+T5	PROCEDIMIENTO 321 332	TAC craneal
+T6	ENFERMEDAD 343 368	sangrado intraventricular
+T7	ENFERMEDAD 382 429	hemorragia subaracnoidea frontoparietal derecha
+T8	ENFERMEDAD 454 473	higromas subdurales
+T9	ENFERMEDAD 487 516	lesiones en la fosa posterior
+T10	PROCEDIMIENTO 524 534	TAC facial
+T11	ENFERMEDAD 550 646	fractura múltiple del macizo facial incluyendo el techo y la pared medial de la órbita izquierda
+T12	PROCEDIMIENTO 723 744	estudio oftalmológico
+T13	ENFERMEDAD 831 854	facoesclerosis moderada
+T14	ENFERMEDAD 1146 1188	anisocoria con midriasis del ojo izquierdo
+T15	ENFERMEDAD 1335 1341	ptosis
+T16	ENFERMEDAD 1376 1386	tortícolis
+T17	PROCEDIMIENTO 1500 1516	radiológicamente
+T18	PROCEDIMIENTO 1647 1657	RM craneal
+T19	ENFERMEDAD 1773 1796	petequias subcorticales
+T20	ENFERMEDAD 1799 1833	lesiones focales de cuerpo calloso
+T21	ENFERMEDAD 1878 1896	daño axonal difuso
+T22	ENFERMEDAD 1916 1964	lesiones estructurales en el tronco del encéfalo

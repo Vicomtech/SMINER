@@ -1,0 +1,16 @@
+T1	SEXO 35 40	mujer
+T2	EDAD 44 51	50 años
+T3	ENFERMEDAD 206 238	malformación del cuero cabelludo
+T4	ENFERMEDAD 588 605	contusión frontal
+T5	ENFERMEDAD 641 669	hematoma subgaleal bifrontal
+T6	ENFERMEDAD 878 915	malformación arteriovenosa traumática
+T7	PROCEDIMIENTO 929 946	pruebas de imagen
+T8	PROCEDIMIENTO 954 965	RM cerebral
+T9	PROCEDIMIENTO 1021 1101	angiografía cerebral de los territorios de la arteria carótida interna y externa
+T10	ENFERMEDAD 1117 1159	nido vascular epicraneal frontal izquierdo
+T11	PROCEDIMIENTO 1482 1494	embolización
+T12	ENFERMEDAD 1845 1848	MAV
+T13	ENFERMEDAD 1928 1934	lesión
+T14	PROCEDIMIENTO 2184 2195	angiografía
+T15	ENFERMEDAD 2306 2316	hemorragia
+T16	ENFERMEDAD 2827 2833	herida

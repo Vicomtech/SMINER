@@ -1,0 +1,25 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	68 años
+T3	ENFERMEDAD 217 239	polimiomatosis uterina
+T4	ENFERMEDAD 424 439	hernia de hiato
+T5	ENFERMEDAD 759 800	lesión a nivel de tercio medio de esófago
+T6	ENFERMEDAD 829 895	carcinoma de célula pequeña tipo “oat-cell” ulcerado e infiltrante
+T7	ENFERMEDAD 1047 1061	tumor primario
+T8	ENFERMEDAD 1128 1137	neoplasia
+T9	ENFERMEDAD 1261 1272	adenopatías
+T10	ENFERMEDAD 1357 1400	cicatriz subcostal derecha e infraumbilical
+T11	PROCEDIMIENTO 1527 1565	estudio esofagogastroduodenal baritado
+T12	PROCEDIMIENTO 1748 1768	TAC toraco-abdominal
+T13	ENFERMEDAD 1784 1828	neoplasia a nivel del tercio medio esofágico
+T14	ENFERMEDAD 1869 1919	adenopatías en el área subcarinal, supraclavicular
+T15	ENFERMEDAD 1951 2014	adenopatías en retroperitoneo, área retrocrural y cadena iliaca
+T16	ENFERMEDAD 2047 2079	metástasis hepáticas bilobulares
+T17	ENFERMEDAD 2090 2106	quiste esplénico
+T18	ENFERMEDAD 2303 2326	carcinoma tipo oat-cell
+T19	ENFERMEDAD 2347 2363	invasión pleural
+T20	PROCEDIMIENTO 2369 2382	ecoendoscopia
+T21	ENFERMEDAD 2648 2666	infiltraba esófago
+T22	ENFERMEDAD 2690 2710	adenopatías celiacas
+T23	ENFERMEDAD 2754 2797	carcinoma de células pequeñas tipo oat-cell
+T24	PROCEDIMIENTO 2802 2813	TAC craneal
+T25	ENFERMEDAD 2878 2887	neoplasia

@@ -1,0 +1,13 @@
+T1	SEXO 4 9	mujer
+T2	EDAD 18 25	24 años
+T3	ENFERMEDAD 595 601	lesión
+T4	PROCEDIMIENTO 823 840	ortopantomografía
+T5	PROCEDIMIENTO 865 909	tomografía computerizada (TAC) con contraste
+T6	PROCEDIMIENTO 891 894	TAC
+T7	PROCEDIMIENTO 996 1022	exploraciones radiológicas
+T8	PROCEDIMIENTO 1167 1179	radiológicos
+T9	PROCEDIMIENTO 1188 1191	TAC
+T10	ENFERMEDAD 1234 1260	lesión de células gigantes
+T11	ENFERMEDAD 1356 1380	sangrado intraoperatorio
+T12	ENFERMEDAD 1581 1584	MAV
+T13	ENFERMEDAD 2242 2269	malformación arterio-venosa

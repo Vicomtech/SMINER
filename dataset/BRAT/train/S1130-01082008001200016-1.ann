@@ -1,0 +1,8 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	46 años
+T3	PROCEDIMIENTO 102 141	tomografía computerizada (TC) abdominal
+T4	PROCEDIMIENTO 128 130	TC
+T5	ENFERMEDAD 295 322	tumor de células fusiformes
+T6	ENFERMEDAD 435 439	GANT
+T7	ENFERMEDAD 468 526	recidiva doble situada en la transcavidad de los epiplones
+T8	ENFERMEDAD 729 739	metástasis

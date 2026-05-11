@@ -1,0 +1,18 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	68 años
+T3	ENFERMEDAD 211 239	trombosis venosa mesentérica
+T4	ENFERMEDAD 583 609	lesiones teleangiectásicas
+T5	PROCEDIMIENTO 670 689	cápsula endoscópica
+T6	ENFERMEDAD 792 795	HDB
+T7	PROCEDIMIENTO 912 945	gammagrafía con hematíes marcados
+T8	ENFERMEDAD 990 1025	angiodisplasia de intestino delgado
+T9	PROCEDIMIENTO 1071 1094	angiografía mesentérica
+T10	ENFERMEDAD 1134 1155	fístula arteriovenosa
+T11	PROCEDIMIENTO 1134 1191	fístula arteriovenosa y realizando embolización con coils
+T12	ENFERMEDAD 1228 1241	abdomen agudo
+T13	ENFERMEDAD 1310 1336	isquemia de la anastomosis
+T14	PROCEDIMIENTO 1372 1384	embolización
+T15	ENFERMEDAD 1529 1532	HDB
+T16	ENFERMEDAD 1982 1985	HDB
+T17	PROCEDIMIENTO 2197 2212	electromiograma
+T18	ENFERMEDAD 2262 2275	TEP bilateral

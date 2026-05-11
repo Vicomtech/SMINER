@@ -1,0 +1,12 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	64 años
+T3	PROCEDIMIENTO 88 106	radiografía simple
+T4	ENFERMEDAD 120 222	lesión expansiva bien delimitada, osteolítica, multiloculada, localizada en rama horizontal mandibular
+T5	PROCEDIMIENTO 227 251	tomografía computerizada
+T6	ENFERMEDAD 267 319	lesión expansiva con destrucción de la cortical ósea
+T7	ENFERMEDAD 364 377	ameloblastoma
+T8	ENFERMEDAD 419 425	lesión
+T9	PROCEDIMIENTO 1807 1886	hibridización in situ con fluorescencia (FISH) se realizó en cortes parafinados
+T10	PROCEDIMIENTO 1848 1852	FISH
+T11	PROCEDIMIENTO 2048 2130	examinaron con un microscopio de fluorescencia Nikon con un filtro de triple banda
+T12	ENFERMEDAD 3395 3445	delección del brazo largo del cromosoma 22 (22q11)

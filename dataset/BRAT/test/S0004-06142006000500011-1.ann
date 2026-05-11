@@ -1,0 +1,23 @@
+T1	SEXO 8 13	varón
+T2	EDAD 17 24	59 años
+T3	EDAD 17 19	59
+T4	ENFERMEDAD 135 166	carcinoma epidermoide de pulmón
+T5	ENFERMEDAD 172 174	M0
+T6	ENFERMEDAD 345 357	cólico renal
+T7	PROCEDIMIENTO 945 954	ecografía
+T8	ENFERMEDAD 969 1014	quiste cortical en el polo superior del riñón
+T9	ENFERMEDAD 1050 1076	tumoración sólido-quística
+T10	ENFERMEDAD 1241 1262	quiste renal complejo
+T11	PROCEDIMIENTO 1292 1322	T.A.C. toraco-abdo-minopélvico
+T12	ENFERMEDAD 1389 1407	enfisema bilateral
+T13	ENFERMEDAD 1409 1466	Adenopatías retroperitoneales en el territorio aorto-cava
+T14	ENFERMEDAD 1592 1607	carcinoma renal
+T15	ENFERMEDAD 1612 1622	metástasis
+T16	PROCEDIMIENTO 1648 1665	PAAF TAC dirigida
+T17	ENFERMEDAD 1757 1773	metástasis renal
+T18	ENFERMEDAD 1757 1817	metástasis renal izquierdo de carcinoma epidermoide pulmonar
+T19	ENFERMEDAD 1787 1817	carcinoma epidermoide pulmonar
+T20	PROCEDIMIENTO 2433 2436	TAC
+T21	PROCEDIMIENTO 2507 2510	PET
+T22	ENFERMEDAD 2561 2573	lesión renal
+T23	ENFERMEDAD 2685 2715	neoplasia pulmonar metastásica

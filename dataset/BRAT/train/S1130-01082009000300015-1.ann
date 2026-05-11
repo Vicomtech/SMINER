@@ -1,0 +1,27 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	70 años
+T3	ENFERMEDAD 31 48	enfisema pulmonar
+T4	ENFERMEDAD 235 250	masa polipoidea
+T5	ENFERMEDAD 254 282	sigma que producía estenosis
+T6	ENFERMEDAD 373 379	lesión
+T7	ENFERMEDAD 495 520	colectomía con una úlcera
+T8	ENFERMEDAD 767 773	úlcera
+T9	ENFERMEDAD 795 820	colitis quística profunda
+T10	ENFERMEDAD 935 968	orificio fistuloso en margen anal
+T11	ENFERMEDAD 1078 1099	úlcera del canal anal
+T12	ENFERMEDAD 1169 1204	úlcera se extendía 3 cm en el recto
+T13	ENFERMEDAD 1288 1298	ulceración
+T14	ENFERMEDAD 1431 1449	orificio fistuloso
+T15	ENFERMEDAD 1518 1529	hematemesis
+T16	ENFERMEDAD 1565 1588	esofagitis distal grave
+T17	ENFERMEDAD 1594 1611	gastritis erosiva
+T18	ENFERMEDAD 1614 1676	ulceración difusa de la mucosa del duodeno bulbar y postbulbar
+T19	ENFERMEDAD 1791 1810	úlceras del duodeno
+T20	PROCEDIMIENTO 1925 1938	TC de abdomen
+T21	ENFERMEDAD 2064 2081	tumor pancreático
+T22	ENFERMEDAD 2784 2803	colitis segmentaria
+T23	ENFERMEDAD 2901 2917	colitis ulcerosa
+T24	ENFERMEDAD 2942 2950	lesiones
+T25	ENFERMEDAD 2984 3007	colitis ulcerosa activa
+T26	ENFERMEDAD 3186 3203	enfisema pulmonar
+T27	ENFERMEDAD 3216 3236	neumotórax bilateral

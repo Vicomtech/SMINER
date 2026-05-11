@@ -1,0 +1,7 @@
+T1	EDAD 39 46	62 años
+T2	ENFERMEDAD 94 128	carcinoma seroso papilar en ovario
+T3	ENFERMEDAD 160 191	ganglio de la cadena aorto-cava
+T4	PROCEDIMIENTO 465 468	TAC
+T5	PROCEDIMIENTO 574 620	biopsia intraoperatoria de una lesión hepática
+T6	ENFERMEDAD 605 620	lesión hepática
+T7	ENFERMEDAD 648 659	metastásica

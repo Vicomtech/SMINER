@@ -1,0 +1,8 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	37 años
+T3	ENFERMEDAD 616 647	cuerpos extraños en mesogastrio
+T4	PROCEDIMIENTO 780 801	radiografía abdominal
+T5	ENFERMEDAD 837 870	cuerpos extraños intraabdominales
+T6	PROCEDIMIENTO 1022 1040	electrocardiograma
+T7	ENFERMEDAD 1741 1817	cuerpos extraños de consistencia dura a lo largo de todo el tracto digestivo
+T8	PROCEDIMIENTO 1977 2048	colon transverso y sigma), con extracción de múltiples cuerpos extraños

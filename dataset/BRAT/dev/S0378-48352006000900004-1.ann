@@ -1,0 +1,12 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	57 años
+T3	ENFERMEDAD 49 53	EPOC
+T4	PROCEDIMIENTO 270 364	radiografía simple y la TAC con contraste endovenoso y reconstrucción tridimensional del tórax
+T5	ENFERMEDAD 479 504	infiltración mediastínica
+T6	ENFERMEDAD 1042 1054	plasmocitoma
+T7	PROCEDIMIENTO 1059 1075	gammagrafia ósea
+T8	ENFERMEDAD 1140 1154	tumor esternal
+T9	ENFERMEDAD 1540 1545	tumor
+T10	ENFERMEDAD 1561 1586	infiltración mediastínica
+T11	PROCEDIMIENTO 2256 2268	radioterapia
+T12	PROCEDIMIENTO 2409 2421	tomográficos

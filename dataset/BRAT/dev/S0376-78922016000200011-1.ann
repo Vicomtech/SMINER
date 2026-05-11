@@ -1,0 +1,16 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 25 32	43 años
+T3	PROCEDIMIENTO 1019 1037	estudios de imagen
+T4	PROCEDIMIENTO 1047 1067	resonancia magnética
+T5	PROCEDIMIENTO 1069 1071	RM
+T6	ENFERMEDAD 1112 1144	líquido periprotésico en la mama
+T7	PROCEDIMIENTO 1197 1227	punción guiada por ultrasonido
+T8	ENFERMEDAD 1700 1716	carcinoma ductal
+T9	PROCEDIMIENTO 1774 1796	imagen por ultrasonido
+T10	PROCEDIMIENTO 1799 1801	RM
+T11	PROCEDIMIENTO 1880 1920	retirada del implante, con capsulectomía
+T12	PROCEDIMIENTO 1923 1983	revisión del tejido mamario mediante biopsia transoperatoria
+T13	PROCEDIMIENTO 2866 2902	tomografía por emisión de positrones
+T14	PROCEDIMIENTO 2904 2907	PET
+T15	PROCEDIMIENTO 2963 2984	estudios de estadiaje
+T16	ENFERMEDAD 3018 3025	linfoma

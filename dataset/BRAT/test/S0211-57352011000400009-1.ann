@@ -1,0 +1,10 @@
+T1	SEXO 14 19	varón
+T2	EDAD 23 30	88 años
+T3	ENFERMEDAD 796 799	IAM
+T4	PROCEDIMIENTO 2593 2604	TAC craneal
+T5	ENFERMEDAD 2677 2706	lesiones ocupantes de espacio
+T6	PROCEDIMIENTO 2710 2720	RM craneal
+T7	ENFERMEDAD 2725 2750	atrofia cortical moderada
+T8	ENFERMEDAD 2753 2798	lesiones de sustancia blanca supratentoriales
+T9	PROCEDIMIENTO 4096 4116	Radiografía de tórax
+T10	PROCEDIMIENTO 4119 4122	ECG

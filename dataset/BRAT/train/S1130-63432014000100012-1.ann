@@ -1,0 +1,15 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	24 años
+T3	PROCEDIMIENTO 306 326	radiografía de tórax
+T4	ENFERMEDAD 370 390	neumotórax bilateral
+T5	ENFERMEDAD 395 410	neumomediastino
+T6	PROCEDIMIENTO 878 966	muestra sanguínea para la detección de infección por VIH (anticuerpos anti-VIH y Ag p24)
+T7	ENFERMEDAD 987 1019	neumonía extrahospitalaria grave
+T8	ENFERMEDAD 1499 1513	histoplasmosis
+T9	ENFERMEDAD 1705 1726	neumonía organizativa
+T10	ENFERMEDAD 1729 1739	vasculitis
+T11	PROCEDIMIENTO 2358 2361	LBA
+T12	ENFERMEDAD 2654 2720	neumonía por Adenovirus con síndrome de distrés respiratorio agudo
+T13	ENFERMEDAD 3756 3778	sangrado intraalveolar
+T14	PROCEDIMIENTO 5921 5925	ECMO
+T15	ENFERMEDAD 5996 6030	fibrosis en el parénquima pulmonar

@@ -1,0 +1,10 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	38 años
+T3	ENFERMEDAD 132 191	traumatismo contundente en mano izquierda en hiperextensión
+T4	PROCEDIMIENTO 259 281	radiografía de la mano
+T5	ENFERMEDAD 296 305	fracturas
+T6	PROCEDIMIENTO 493 505	radiografías
+T7	ENFERMEDAD 528 566	fractura de polo distal del escafoides
+T8	PROCEDIMIENTO 969 1087	tomografía axial computarizada (TAC) y resonancia nuclear magnética (RNM) con contraste de la mano y muñeca izquierdas
+T9	PROCEDIMIENTO 1008 1087	resonancia nuclear magnética (RNM) con contraste de la mano y muñeca izquierdas
+T10	ENFERMEDAD 1101 1140	necrosis del polo distal del escafoides

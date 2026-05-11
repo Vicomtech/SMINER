@@ -1,0 +1,15 @@
+T1	EDAD 30 37	16 años
+T2	EDAD 86 92	5 años
+T3	PROCEDIMIENTO 342 355	ECG de reposo
+T4	EDAD 593 599	9 años
+T5	PROCEDIMIENTO 637 640	ECG
+T6	PROCEDIMIENTO 745 758	ECG de reposo
+T7	ENFERMEDAD 813 837	vía anteroseptal derecha
+T8	PROCEDIMIENTO 885 900	ecocardiografía
+T9	PROCEDIMIENTO 908 935	holter de ritmo de 24 horas
+T10	PROCEDIMIENTO 1325 1384	electrocatéteres: uno para diagnóstico con registro del His
+T11	PROCEDIMIENTO 1507 1604	radiofrecuencia (RF) sobre la vía accesoria auriculo-ventricular (AV) de conducción bidireccional
+T12	ENFERMEDAD 1695 1718	bloqueo de rama derecha
+T13	ENFERMEDAD 1720 1723	BRD
+T14	PROCEDIMIENTO 1969 1972	ECG
+T15	PROCEDIMIENTO 1984 2002	holter de 24 horas

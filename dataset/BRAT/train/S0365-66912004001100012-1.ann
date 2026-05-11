@@ -1,0 +1,14 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 15	9 años
+T3	ENFERMEDAD 58 70	miodesopsias
+T4	PROCEDIMIENTO 109 134	exploración oftalmológica
+T5	ENFERMEDAD 225 246	uveítis anterior leve
+T6	PROCEDIMIENTO 260 272	funduscópica
+T7	ENFERMEDAD 287 302	coriorretinitis
+T8	ENFERMEDAD 643 695	exantema papulo-eritematoso en tórax, espalda y cara
+T9	ENFERMEDAD 697 721	vesículas en mucosa oral
+T10	ENFERMEDAD 723 733	neumonitis
+T11	ENFERMEDAD 778 807	hiposfagma bilateral superior
+T12	ENFERMEDAD 809 833	conjuntivitis membranosa
+T13	ENFERMEDAD 861 899	queratopatía superficial en ambos ojos
+T14	ENFERMEDAD 2103 2113	hiposfagma

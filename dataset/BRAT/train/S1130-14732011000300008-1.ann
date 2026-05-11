@@ -1,0 +1,16 @@
+T1	SEXO 12 17	varón
+T2	EDAD 21 28	74 años
+T3	ENFERMEDAD 70 143	meningioma transicional (grado I de la OMS) parasagital frontal izquierdo
+T4	ENFERMEDAD 189 222	infección de la herida quirúrgica
+T5	PROCEDIMIENTO 420 440	resonancia magnética
+T6	PROCEDIMIENTO 442 444	RM
+T7	PROCEDIMIENTO 623 650	administración de gadolinio
+T8	ENFERMEDAD 699 727	colección purulenta epidural
+T9	ENFERMEDAD 1347 1364	herida quirúrgica
+T10	PROCEDIMIENTO 1409 1438	tratamiento anticonvulsivante
+T11	PROCEDIMIENTO 1456 1480	tomografía computarizada
+T12	ENFERMEDAD 1508 1526	colección subdural
+T13	PROCEDIMIENTO 1579 1606	administración de contraste
+T14	ENFERMEDAD 1829 1845	empiema subdural
+T15	ENFERMEDAD 1909 1948	colección subdural de aspecto purulento
+T16	ENFERMEDAD 2789 2860	recidiva de empiema subdural postquirúrgico por Propionibacterium acnés

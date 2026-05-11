@@ -1,0 +1,17 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	42 años
+T3	PROCEDIMIENTO 376 408	tomografía computarizada craneal
+T4	ENFERMEDAD 421 474	proceso expansivo que ocupaba hemifosa posterior dcha
+T5	ENFERMEDAD 479 485	lesión
+T6	PROCEDIMIENTO 587 616	resonancia magnética cerebral
+T7	PROCEDIMIENTO 646 670	tomografía computarizada
+T8	ENFERMEDAD 688 694	lesión
+T9	PROCEDIMIENTO 942 951	Gadolinio
+T10	ENFERMEDAD 973 985	hidrocefalia
+T11	PROCEDIMIENTO 1219 1230	RM cerebral
+T12	PROCEDIMIENTO 1260 1286	resección de la tumoración
+T13	ENFERMEDAD 1440 1463	Glioblastoma multiforme
+T14	PROCEDIMIENTO 1674 1710	Radioterapia focal en fosa posterior
+T15	ENFERMEDAD 1898 1904	Cancer
+T16	PROCEDIMIENTO 1991 2002	RM cerebral
+T17	ENFERMEDAD 2044 2062	recidiva del tumor

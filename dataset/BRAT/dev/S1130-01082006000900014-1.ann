@@ -1,0 +1,28 @@
+T1	EDAD 9 16	88 años
+T2	ENFERMEDAD 41 62	ictericia obstructiva
+T3	ENFERMEDAD 112 137	trombosis venosa profunda
+T4	ENFERMEDAD 139 153	ulcus duodenal
+T5	ENFERMEDAD 158 183	hemorragia digestiva alta
+T6	PROCEDIMIENTO 451 470	ecografía abdominal
+T7	ENFERMEDAD 515 559	dilatación de vía biliar intra-extrahepática
+T8	ENFERMEDAD 561 582	colédoco muy dilatado
+T9	ENFERMEDAD 667 675	litiasis
+T10	PROCEDIMIENTO 737 747	ecográfico
+T11	ENFERMEDAD 864 890	vesícula biliar distendida
+T12	PROCEDIMIENTO 1050 1085	colangiografía transparietohepática
+T13	ENFERMEDAD 1153 1191	dilatación de vía biliar intrahepática
+T14	ENFERMEDAD 1196 1289	moderada dilatación de colédoco secundario a obstrucción a nivel de porción distal de duodeno
+T15	ENFERMEDAD 1241 1289	obstrucción a nivel de porción distal de duodeno
+T16	PROCEDIMIENTO 1445 1459	colangiografía
+T17	ENFERMEDAD 1525 1547	obstrucción de catéter
+T18	ENFERMEDAD 1689 1720	neoplasia de cabeza de páncreas
+T19	ENFERMEDAD 2005 2023	sangrado digestivo
+T20	PROCEDIMIENTO 2193 2206	arteriografía
+T21	PROCEDIMIENTO 2282 2345	arteriografía selectiva de tronco celíaco y de arteria hepática
+T22	ENFERMEDAD 2365 2416	pseudoaneurisma de 1 cm en rama de arteria hepática
+T23	PROCEDIMIENTO 2437 2496	cateterización selectiva para introducción de coil metálico
+T24	ENFERMEDAD 2532 2580	tortuosidad de tronco celíaco y arteria hepática
+T25	PROCEDIMIENTO 2622 2666	arteriografía selectiva esplénica y hepática
+T26	ENFERMEDAD 2719 2776	pseudoaneurisma de rama intrahepática de arteria hepática
+T27	PROCEDIMIENTO 2799 2851	cateterización selectiva de rama con pseudoaneurisma
+T28	PROCEDIMIENTO 2854 2940	introducir coil metálico de 3-5 mm de diámetro consiguiéndose cierre de vaso sangrante

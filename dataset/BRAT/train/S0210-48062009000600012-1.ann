@@ -1,0 +1,28 @@
+T1	EDAD 27 34	56 años
+T2	ENFERMEDAD 101 122	tuberculosis pulmonar
+T3	ENFERMEDAD 280 345	hemorragia digestiva secundaria a un ulcus duodenal por H. Pylori
+T4	SEXO 336 337	H
+T5	ENFERMEDAD 721 733	colelitiasis
+T6	PROCEDIMIENTO 807 826	ecografía abdominal
+T7	ENFERMEDAD 950 965	cáncer de colón
+T8	PROCEDIMIENTO 1495 1513	R.T.U. de próstata
+T9	ENFERMEDAD 1810 1841	Hipertrofia Nodular de Próstata
+T10	ENFERMEDAD 2122 2129	linfoma
+T11	ENFERMEDAD 2131 2165	ca. de células pequeñas anaplásico
+T12	ENFERMEDAD 2172 2204	tumor neuroectodérmico primitivo
+T13	ENFERMEDAD 2488 2498	linfomas B
+T14	ENFERMEDAD 2542 2562	linfomas foliculares
+T15	ENFERMEDAD 2605 2654	Linfoma difuso de células pequeñas- medias tipo b
+T16	ENFERMEDAD 2687 2721	hiperplasia de benigna de próstata
+T17	ENFERMEDAD 2796 2816	infiltración tumoral
+T18	PROCEDIMIENTO 2818 2838	TAC tóraco-abdominal
+T19	PROCEDIMIENTO 2841 2844	PET
+T20	PROCEDIMIENTO 2852 2855	TAC
+T21	ENFERMEDAD 2871 2896	adenopatía laterocervical
+T22	ENFERMEDAD 2922 2962	adenopatía paratraqueal inferior derecha
+T23	PROCEDIMIENTO 2994 2997	PET
+T24	ENFERMEDAD 3026 3077	adenopatías mediastínicas (paratraqueales derechas)
+T25	ENFERMEDAD 3079 3127	ganglios inguinales y submandibulares izquierdos
+T26	PROCEDIMIENTO 3831 3834	TAC
+T27	PROCEDIMIENTO 3837 3840	PET
+T28	ENFERMEDAD 3876 3887	adenopatías

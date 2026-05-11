@@ -1,0 +1,19 @@
+T1	SEXO 15 20	varón
+T2	EDAD 24 31	40 años
+T3	ENFERMEDAD 100 123	reflujo gastroesofágico
+T4	ENFERMEDAD 390 403	nefrolitiasis
+T5	ENFERMEDAD 556 568	cólico renal
+T6	PROCEDIMIENTO 832 851	ecografía abdominal
+T7	ENFERMEDAD 882 895	hidronefrosis
+T8	PROCEDIMIENTO 1214 1217	ECG
+T9	PROCEDIMIENTO 1247 1267	radiografía de tórax
+T10	PROCEDIMIENTO 1571 1590	TAC abdominopélvica
+T11	ENFERMEDAD 1886 1899	hidronefrosis
+T12	ENFERMEDAD 1912 1918	lesión
+T13	ENFERMEDAD 1957 1968	adenopatías
+T14	ENFERMEDAD 1972 1980	lesiones
+T15	PROCEDIMIENTO 2093 2152	biopsia trucut de masa retroperitoneal guiada por ecografía
+T16	ENFERMEDAD 2690 2726	tumor germinal tipo seminoma clásico
+T17	PROCEDIMIENTO 2749 2768	ecografía de testes
+T18	ENFERMEDAD 2792 2816	teste derecho una lesión
+T19	ENFERMEDAD 3023 3039	tumor testicular

@@ -1,0 +1,7 @@
+T1	EDAD 12 19	58 años
+T2	ENFERMEDAD 161 178	sinusitis maxilar
+T3	ENFERMEDAD 614 644	desprendimiento seroso macular
+T4	ENFERMEDAD 969 1040	lesiones eritematosas dolorosas limitadas a las extremidades inferiores
+T5	ENFERMEDAD 1017 1071	extremidades inferiores compatibles con eritema nodoso
+T6	PROCEDIMIENTO 1201 1221	radiografía de tórax
+T7	PROCEDIMIENTO 1237 1269	radiografía de senos paranasales

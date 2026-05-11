@@ -1,0 +1,8 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 17	18 meses
+T3	PROCEDIMIENTO 498 514	radiografía ósea
+T4	PROCEDIMIENTO 534 554	ecografía de caderas
+T5	ENFERMEDAD 649 675	artritis séptica de cadera
+T6	ENFERMEDAD 743 769	líquido sinovial purulento
+T7	ENFERMEDAD 970 986	artritis séptica
+T8	PROCEDIMIENTO 1844 1862	técnicas de imagen

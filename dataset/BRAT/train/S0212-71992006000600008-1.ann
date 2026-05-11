@@ -1,0 +1,10 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	73 años
+T3	PROCEDIMIENTO 920 923	ECG
+T4	PROCEDIMIENTO 943 963	radiografía de tórax
+T5	ENFERMEDAD 981 994	cardiomegalia
+T6	ENFERMEDAD 1094 1120	angina de esfuerzo estable
+T7	PROCEDIMIENTO 1172 1186	ecocardiograma
+T8	ENFERMEDAD 1344 1360	estenosis mitral
+T9	PROCEDIMIENTO 1460 1477	angiográficamente
+T10	ENFERMEDAD 1513 1529	mixoma auricular

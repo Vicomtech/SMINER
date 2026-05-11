@@ -1,0 +1,13 @@
+T1	SEXO 27 32	mujer
+T2	EDAD 36 43	67 años
+T3	ENFERMEDAD 111 133	hematuria macroscópica
+T4	PROCEDIMIENTO 448 467	TC abdómino-pélvico
+T5	ENFERMEDAD 504 552	vejiga completamente ocupada por un gran coágulo
+T6	ENFERMEDAD 545 560	coágulo vesical
+T7	ENFERMEDAD 563 602	ureterohidronefrosis bilateral moderada
+T8	ENFERMEDAD 1359 1414	problema obstructivo producido por la ocupación vesical
+T9	PROCEDIMIENTO 1470 1522	nefrostomía percutánea bilateral eco y radiodirigida
+T10	PROCEDIMIENTO 1551 1571	posición de Valdivia
+T11	PROCEDIMIENTO 1573 1631	colocando sendos catéteres 8 Ch a través de cáliz inferior
+T12	PROCEDIMIENTO 2026 2066	endoscópica vesical con toma de biopsias
+T13	ENFERMEDAD 2463 2469	lesión

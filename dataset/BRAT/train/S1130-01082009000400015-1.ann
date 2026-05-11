@@ -1,0 +1,9 @@
+T1	SEXO 9 14	varón
+T2	EDAD 18 25	69 años
+T3	PROCEDIMIENTO 360 379	ecografía abdominal
+T4	ENFERMEDAD 390 416	vesícula biliar distendida
+T5	ENFERMEDAD 429 484	dilatación de las vías biliares intra- y extrahepáticas
+T6	ENFERMEDAD 496 609	formación quística de paredes finas y morfología tubular ocupando desde hipocondrio izquierdo hasta vacío derecho
+T7	PROCEDIMIENTO 697 700	TAC
+T8	PROCEDIMIENTO 706 709	RMN
+T9	ENFERMEDAD 892 915	infiltración neoplásica

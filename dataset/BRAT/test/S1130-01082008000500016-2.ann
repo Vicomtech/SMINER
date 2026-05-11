@@ -1,0 +1,12 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	66 años
+T3	ENFERMEDAD 177 217	hemorragia digestiva en forma de melenas
+T4	ENFERMEDAD 510 523	hepatomegalia
+T5	PROCEDIMIENTO 699 711	TC abdominal
+T6	ENFERMEDAD 826 829	CHC
+T7	PROCEDIMIENTO 834 876	radiología convencional de pelvis y cadera
+T8	PROCEDIMIENTO 985 1001	gammagrafía ósea
+T9	ENFERMEDAD 1176 1200	lesión en cuello femoral
+T10	ENFERMEDAD 1228 1245	metástasis de CHC
+T11	ENFERMEDAD 1287 1301	tumor primario
+T12	ENFERMEDAD 1477 1511	fractura patológica subtrocantérea

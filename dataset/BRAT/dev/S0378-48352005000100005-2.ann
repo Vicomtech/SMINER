@@ -1,0 +1,9 @@
+T1	EDAD 22 29	47 años
+T2	ENFERMEDAD 77 113	carcinoma ductal infiltrante de mama
+T3	PROCEDIMIENTO 273 285	radioterapia
+T4	ENFERMEDAD 331 353	recidiva ósea cervical
+T5	ENFERMEDAD 521 575	progresión tumoral ósea y ganglionar (supraclavicular)
+T6	PROCEDIMIENTO 1078 1094	gammagrafía ósea
+T7	ENFERMEDAD 1132 1158	adenopatía supraclavicular
+T8	ENFERMEDAD 1263 1278	progresión ósea
+T9	ENFERMEDAD 1263 1289	progresión ósea y hepática

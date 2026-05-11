@@ -1,0 +1,12 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	23 años
+T3	ENFERMEDAD 42 93	vejiga hiperrefléxica secundaria a mielomeningocele
+T4	ENFERMEDAD 77 93	mielomeningocele
+T5	ENFERMEDAD 144 156	hidrocefalia
+T6	ENFERMEDAD 313 340	pielonefritis de repetición
+T7	PROCEDIMIENTO 381 392	cistografía
+T8	ENFERMEDAD 482 504	reflujo vesicoureteral
+T9	PROCEDIMIENTO 574 585	cistografía
+T10	PROCEDIMIENTO 612 631	estudio urodinámico
+T11	ENFERMEDAD 1020 1033	pielonefritis
+T12	PROCEDIMIENTO 1038 1049	cistografía

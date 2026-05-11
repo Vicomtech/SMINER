@@ -1,0 +1,18 @@
+T1	SEXO 9 14	varón
+T2	EDAD 16 23	17 años
+T3	ENFERMEDAD 124 160	lesión a nivel del ángulo mandibular
+T4	PROCEDIMIENTO 186 218	teleradiografía lateral cervical
+T5	PROCEDIMIENTO 717 749	estudio radiológico convencional
+T6	PROCEDIMIENTO 1274 1304	tomografía axial computarizada
+T7	ENFERMEDAD 1320 1326	lesión
+T8	PROCEDIMIENTO 1558 1690	adquisición de las imágenes fue procesada con el software Dentascan®, obteniéndose reconstrucciones axiales, panorex y transversales
+T9	ENFERMEDAD 1860 1886	odontoma complejo inmaduro
+T10	ENFERMEDAD 1888 1915	fibroodontoma ameloblástico
+T11	ENFERMEDAD 1917 1958	tumor odontogénico epitelial calcificante
+T12	ENFERMEDAD 1961 2003	quiste odontogénico epitelial calcificante
+T13	PROCEDIMIENTO 2018 2037	estudio radiológico
+T14	ENFERMEDAD 2644 2650	lesión
+T15	ENFERMEDAD 2666 2727	odontoma en formación con presencia de cambios ameloblásticas
+T16	ENFERMEDAD 3383 3402	fractura patológica
+T17	ENFERMEDAD 3626 3653	Fibroodontoma Ameloblástico
+T18	ENFERMEDAD 3724 3730	lesión

@@ -1,0 +1,7 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	57 años
+T3	ENFERMEDAD 70 105	carcinoma de células transicionales
+T4	ENFERMEDAD 229 254	carcinoma in situ vesical
+T5	ENFERMEDAD 363 382	prolapso del estoma
+T6	PROCEDIMIENTO 481 501	TAC toraco-abdominal
+T7	ENFERMEDAD 853 873	infiltración tumoral

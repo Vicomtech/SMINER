@@ -1,0 +1,12 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	57 años
+T3	ENFERMEDAD 77 110	paraganglioma de cuerpo carotídeo
+T4	ENFERMEDAD 190 196	lesión
+T5	PROCEDIMIENTO 450 497	tomografía computarizada con medio de contraste
+T6	PROCEDIMIENTO 656 667	angiografía
+T7	ENFERMEDAD 718 724	lesión
+T8	ENFERMEDAD 914 947	paraganglioma de cuerpo carotídeo
+T9	ENFERMEDAD 972 978	lesión
+T10	ENFERMEDAD 1148 1154	lesión
+T11	ENFERMEDAD 1264 1270	lesión
+T12	ENFERMEDAD 1712 1745	paraganglioma de cuerpo carotídeo

@@ -1,0 +1,21 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	83 años
+T3	ENFERMEDAD 38 59	neoplasia de próstata
+T4	PROCEDIMIENTO 72 84	radioterapia
+T5	ENFERMEDAD 86 102	proctitis rádica
+T6	ENFERMEDAD 145 160	hernia de hiato
+T7	ENFERMEDAD 163 183	ulcus gastroduodenal
+T8	ENFERMEDAD 297 310	neumoconiosis
+T9	ENFERMEDAD 566 578	traumatismos
+T10	ENFERMEDAD 806 817	adenopatías
+T11	PROCEDIMIENTO 875 893	electrocardiograma
+T12	PROCEDIMIENTO 937 959	estudio de coagulación
+T13	PROCEDIMIENTO 1078 1105	radiografía simple de tórax
+T14	PROCEDIMIENTO 1160 1182	radiografía de abdomen
+T15	ENFERMEDAD 1190 1214	neumoperitoneo bilateral
+T16	ENFERMEDAD 1295 1317	obstrucción intestinal
+T17	PROCEDIMIENTO 1331 1384	tomografía axial computerizada (TAC) tóraco-abdominal
+T18	PROCEDIMIENTO 1363 1366	TAC
+T19	ENFERMEDAD 1412 1490	segmento de intestino delgado con una disección de su pared por gas intramural
+T20	ENFERMEDAD 1505 1563	gas en los vasos mesentéricos subsidiarios y la vena porta
+T21	ENFERMEDAD 1567 1591	neumoperitoneo bilateral

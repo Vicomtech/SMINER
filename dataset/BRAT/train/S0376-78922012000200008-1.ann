@@ -1,0 +1,12 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	46 años
+T3	ENFERMEDAD 125 181	carcinoma ductal infiltrante en cuadrante súpero-externo
+T4	ENFERMEDAD 220 241	metástasis ganglionar
+T5	ENFERMEDAD 1274 1297	cicatriz de mastectomía
+T6	ENFERMEDAD 1600 1608	cicatriz
+T7	PROCEDIMIENTO 1859 1876	pruebas de imagen
+T8	ENFERMEDAD 1934 1950	tumores malignos
+T9	PROCEDIMIENTO 2002 2013	mamografías
+T10	PROCEDIMIENTO 2026 2045	ecografías mamarias
+T11	PROCEDIMIENTO 2207 2224	ecografía mamaria
+T12	PROCEDIMIENTO 2410 2412	RM

@@ -1,0 +1,20 @@
+T1	SEXO 9 14	varón
+T2	EDAD 18 25	77 años
+T3	PROCEDIMIENTO 268 286	electrocardiograma
+T4	ENFERMEDAD 356 388	dilatación de aurícula izquierda
+T5	ENFERMEDAD 391 411	bloqueo bifascicular
+T6	ENFERMEDAD 416 439	bloqueo de rama derecha
+T7	ENFERMEDAD 442 471	hemibloqueo de rama izquierda
+T8	PROCEDIMIENTO 479 499	radiografía de tórax
+T9	ENFERMEDAD 545 575	ateromatosis a nivel de cayado
+T10	ENFERMEDAD 692 709	enfisema pulmonar
+T11	PROCEDIMIENTO 771 809	estudio ecocardiográfico transtorácico
+T12	PROCEDIMIENTO 1214 1254	ecocardiografía de estrés con dobutamina
+T13	ENFERMEDAD 1404 1428	vasculopatía del injerto
+T14	PROCEDIMIENTO 1444 1473	coronariografía mediante TCDF
+T15	PROCEDIMIENTO 1564 1606	Se administraron 70 ml de contraste yodado
+T16	PROCEDIMIENTO 2133 2176	función ventricular izquierda mediante TCDF
+T17	PROCEDIMIENTO 2232 2247	ecocardiografía
+T18	PROCEDIMIENTO 2441 2466	ecocardiografía de estrés
+T19	PROCEDIMIENTO 2510 2551	coronariografía no invasiva mediante TCDF
+T20	PROCEDIMIENTO 2632 2647	coronariografía

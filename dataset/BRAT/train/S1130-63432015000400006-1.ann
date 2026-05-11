@@ -1,0 +1,10 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	82 años
+T3	ENFERMEDAD 265 298	carcinoma epidermoide orofaríngeo
+T4	ENFERMEDAD 677 715	neumonía bilo-bar por broncoaspiración
+T5	ENFERMEDAD 699 715	broncoaspiración
+T6	ENFERMEDAD 887 926	sangrado asociado a tumoración faríngea
+T7	PROCEDIMIENTO 2050 2078	ecocardiograma transtorácico
+T8	ENFERMEDAD 2091 2103	endocarditis
+T9	PROCEDIMIENTO 4568 4588	radiografía de tórax
+T10	ENFERMEDAD 4605 4620	derrame pleural

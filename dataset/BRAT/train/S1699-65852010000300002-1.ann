@@ -1,0 +1,10 @@
+T1	SEXO 22 31	masculino
+T2	EDAD 36 43	32 años
+T3	ENFERMEDAD 147 184	pérdida del incisivo central superior
+T4	PROCEDIMIENTO 197 215	examen radiológico
+T5	PROCEDIMIENTO 217 234	ortopantomografía
+T6	ENFERMEDAD 247 272	quiste radicular residual
+T7	ENFERMEDAD 447 453	quiste
+T8	ENFERMEDAD 477 489	defecto óseo
+T9	ENFERMEDAD 1384 1400	quiste radicular
+T10	ENFERMEDAD 1601 1613	defecto óseo

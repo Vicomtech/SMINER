@@ -1,0 +1,14 @@
+T1	SEXO 42 47	mujer
+T2	EDAD 51 58	30 años
+T3	ENFERMEDAD 533 549	ptosis palpebral
+T4	PROCEDIMIENTO 866 903	tomografía computarizada (TC) craneal
+T5	PROCEDIMIENTO 892 894	TC
+T6	ENFERMEDAD 930 945	lesión quística
+T7	PROCEDIMIENTO 1043 1077	resonancia magnética (RM) cerebral
+T8	PROCEDIMIENTO 1065 1067	RM
+T9	ENFERMEDAD 1250 1256	lesión
+T10	ENFERMEDAD 1567 1598	esclerosis del hueso esfenoidal
+T11	ENFERMEDAD 2013 2038	quiste óseo aneurismático
+T12	PROCEDIMIENTO 2046 2048	RM
+T13	ENFERMEDAD 2136 2199	lesión residual en ambas regiones laterales y celdas etmoidales
+T14	PROCEDIMIENTO 2204 2233	exploración neuroftalmológica

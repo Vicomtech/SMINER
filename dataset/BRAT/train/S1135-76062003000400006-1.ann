@@ -1,0 +1,22 @@
+T1	SEXO 34 39	varón
+T2	EDAD 43 50	62 años
+T3	ENFERMEDAD 323 339	infarto inferior
+T4	PROCEDIMIENTO 785 815	Tomografía Axial Computerizada
+T5	PROCEDIMIENTO 817 820	TAC
+T6	ENFERMEDAD 836 853	disección aórtica
+T7	ENFERMEDAD 876 885	embolismo
+T8	PROCEDIMIENTO 960 972	TAC de Tórax
+T9	ENFERMEDAD 988 1015	patología en aorta torácica
+T10	PROCEDIMIENTO 1018 1050	ecografía de miembros inferiores
+T11	ENFERMEDAD 1074 1109	oclusión bilateral a nivel popliteo
+T12	ENFERMEDAD 1983 1996	cardiomegalia
+T13	ENFERMEDAD 2034 2074	ventrículo izquierdo estaba hipertrófico
+T14	ENFERMEDAD 2230 2237	infarto
+T15	ENFERMEDAD 2344 2468	aorta torácica presenta una gran placa arterioesclerótica rota, con una hemorragia intraplaca y material trombótico adherido
+T16	ENFERMEDAD 2495 2571	endotelio de la aorta abdominal está ocupado por material hemático coagulado
+T17	ENFERMEDAD 2597 2631	hígado exhibía aspecto esteatósico
+T18	PROCEDIMIENTO 2636 2662	examen del hígado y pulmón
+T19	ENFERMEDAD 2706 2716	esteatosis
+T20	ENFERMEDAD 2719 2733	edema pulmonar
+T21	ENFERMEDAD 2743 2882	arteriolas encargadas de irrigar la musculatura esquelética de las piernas, se advierten numerosos émbolos procedentes de placas de ateroma
+T22	ENFERMEDAD 2969 3113	riñones presentan necrosis tubular aguda, pigmento mioglobínico en túbulos y émbolos en arteriolas procedentes de la rotura de placas de ateroma

@@ -1,0 +1,13 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	71 años
+T3	ENFERMEDAD 66 107	dermatitis en cara, tronco y extremidades
+T4	PROCEDIMIENTO 391 411	marcadores tumorales
+T5	PROCEDIMIENTO 417 420	TAC
+T6	ENFERMEDAD 457 466	neoplasia
+T7	PROCEDIMIENTO 911 926	electromiograma
+T8	PROCEDIMIENTO 934 954	resonancia magnética
+T9	ENFERMEDAD 992 1053	miopatía inflamatoria en musculatura proximal de extremidades
+T10	PROCEDIMIENTO 1058 1070	esofagograma
+T11	PROCEDIMIENTO 1241 1257	estudio pulmonar
+T12	PROCEDIMIENTO 1263 1277	ecocardiograma
+T13	ENFERMEDAD 2816 2845	placa eritematosa pruriginosa

@@ -1,0 +1,12 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	42 años
+T3	ENFERMEDAD 80 105	fractura de meseta tibial
+T4	ENFERMEDAD 224 254	infección de herida quirúrgica
+T5	ENFERMEDAD 279 299	osteomielitis tibial
+T6	ENFERMEDAD 4764 4803	luxarse el espaciador colocado en fémur
+T7	ENFERMEDAD 5182 5195	osteomielitis
+T8	ENFERMEDAD 5206 5218	endocarditis
+T9	ENFERMEDAD 5221 5237	absceso cerebral
+T10	PROCEDIMIENTO 5508 5519	TAC craneal
+T11	PROCEDIMIENTO 5559 5570	TAC craneal
+T12	ENFERMEDAD 5587 5629	infarto cerebral parietal derecho subagudo

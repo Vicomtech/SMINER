@@ -1,0 +1,14 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	36 años
+T3	ENFERMEDAD 742 759	lesiones cutáneas
+T4	ENFERMEDAD 763 774	adenopatías
+T5	PROCEDIMIENTO 1149 1183	estudio de liquido cefalorraquídeo
+T6	PROCEDIMIENTO 1191 1213	estudio de coagulación
+T7	ENFERMEDAD 1608 1612	lúes
+T8	PROCEDIMIENTO 1669 1687	electrocardiograma
+T9	PROCEDIMIENTO 1689 1692	ECG
+T10	PROCEDIMIENTO 1695 1715	radiografía de tórax
+T11	PROCEDIMIENTO 1717 1773	resonancia magnetica (RM) cerebral, torácica y abdominal
+T12	PROCEDIMIENTO 1739 1741	RM
+T13	ENFERMEDAD 3692 3746	nervio sural izquierdo, que mostró degeneración axonal
+T14	ENFERMEDAD 3801 3823	infarto por vasculitis

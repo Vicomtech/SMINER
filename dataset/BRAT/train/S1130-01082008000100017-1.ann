@@ -1,0 +1,18 @@
+T1	EDAD 35 42	30 años
+T2	ENFERMEDAD 93 102	angiodema
+T3	ENFERMEDAD 276 290	esplenomegalia
+T4	ENFERMEDAD 293 306	hepatomegalia
+T5	ENFERMEDAD 877 888	hidatidosis
+T6	PROCEDIMIENTO 1126 1145	ecografía abdominal
+T7	ENFERMEDAD 1205 1219	esplenomegalia
+T8	ENFERMEDAD 1244 1270	varices en hilio esplénico
+T9	ENFERMEDAD 1326 1344	varices en esófago
+T10	ENFERMEDAD 1375 1405	mucosa gástrica muy congestiva
+T11	ENFERMEDAD 1446 1473	varices en cardias gástrico
+T12	ENFERMEDAD 1543 1580	rectitis petequial con pequeño pólipo
+T13	ENFERMEDAD 1652 1736	rectales evidencian un infiltrado inflamatorio mixto con formación focal de abscesos
+T14	ENFERMEDAD 2065 2103	esquistosomiasis con afectación rectal
+T15	ENFERMEDAD 2065 2114	esquistosomiasis con afectación rectal y hepática
+T16	PROCEDIMIENTO 2342 2361	ecografía abdominal
+T17	ENFERMEDAD 2429 2452	varices esofagogátricas
+T18	PROCEDIMIENTO 2466 2477	ecográficos

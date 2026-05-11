@@ -1,0 +1,18 @@
+T1	EDAD 12 19	20 años
+T2	PROCEDIMIENTO 134 165	estudio de marcadores tumorales
+T3	PROCEDIMIENTO 204 234	tomografía axial computerizada
+T4	PROCEDIMIENTO 236 239	TAC
+T5	ENFERMEDAD 371 376	tumor
+T6	ENFERMEDAD 439 451	masa tumoral
+T7	ENFERMEDAD 484 539	infiltración del polo superior y segmento medio renales
+T8	ENFERMEDAD 543 586	afectación del seno y sistema pielocalicial
+T9	ENFERMEDAD 612 666	invasión vascular linfática tumoral en el tejido renal
+T10	ENFERMEDAD 686 728	Metástasis medular de glándula suprarrenal
+T11	ENFERMEDAD 730 802	invasión de la grasa perirrenal y nódulos de la cadena interaórtico cava
+T12	ENFERMEDAD 998 1047	tumor desmoplásico de células pequeñas y redondas
+T13	PROCEDIMIENTO 1253 1312	estudio citogenético de la translocación t(11;22) (p13;q12)
+T14	PROCEDIMIENTO 1280 1396	translocación t(11;22) (p13;q12) que implica a los genes EWS1 y WT1 mediante hibridación in situ fluorescente (FISH)
+T15	ENFERMEDAD 2270 2305	infiltración tumoral en médula ósea
+T16	PROCEDIMIENTO 2352 2355	TAC
+T17	ENFERMEDAD 2372 2377	tumor
+T18	ENFERMEDAD 2380 2399	metástasis hepática

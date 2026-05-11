@@ -1,0 +1,14 @@
+T1	SEXO 20 25	mujer
+T2	EDAD 29 36	36 años
+T3	EDAD 67 83	25 a los 33 años
+T4	EDAD 261 268	27 años
+T5	EDAD 499 506	32 años
+T6	EDAD 1045 1052	28 años
+T7	ENFERMEDAD 1642 1657	úlcera duodenal
+T8	EDAD 1664 1671	35 años
+T9	ENFERMEDAD 3887 3900	daño cerebral
+T10	PROCEDIMIENTO 3902 3913	Neuroimagen
+T11	PROCEDIMIENTO 3944 4047	resonancia magnética (RM) axial y coronal después de una inyección de contraste medio (gadolinium-DTPA)
+T12	PROCEDIMIENTO 3966 3968	RM
+T13	PROCEDIMIENTO 4083 4085	RM
+T14	ENFERMEDAD 4156 4172	atrofia cerebral

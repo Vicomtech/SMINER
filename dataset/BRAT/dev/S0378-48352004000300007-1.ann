@@ -1,0 +1,26 @@
+T1	SEXO 35 40	varón
+T2	EDAD 44 51	50 años
+T3	ENFERMEDAD 362 389	osteomielitis del trocánter
+T4	PROCEDIMIENTO 404 424	radiología de pelvis
+T5	ENFERMEDAD 442 476	lesión lítica en la cabeza femoral
+T6	PROCEDIMIENTO 502 511	TAC, 99Tc
+T7	PROCEDIMIENTO 514 530	67Ga gammagrafía
+T8	ENFERMEDAD 567 601	afectación linfoproliferativa ósea
+T9	ENFERMEDAD 636 638	LH
+T10	ENFERMEDAD 724 783	masa adenopática de 7 cms de diámetro en la axila izquierda
+T11	ENFERMEDAD 786 820	adenopatías bilaterales inguinales
+T12	ENFERMEDAD 1074 1100	LH tipo esclerosis nodular
+T13	ENFERMEDAD 1449 1488	fibrosis asociada a infiltración por LH
+T14	PROCEDIMIENTO 1493 1496	TAC
+T15	ENFERMEDAD 1506 1539	adenopatías en la axila izquierda
+T16	ENFERMEDAD 1506 1558	adenopatías en la axila izquierda, supraclaviculares
+T17	ENFERMEDAD 1506 1570	adenopatías en la axila izquierda, supraclaviculares, mediastino
+T18	ENFERMEDAD 1506 1586	adenopatías en la axila izquierda, supraclaviculares, mediastino, retroperitoneo
+T19	ENFERMEDAD 1506 1594	adenopatías en la axila izquierda, supraclaviculares, mediastino, retroperitoneo, pelvis
+T20	ENFERMEDAD 1506 1603	adenopatías en la axila izquierda, supraclaviculares, mediastino, retroperitoneo, pelvis e ingles
+T21	ENFERMEDAD 1728 1751	adenopatías periféricas
+T22	PROCEDIMIENTO 1866 1869	TAC
+T23	ENFERMEDAD 1884 1922	esclerosis de la pala ilíaca izquierda
+T24	ENFERMEDAD 1981 1983	LH
+T25	PROCEDIMIENTO 1989 2012	gammagrafía con 67Galio
+T26	PROCEDIMIENTO 2108 2143	RT (36 Gy) sobre el fémur izquierdo

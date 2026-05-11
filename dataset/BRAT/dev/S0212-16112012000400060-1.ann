@@ -1,0 +1,11 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	31 años
+T3	PROCEDIMIENTO 1362 1391	radiografía simple de abdomen
+T4	PROCEDIMIENTO 2239 2263	Tomografía Computarizada
+T5	ENFERMEDAD 2276 2295	dilatación gástrica
+T6	ENFERMEDAD 2371 2389	compresión aórtica
+T7	ENFERMEDAD 2400 2419	dilatación gástrica
+T8	PROCEDIMIENTO 3008 3010	TC
+T9	ENFERMEDAD 3322 3360	hipo-perfusión de vísceras abdominales
+T10	ENFERMEDAD 3470 3489	isquemia intestinal
+T11	ENFERMEDAD 3511 3549	síndrome isquemiareperfusión abdominal

@@ -1,0 +1,19 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	64 años
+T3	PROCEDIMIENTO 475 496	exploración abdominal
+T4	PROCEDIMIENTO 879 888	ecografía
+T5	ENFERMEDAD 977 1006	vesícula biliar era hidrópica
+T6	ENFERMEDAD 1013 1021	litiasis
+T7	PROCEDIMIENTO 1139 1142	TAC
+T8	ENFERMEDAD 1189 1223	dilatación del conducto de Wirsung
+T9	ENFERMEDAD 1238 1249	adenopatías
+T10	PROCEDIMIENTO 1254 1273	colangiorresonancia
+T11	ENFERMEDAD 1325 1333	ampuloma
+T12	ENFERMEDAD 1432 1453	ictericia obstructiva
+T13	ENFERMEDAD 2290 2314	infiltrar pared duodenal
+T14	ENFERMEDAD 2499 2506	tumores
+T15	ENFERMEDAD 2618 2625	tumores
+T16	ENFERMEDAD 2639 2653	tumor duodenal
+T17	ENFERMEDAD 2726 2752	adenocarcinoma pancreático
+T18	PROCEDIMIENTO 3325 3351	exploraciones radiológicas
+T19	ENFERMEDAD 3445 3464	recidiva neoplásica

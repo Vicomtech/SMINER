@@ -1,0 +1,10 @@
+T1	EDAD 35 42	20 años
+T2	PROCEDIMIENTO 657 676	ecografía abdominal
+T3	PROCEDIMIENTO 811 864	tomografía axial computarizada (TAC) abdómino-pélvica
+T4	PROCEDIMIENTO 843 846	TAC
+T5	PROCEDIMIENTO 1111 1114	TAC
+T6	PROCEDIMIENTO 1127 1137	cavografía
+T7	ENFERMEDAD 1268 1307	paraganglioma del órgano de Zuckerkandl
+T8	ENFERMEDAD 1524 1539	tumor intracava
+T9	ENFERMEDAD 1761 1774	paraganglioma
+T10	PROCEDIMIENTO 1899 1924	gammagrafía con 123I-MIBG

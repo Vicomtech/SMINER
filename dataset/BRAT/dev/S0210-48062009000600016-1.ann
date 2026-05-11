@@ -1,0 +1,10 @@
+T1	SEXO 4 9	mujer
+T2	EDAD 13 20	60 años
+T3	ENFERMEDAD 90 119	tumor renal del polo inferior
+T4	ENFERMEDAD 170 223	adherencias peritumorales paraaórticas y al mesocolon
+T5	ENFERMEDAD 467 500	carcinoma renal de células claras
+T6	PROCEDIMIENTO 862 880	estudios de imagen
+T7	ENFERMEDAD 894 924	ascitis de distribución difusa
+T8	ENFERMEDAD 943 958	ascitis quilosa
+T9	PROCEDIMIENTO 1493 1513	ecografía de abdomen
+T10	PROCEDIMIENTO 1595 1614	ecografía abdominal

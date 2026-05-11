@@ -1,0 +1,23 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	52 años
+T3	ENFERMEDAD 133 158	válvula aórtica bicúspide
+T4	ENFERMEDAD 221 266	diverticulitis de sigma aguda con perforación
+T5	ENFERMEDAD 269 280	peritonitis
+T6	ENFERMEDAD 329 376	trombosis venosa profunda (TVP) fémoro-poplítea
+T7	ENFERMEDAD 356 359	TVP
+T8	PROCEDIMIENTO 2020 2038	electrocardiograma
+T9	PROCEDIMIENTO 2058 2072	ecocardiograma
+T10	ENFERMEDAD 2091 2116	válvula aórtica bicúspide
+T11	PROCEDIMIENTO 2144 2164	radiografía de tórax
+T12	PROCEDIMIENTO 2332 2368	gammagrafía de ventilación/perfusión
+T13	PROCEDIMIENTO 2386 2411	angiotomografia computada
+T14	PROCEDIMIENTO 2686 2706	radiografía de tórax
+T15	PROCEDIMIENTO 2950 2970	volúmenes pulmonares
+T16	PROCEDIMIENTO 2973 2981	difusión
+T17	PROCEDIMIENTO 3090 3146	tomografía axial computada con cortes de alta resolución
+T18	PROCEDIMIENTO 3148 3153	TACAR
+T19	PROCEDIMIENTO 3327 3330	LBA
+T20	ENFERMEDAD 3715 3734	hemorragia pulmonar
+T21	PROCEDIMIENTO 3901 3921	radiografía de tórax
+T22	PROCEDIMIENTO 3959 3967	difusión
+T23	PROCEDIMIENTO 4025 4029	TACA

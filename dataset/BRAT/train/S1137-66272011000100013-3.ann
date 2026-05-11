@@ -1,0 +1,9 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	45 años
+T3	ENFERMEDAD 75 84	silicosis
+T4	ENFERMEDAD 99 102	FMP
+T5	ENFERMEDAD 155 176	Tuberculosis pulmonar
+T6	ENFERMEDAD 611 657	coágulo en bronquio de lóbulo superior derecho
+T7	PROCEDIMIENTO 662 665	TAC
+T8	ENFERMEDAD 915 953	engrosamiento pleural nodular y difuso
+T9	PROCEDIMIENTO 1142 1186	embolización de arterias bronquiales del LSI

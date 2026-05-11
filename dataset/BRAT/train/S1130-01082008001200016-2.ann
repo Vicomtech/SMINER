@@ -1,0 +1,9 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	28 años
+T3	PROCEDIMIENTO 97 99	TC
+T4	ENFERMEDAD 171 201	metástasis hepáticas bilobares
+T5	ENFERMEDAD 296 332	tumor formado por células fusiformes
+T6	ENFERMEDAD 423 427	GANT
+T7	PROCEDIMIENTO 506 508	TC
+T8	PROCEDIMIENTO 557 602	reducción parcial de las metástasis hepáticas
+T9	ENFERMEDAD 582 602	metástasis hepáticas

@@ -1,0 +1,17 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	27 años
+T3	EDAD 112 119	18 años
+T4	EDAD 220 226	6 años
+T5	ENFERMEDAD 236 293	Fusión a nivel de cuerpos vertebrales de columna cervical
+T6	ENFERMEDAD 295 467	osificaciones múltiples a nivel de musculatura paravertebral cervical, dorsal, lumbar, cintura escapular bilateral, articulaciones coxofemorales, muslos, rodillas y abdomen
+T7	ENFERMEDAD 619 719	exostosis a nivel de rodilla derecha, y en la primera articulación metatarsofalángica bilateralmente
+T8	ENFERMEDAD 723 745	Otosclerosis bilateral
+T9	PROCEDIMIENTO 1344 1355	TC torácico
+T10	ENFERMEDAD 1497 1510	Cardiomegalia
+T11	PROCEDIMIENTO 1514 1526	TC abdominal
+T12	PROCEDIMIENTO 1761 1764	PFR
+T13	ENFERMEDAD 2397 2424	osificaciones heterotópicas
+T14	ENFERMEDAD 2568 2592	nuevas formaciones óseas
+T15	ENFERMEDAD 2618 2636	traumatismos leves
+T16	ENFERMEDAD 2789 2804	neo-osificación
+T17	PROCEDIMIENTO 3666 3668	Rx

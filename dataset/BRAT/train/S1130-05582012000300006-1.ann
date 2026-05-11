@@ -1,0 +1,13 @@
+T1	SEXO 16 25	masculino
+T2	EDAD 29 36	22 años
+T3	ENFERMEDAD 530 541	adenopatías
+T4	ENFERMEDAD 679 745	desdentamiento parcial por ausencia de canino y molares inferiores
+T5	ENFERMEDAD 706 745	ausencia de canino y molares inferiores
+T6	PROCEDIMIENTO 979 1001	radiografía panorámica
+T7	ENFERMEDAD 1027 1033	lesión
+T8	ENFERMEDAD 1299 1305	lesión
+T9	PROCEDIMIENTO 1505 1508	TAC
+T10	ENFERMEDAD 1743 1749	lesión
+T11	ENFERMEDAD 1819 1825	lesión
+T12	ENFERMEDAD 2478 2483	tumor
+T13	PROCEDIMIENTO 3095 3140	controles periódicos clínicos y radiográficos

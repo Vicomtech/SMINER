@@ -1,0 +1,14 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	33 años
+T3	ENFERMEDAD 82 114	lesión pigmentada en iris de ojo
+T4	ENFERMEDAD 193 219	miopía media en ambos ojos
+T5	PROCEDIMIENTO 594 605	gonioscopia
+T6	ENFERMEDAD 655 663	lesiones
+T7	PROCEDIMIENTO 853 883	Tomografia Axial Computarizada
+T8	PROCEDIMIENTO 885 888	TAC
+T9	ENFERMEDAD 1138 1167	melanocitoma de cuerpo ciliar
+T10	ENFERMEDAD 1370 1415	erosión corneal por uso de lentes de contacto
+T11	ENFERMEDAD 1441 1458	inflamación en CA
+T12	ENFERMEDAD 1620 1647	glaucoma melanocitomalítico
+T13	ENFERMEDAD 1745 1757	masa tumoral
+T14	ENFERMEDAD 2082 2094	melanocitoma

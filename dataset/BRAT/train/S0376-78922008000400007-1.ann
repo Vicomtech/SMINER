@@ -1,0 +1,15 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	26 años
+T3	ENFERMEDAD 57 71	cáncer mamario
+T4	ENFERMEDAD 118 138	fibroadenoma en mama
+T5	ENFERMEDAD 310 316	cáncer
+T6	PROCEDIMIENTO 449 458	ecografía
+T7	PROCEDIMIENTO 461 471	mamografía
+T8	PROCEDIMIENTO 492 524	estudios genéticos de BRCA 1 ó 2
+T9	ENFERMEDAD 891 927	dehiscencia de herida en ambas mamas
+T10	ENFERMEDAD 1097 1104	heridas
+T11	PROCEDIMIENTO 1285 1313	mamario tras la intervención
+T12	ENFERMEDAD 1539 1546	heridas
+T13	PROCEDIMIENTO 2505 2531	aplicación de ultrasonidos
+T14	PROCEDIMIENTO 2591 2603	Endermología
+T15	PROCEDIMIENTO 3068 3080	ultrasonidos

@@ -1,0 +1,18 @@
+T1	SEXO 15 20	varón
+T2	EDAD 24 31	39 años
+T3	PROCEDIMIENTO 69 82	Ecoendoscopia
+T4	ENFERMEDAD 116 197	lesión submucosa localizada en la vertiente gástrica de la unión esófago-gástrica
+T5	PROCEDIMIENTO 746 764	imagen endoscópica
+T6	PROCEDIMIENTO 878 891	ecoendoscopia
+T7	PROCEDIMIENTO 893 896	USE
+T8	PROCEDIMIENTO 902 905	USE
+T9	PROCEDIMIENTO 1048 1107	ecoendoscopio lineal Pentax EG3830UX acoplado a un ecógrafo
+T10	PROCEDIMIENTO 1099 1107	ecógrafo
+T11	PROCEDIMIENTO 1314 1338	estudio ultrasonográfico
+T12	ENFERMEDAD 1372 1395	adenopatías abdominales
+T13	PROCEDIMIENTO 1484 1502	lesión a puncionar
+T14	PROCEDIMIENTO 1517 1553	estudio ecográfico con doppler color
+T15	PROCEDIMIENTO 1859 1878	ecoendoscópicamente
+T16	PROCEDIMIENTO 2510 2531	tinción de Diff-Quick
+T17	ENFERMEDAD 2778 2792	quiste benigno
+T18	ENFERMEDAD 2808 2838	quiste de duplicación gástrico

@@ -1,0 +1,10 @@
+T1	SEXO 17 22	varón
+T2	EDAD 26 33	24 años
+T3	EDAD 26 28	24
+T4	PROCEDIMIENTO 226 235	ecografía
+T5	ENFERMEDAD 276 299	tumor sólido testicular
+T6	ENFERMEDAD 581 627	pulpa testicular, contenía una lesión quística
+T7	ENFERMEDAD 905 945	formación quística en cordón espermático
+T8	ENFERMEDAD 1097 1115	formación quística
+T9	ENFERMEDAD 1529 1567	lesión quística del cordón espermático
+T10	ENFERMEDAD 1586 1599	espermatocele

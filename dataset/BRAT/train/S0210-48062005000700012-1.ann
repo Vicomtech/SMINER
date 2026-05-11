@@ -1,0 +1,11 @@
+T1	SEXO 3 8	varón
+T2	EDAD 12 19	42 años
+T3	PROCEDIMIENTO 342 352	radiología
+T4	PROCEDIMIENTO 892 922	tomografía axial computerizada
+T5	PROCEDIMIENTO 924 927	TAC
+T6	ENFERMEDAD 955 978	espondilodiscitis L5-S1
+T7	ENFERMEDAD 1027 1053	absceso de psoas bilateral
+T8	ENFERMEDAD 1265 1286	colecciones del psoas
+T9	PROCEDIMIENTO 1346 1349	TAC
+T10	ENFERMEDAD 1395 1424	abscesos de psoas bilaterales
+T11	ENFERMEDAD 1485 1511	espondilodiscitis en L5-S1

@@ -1,0 +1,12 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	65 años
+T3	EDAD 9 11	65
+T4	ENFERMEDAD 282 308	hernia inguinal reductible
+T5	PROCEDIMIENTO 500 527	ecografía vesico-prostática
+T6	PROCEDIMIENTO 583 603	ecografía testicular
+T7	ENFERMEDAD 632 650	herniación vesical
+T8	PROCEDIMIENTO 668 690	cistografía retrógrada
+T9	ENFERMEDAD 722 758	hernia vesical masiva en hemiescroto
+T10	ENFERMEDAD 833 862	porción herniada de la vejiga
+T11	ENFERMEDAD 910 925	hernia inguinal
+T12	PROCEDIMIENTO 983 998	RTU de próstata

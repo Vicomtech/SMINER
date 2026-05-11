@@ -1,0 +1,19 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	27 años
+T3	ENFERMEDAD 407 418	acropaquias
+T4	ENFERMEDAD 420 454	adenopatías cervicales bilaterales
+T5	ENFERMEDAD 612 625	hepatomegalia
+T6	ENFERMEDAD 652 671	condilomas vulvares
+T7	PROCEDIMIENTO 1073 1087	placa de tórax
+T8	PROCEDIMIENTO 1247 1266	ecografía abdominal
+T9	PROCEDIMIENTO 1269 1302	TAC torácico, abdominal y pélvico
+T10	ENFERMEDAD 1326 1358	adenopatías axilares bilaterales
+T11	PROCEDIMIENTO 1598 1626	ecocardiograma transtorácico
+T12	ENFERMEDAD 2048 2069	hemiparesia izquierda
+T13	PROCEDIMIENTO 2082 2099	TAC y RMN craneal
+T14	ENFERMEDAD 2399 2418	lesión intracraneal
+T15	ENFERMEDAD 2449 2558	adenopatía supraclavicular que se informa como metástasis de tumor maligno indiferenciado de origen epitelial
+T16	ENFERMEDAD 3144 3159	neumonía difusa
+T17	ENFERMEDAD 3216 3285	linfoma diseminado con afectación mediastínica, cerebral e intestinal
+T18	PROCEDIMIENTO 3349 3369	marcadores tumorales
+T19	ENFERMEDAD 3436 3533	tumor de células germinales extragonadal con afectación ganglionar supraclavicular y mediastínica

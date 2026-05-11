@@ -1,0 +1,14 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	79 años
+T3	ENFERMEDAD 121 156	hemangiomas capilares en ambos ojos
+T4	ENFERMEDAD 311 326	quistes renales
+T5	ENFERMEDAD 402 427	desprendimiento de retina
+T6	ENFERMEDAD 516 550	hemangiomas fotocoagulados nasales
+T7	ENFERMEDAD 598 638	membrana epirretiniana en polo posterior
+T8	PROCEDIMIENTO 745 776	tomografía de coherencia óptica
+T9	PROCEDIMIENTO 778 781	OCT
+T10	PROCEDIMIENTO 820 831	vitrectomía
+T11	ENFERMEDAD 885 902	hemorragia vítrea
+T12	PROCEDIMIENTO 950 961	vitrectomía
+T13	ENFERMEDAD 976 993	hemorragia vítrea
+T14	PROCEDIMIENTO 1022 1056	inyección intravítrea de anti-VEGF

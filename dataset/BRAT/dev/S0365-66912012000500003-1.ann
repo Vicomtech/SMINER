@@ -1,0 +1,19 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	51 años
+T3	PROCEDIMIENTO 462 507	biomicroscopia del segmento anterior en el OD
+T4	PROCEDIMIENTO 566 586	fondo de ojo derecho
+T5	ENFERMEDAD 598 640	hemorragia en astilla peripapilar inferior
+T6	ENFERMEDAD 642 688	pliegues retinocoroideos temporales superiores
+T7	PROCEDIMIENTO 759 778	ecografía en modo B
+T8	PROCEDIMIENTO 1211 1239	resonancia magnética nuclear
+T9	PROCEDIMIENTO 1241 1243	RM
+T10	PROCEDIMIENTO 1251 1281	tomografía axial computarizada
+T11	ENFERMEDAD 1310 1335	lesión ocular u orbitaria
+T12	PROCEDIMIENTO 1785 1794	ecografía
+T13	PROCEDIMIENTO 1944 1947	OCT
+T14	ENFERMEDAD 1980 2034	pliegues a nivel de la retina interna/EPR/coriocapilar
+T15	ENFERMEDAD 2061 2081	inflamación escleral
+T16	PROCEDIMIENTO 2104 2107	OCT
+T17	PROCEDIMIENTO 2261 2273	tomográficas
+T18	PROCEDIMIENTO 2558 2583	exploración oftalmológica
+T19	PROCEDIMIENTO 2594 2629	pruebas tomográficas ni ecográficas

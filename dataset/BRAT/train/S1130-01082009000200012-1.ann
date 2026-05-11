@@ -1,0 +1,9 @@
+T1	EDAD 39 46	75 años
+T2	PROCEDIMIENTO 221 245	tomografía computerizada
+T3	PROCEDIMIENTO 247 249	CT
+T4	ENFERMEDAD 294 308	neumoperitoneo
+T5	ENFERMEDAD 387 405	heces calcificadas
+T6	ENFERMEDAD 549 571	peritonitis fecaloidea
+T7	ENFERMEDAD 593 602	fecalomas
+T8	ENFERMEDAD 615 643	perforación a nivel de sigma
+T9	ENFERMEDAD 740 790	perforación a nivel del ángulo esplénico del colon

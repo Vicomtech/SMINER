@@ -1,0 +1,11 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	17 años
+T3	ENFERMEDAD 37 121	paraplejia secundaria a herida por proyectil de arma de fuego a nivel de vértebra T1
+T4	ENFERMEDAD 61 121	herida por proyectil de arma de fuego a nivel de vértebra T1
+T5	ENFERMEDAD 235 269	atrofia de las cuatro extremidades
+T6	ENFERMEDAD 272 295	anquilosis de las manos
+T7	ENFERMEDAD 297 367	úlceras de decúbito con tejido necrótico a nivel bitrocantéreo y sacro
+T8	ENFERMEDAD 596 610	edema cerebral
+T9	ENFERMEDAD 699 772	dilatación de cavidades cardiacas derechas y presencia de trombos murales
+T10	ENFERMEDAD 774 812	Adherencias pleurales e interlobulares
+T11	ENFERMEDAD 824 892	tromboembolismo pulmonar en la rama izquierda de la arteria pulmonar

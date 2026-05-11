@@ -1,0 +1,15 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	52 años
+T3	EDAD 9 11	52
+T4	PROCEDIMIENTO 231 248	ecografía vaginal
+T5	ENFERMEDAD 414 440	carcinoma ovárico primario
+T6	PROCEDIMIENTO 456 481	estudio de estadificación
+T7	PROCEDIMIENTO 504 523	TC abdómino-pélvico
+T8	ENFERMEDAD 837 845	lesiones
+T9	ENFERMEDAD 861 914	anejo izquierdo presentaba una lesión sólido-quística
+T10	ENFERMEDAD 983 1005	adenopatías regionales
+T11	ENFERMEDAD 1009 1044	implantes metastásicos peritoneales
+T12	ENFERMEDAD 1078 1104	carcinoma ovárico primario
+T13	ENFERMEDAD 1107 1123	metástasis renal
+T14	ENFERMEDAD 1339 1391	metástasis de carcinoma de células renales en ovario
+T15	ENFERMEDAD 1444 1472	carcinoma de células renales

@@ -1,0 +1,18 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	25 años
+T3	ENFERMEDAD 306 331	hemorragia digestiva baja
+T4	PROCEDIMIENTO 383 403	gammagrafía con Tc99
+T5	PROCEDIMIENTO 419 438	tránsito intestinal
+T6	PROCEDIMIENTO 441 454	arteriografía
+T7	ENFERMEDAD 469 477	lesiones
+T8	PROCEDIMIENTO 546 579	gammagrafía con hematíes marcados
+T9	PROCEDIMIENTO 894 927	gammagrafía con hematíes marcados
+T10	PROCEDIMIENTO 962 985	administrar el trazador
+T11	ENFERMEDAD 1411 1436	hemorragia digestiva baja
+T12	PROCEDIMIENTO 1550 1563	arteriografía
+T13	PROCEDIMIENTO 1648 1733	enteroscopia con cápsula endoscópica (ECE) para valorar el resto de intestino delgado
+T14	PROCEDIMIENTO 1686 1689	ECE
+T15	PROCEDIMIENTO 2036 2049	arteriografía
+T16	ENFERMEDAD 2185 2253	divertículo de Meckel a 50 cm de la válvula ileocecal con hemorragia
+T17	ENFERMEDAD 2356 2367	divertículo
+T18	PROCEDIMIENTO 2447 2470	exploración con cápsula

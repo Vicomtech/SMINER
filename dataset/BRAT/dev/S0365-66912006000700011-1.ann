@@ -1,0 +1,10 @@
+T1	EDAD 12 19	73 años
+T2	PROCEDIMIENTO 254 299	coronariografía mediante cateterismo cardíaco
+T3	ENFERMEDAD 316 425	enfermedad coronaria de tres vasos con obstrucción no revascularizable del puente de safena a obtusa marginal
+T4	PROCEDIMIENTO 957 977	cateterismo cardíaco
+T5	PROCEDIMIENTO 1240 1263	estudio de fondo de ojo
+T6	PROCEDIMIENTO 1289 1314	exploración oftalmológica
+T7	ENFERMEDAD 1426 1525	ojo derecho (OD) se observó una microhemorragia por encima de papila y cuatro émbolos de colesterol
+T8	ENFERMEDAD 1544 1617	ojo izquierdo (OI) otros dos émbolos localizados en rama temporal y nasal
+T9	PROCEDIMIENTO 1847 1862	coronariografía
+T10	ENFERMEDAD 1904 2010	émbolos de colesterol en las estructuras vasculares de tiroides, páncreas, corazón, bazo, hígado y riñones

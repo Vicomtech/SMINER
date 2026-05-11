@@ -1,0 +1,31 @@
+T1	SEXO 4 9	mujer
+T2	EDAD 13 20	26 años
+T3	PROCEDIMIENTO 395 413	examen neurológico
+T4	ENFERMEDAD 447 481	oftalmoplejia internuclear derecha
+T5	PROCEDIMIENTO 586 616	tomografía axial computarizada
+T6	ENFERMEDAD 635 641	lesión
+T7	ENFERMEDAD 981 1030	meningitis química por ruptura de quiste dermoide
+T8	ENFERMEDAD 1015 1030	quiste dermoide
+T9	PROCEDIMIENTO 1115 1144	resonancia magnética cerebral
+T10	ENFERMEDAD 1256 1310	quiste en la región medial del polo temporal izquierdo
+T11	ENFERMEDAD 1395 1444	diseminación de grasa en el espacio subaracnoideo
+T12	ENFERMEDAD 1671 1688	infarto isquémico
+T13	PROCEDIMIENTO 1705 1795	resonancia con secuencias en T1 y EGD con supresión grasa tras administración de gadolinio
+T14	ENFERMEDAD 1822 1881	partículas de grasa diseminadas en el espacio subaracnoideo
+T15	ENFERMEDAD 1904 1948	acúmulo graso en la cisterna interpeduncular
+T16	PROCEDIMIENTO 2188 2199	neuroimagen
+T17	ENFERMEDAD 2376 2381	ictus
+T18	PROCEDIMIENTO 2421 2445	estudio de autoinmunidad
+T19	PROCEDIMIENTO 2558 2592	estudio de líquido cefalorraquídeo
+T20	PROCEDIMIENTO 2594 2612	electrocardiograma
+T21	PROCEDIMIENTO 2614 2644	duplex de troncos supraórticos
+T22	PROCEDIMIENTO 2646 2666	doppler transcraneal
+T23	PROCEDIMIENTO 2668 2684	test de burbujas
+T24	PROCEDIMIENTO 2686 2715	ecocardiografía transtorácica
+T25	PROCEDIMIENTO 2717 2736	holter de arritmias
+T26	PROCEDIMIENTO 2739 2776	angioresonancia de polígono de Willis
+T27	ENFERMEDAD 3019 3061	infarto aislado anteromedial mesencefálico
+T28	ENFERMEDAD 3088 3150	vasoespamo de arterias perforantes paramedianas mesencefálicas
+T29	ENFERMEDAD 3170 3252	diseminación subaracnoidea del contenido graso de un quiste dermoide temporal roto
+T30	ENFERMEDAD 3223 3252	quiste dermoide temporal roto
+T31	ENFERMEDAD 3452 3470	compresión tumoral

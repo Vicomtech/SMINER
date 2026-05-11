@@ -1,0 +1,15 @@
+T1	EDAD 12 19	80 años
+T2	ENFERMEDAD 45 72	neumonía en lóbulo inferior
+T3	ENFERMEDAD 86 101	derrame pleural
+T4	ENFERMEDAD 386 409	fístula esófago-pleural
+T5	ENFERMEDAD 586 596	ulceración
+T6	ENFERMEDAD 643 661	orificio fistuloso
+T7	ENFERMEDAD 737 750	zona ulcerada
+T8	ENFERMEDAD 928 994	fístula esófago pleural benigna en relación con esófago de Barrett
+T9	ENFERMEDAD 976 994	esófago de Barrett
+T10	PROCEDIMIENTO 1142 1145	TAC
+T11	ENFERMEDAD 1180 1206	absceso en lóbulo inferior
+T12	PROCEDIMIENTO 1227 1260	se colocó un drenaje endotorácico
+T13	ENFERMEDAD 1490 1513	fístula esófago-pleural
+T14	PROCEDIMIENTO 1583 1595	esofagograma
+T15	ENFERMEDAD 1953 1963	ulceración

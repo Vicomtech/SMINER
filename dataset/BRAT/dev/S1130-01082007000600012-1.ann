@@ -1,0 +1,17 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	33 años
+T3	ENFERMEDAD 746 760	esplenomegalia
+T4	ENFERMEDAD 806 829	adenopatías periféricas
+T5	PROCEDIMIENTO 1113 1129	Radiológicamente
+T6	ENFERMEDAD 1328 1342	esplenomegalia
+T7	PROCEDIMIENTO 1401 1420	ecografía abdominal
+T8	ENFERMEDAD 1467 1508	hematomas intraparenquimatosos esplénicos
+T9	PROCEDIMIENTO 1513 1532	TAC toracoabdominal
+T10	PROCEDIMIENTO 1727 1749	estudio de coagulación
+T11	PROCEDIMIENTO 2011 2031	marcadores tumorales
+T12	ENFERMEDAD 2076 2083	tumores
+T13	PROCEDIMIENTO 2093 2103	mamografía
+T14	PROCEDIMIENTO 2119 2136	citología genital
+T15	ENFERMEDAD 2743 2761	peliosis esplénica
+T16	SEXO 2902 2907	mujer
+T17	ENFERMEDAD 3038 3057	recidivas hepáticas

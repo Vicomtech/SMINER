@@ -1,0 +1,22 @@
+T1	EDAD 35 42	45 años
+T2	ENFERMEDAD 794 803	pterigión
+T3	ENFERMEDAD 902 913	traumatismo
+T4	ENFERMEDAD 1113 1160	queratitis ulcerativa periférica (QUP) superior
+T5	ENFERMEDAD 1188 1206	sinequia posterior
+T6	ENFERMEDAD 1380 1386	pannus
+T7	ENFERMEDAD 1393 1402	pterigión
+T8	ENFERMEDAD 1408 1430	úlcera corneal central
+T9	ENFERMEDAD 1463 1510	hifema que ocupa la mitad de la cámara anterior
+T10	ENFERMEDAD 1495 1527	cámara anterior (CA) y sinequias
+T11	ENFERMEDAD 2059 2067	hipopión
+T12	ENFERMEDAD 2453 2474	lesiones vasculíticas
+T13	ENFERMEDAD 2784 2794	vasculitis
+T14	PROCEDIMIENTO 3323 3340	radiografía tórax
+T15	PROCEDIMIENTO 3345 3408	tomografía axial computerizada (TAC) craneal y tóraco-abdominal
+T16	PROCEDIMIENTO 3377 3380	TAC
+T17	PROCEDIMIENTO 3432 3445	TAC orbitario
+T18	PROCEDIMIENTO 3510 3543	exploración otorrinolaringológica
+T19	PROCEDIMIENTO 3555 3571	ecografía ocular
+T20	ENFERMEDAD 3584 3611	afectación vítreo-retiniana
+T21	ENFERMEDAD 3958 3973	leucoma central
+T22	ENFERMEDAD 4005 4050	queratopatía lipídica y sinequias posteriores

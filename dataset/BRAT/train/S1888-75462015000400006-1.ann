@@ -1,0 +1,16 @@
+T1	SEXO 9 14	varón
+T2	EDAD 18 25	38 años
+T3	PROCEDIMIENTO 1401 1434	radiología simple anteroposterior
+T4	ENFERMEDAD 1455 1519	deformidad en forma de joroba en región cérvico-cefálica femoral
+T5	PROCEDIMIENTO 1685 1715	resonancia magnética de cadera
+T6	ENFERMEDAD 1744 1791	alteración subcondral, con edema óseo en cadera
+T7	ENFERMEDAD 1785 1844	cadera derecha, con irregularidad cortical y leve sinovitis
+T8	ENFERMEDAD 1874 1907	distensión de la bursa ilio-psoas
+T9	PROCEDIMIENTO 1996 2007	artrografía
+T10	ENFERMEDAD 2019 2057	pinzamiento de la interlinea articular
+T11	ENFERMEDAD 2107 2134	collar osteofitario femoral
+T12	ENFERMEDAD 2148 2205	lesiones subcondrales antero-superiores de cabeza femoral
+T13	ENFERMEDAD 2226 2259	edema en acetábulo anterosuperior
+T14	ENFERMEDAD 2299 2320	lesiones en el labrum
+T15	ENFERMEDAD 2347 2409	lesión quística yuxtaarticular en relación con trocánter mayor
+T16	PROCEDIMIENTO 2556 2570	magnetoterapia

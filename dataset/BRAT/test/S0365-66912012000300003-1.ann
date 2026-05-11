@@ -1,0 +1,14 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	69 años
+T3	ENFERMEDAD 64 77	mieloblástica
+T4	ENFERMEDAD 201 204	LAM
+T5	ENFERMEDAD 352 383	pápulas eritematosas en espalda
+T6	ENFERMEDAD 385 429	adenopatías supraclaviculares y submaxilares
+T7	PROCEDIMIENTO 739 770	biomicroscopía de polo anterior
+T8	ENFERMEDAD 785 867	OD una lesión carnosa sobreelevada de color salmón en el tarso superior e inferior
+T9	ENFERMEDAD 875 938	OI se encontró una lesión similar en conjuntiva tarsal inferior
+T10	ENFERMEDAD 1022 1059	afectación leucémica de la conjuntiva
+T11	ENFERMEDAD 1467 1488	sarcoma granulocítico
+T12	ENFERMEDAD 1599 1648	SM que afectaba a conjuntiva, piel y mucosa nasal
+T13	ENFERMEDAD 1886 1932	recidiva extramedular en forma de SM de la LMA
+T14	ENFERMEDAD 2025 2033	lesiones

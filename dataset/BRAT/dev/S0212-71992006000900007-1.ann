@@ -1,0 +1,22 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	51 años
+T3	ENFERMEDAD 95 180	lesiones nodulares, eritemato-violáceas y dolorosas en las piernas y el dorso de pies
+T4	PROCEDIMIENTO 445 474	colangio-resonancia magnética
+T5	ENFERMEDAD 525 545	pancreatitis crónica
+T6	ENFERMEDAD 560 586	pseudoquistes pancreáticos
+T7	ENFERMEDAD 804 821	lesiones cutáneas
+T8	ENFERMEDAD 1126 1149	paniculitis pancreática
+T9	ENFERMEDAD 1228 1268	reagudización de su pancreatitis crónica
+T10	ENFERMEDAD 1290 1307	lesiones cutáneas
+T11	PROCEDIMIENTO 1657 1681	tomografía computerizada
+T12	PROCEDIMIENTO 1683 1685	TC
+T13	ENFERMEDAD 1762 1796	dilatación del conducto de Wirsung
+T14	ENFERMEDAD 1798 1844	destrucción parcial de la glándula pancreática
+T15	ENFERMEDAD 1846 1915	adenopatías peripancreáticas, celíacas y del ligamento gastrohepático
+T16	ENFERMEDAD 1925 1951	trombosis de la vena porta
+T17	ENFERMEDAD 2035 2058	paniculitis pancreática
+T18	PROCEDIMIENTO 2063 2065	TC
+T19	ENFERMEDAD 2108 2129	patología pancreática
+T20	ENFERMEDAD 2135 2170	transformación cavernomatosa portal
+T21	ENFERMEDAD 2189 2209	pequeñas adenopatías
+T22	ENFERMEDAD 2300 2339	eagudización de su pancreatitis crónica

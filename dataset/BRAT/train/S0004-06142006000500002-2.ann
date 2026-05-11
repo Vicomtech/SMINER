@@ -1,0 +1,13 @@
+T1	EDAD 12 19	46 años
+T2	PROCEDIMIENTO 610 638	ecografía urológica integral
+T3	ENFERMEDAD 739 765	quiste simple en testículo
+T4	PROCEDIMIENTO 783 803	TAC abdómino-pélvica
+T5	ENFERMEDAD 880 890	metástasis
+T6	ENFERMEDAD 893 904	hemangiomas
+T7	PROCEDIMIENTO 909 912	RMN
+T8	ENFERMEDAD 968 979	hemangiomas
+T9	PROCEDIMIENTO 984 995	Rx de tórax
+T10	PROCEDIMIENTO 1028 1048	marcadores tumorales
+T11	ENFERMEDAD 1474 1507	tumor de células de Leydig difuso
+T12	ENFERMEDAD 1736 1746	metástasis
+T13	PROCEDIMIENTO 1753 1773	marcadores tumorales

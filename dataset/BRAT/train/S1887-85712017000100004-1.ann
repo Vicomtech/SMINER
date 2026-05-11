@@ -1,0 +1,12 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	22 años
+T3	ENFERMEDAD 98 210	impacto de un proyectil (calibre de 9 mm.), por disparo accidental de pistola, a corta distancia, sobre el muslo
+T4	ENFERMEDAD 324 425	fractura de tercio distal de fémur derecho, abierta Gustilo tipo III, conminuta, y sin desplazamiento
+T5	ENFERMEDAD 475 483	lesiones
+T6	ENFERMEDAD 540 556	heridas en muslo
+T7	PROCEDIMIENTO 820 897	TC axial del fémur derecho, con reconstrucciones multiplanares y volumétricas
+T8	ENFERMEDAD 916 962	fractura conminuta del tercio distal del fémur
+T9	ENFERMEDAD 1838 1885	retardo de consolidación en el foco de fractura
+T10	PROCEDIMIENTO 1965 1967	TC
+T11	ENFERMEDAD 1972 2018	ausencia de consolidación del foco de fractura
+T12	ENFERMEDAD 2411 2449	contractura en extensión de la rodilla

@@ -1,0 +1,11 @@
+T1	SEXO 0 6	Hombre
+T2	EDAD 10 17	42 años
+T3	ENFERMEDAD 327 349	ictericia muco-cutánea
+T4	ENFERMEDAD 382 389	ascitis
+T5	PROCEDIMIENTO 786 806	radiografía de tórax
+T6	PROCEDIMIENTO 856 875	ecografía abdominal
+T7	ENFERMEDAD 987 1001	esplenomegalia
+T8	ENFERMEDAD 1013 1020	ascitis
+T9	PROCEDIMIENTO 1028 1075	tomografía axial computarizada (TAC) de abdomen
+T10	PROCEDIMIENTO 1060 1063	TAC
+T11	ENFERMEDAD 1158 1210	hepatitis alcohólica aguda sobre hepatopatía crónica

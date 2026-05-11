@@ -1,0 +1,9 @@
+T1	EDAD 12 19	31 años
+T2	ENFERMEDAD 24 49	lesión medular traumática
+T3	EDAD 56 63	20 años
+T4	ENFERMEDAD 138 154	vejiga neurógena
+T5	ENFERMEDAD 184 204	obstrucción urinaria
+T6	PROCEDIMIENTO 578 616	tomografía axial computarizada craneal
+T7	PROCEDIMIENTO 658 678	Electroencefalograma
+T8	ENFERMEDAD 793 811	infección urinaria
+T9	PROCEDIMIENTO 1034 1071	resonancia magnética nuclear cerebral

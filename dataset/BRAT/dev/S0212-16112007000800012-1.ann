@@ -1,0 +1,17 @@
+T1	EDAD 39 46	35 años
+T2	ENFERMEDAD 144 159	ascitis quilosa
+T3	ENFERMEDAD 242 249	ascitis
+T4	ENFERMEDAD 380 399	neoplasia de ovario
+T5	ENFERMEDAD 427 471	líquido ascítico de características quilosas
+T6	ENFERMEDAD 512 537	carcinomatosis peritoneal
+T7	PROCEDIMIENTO 1228 1248	marcadores tumorales
+T8	PROCEDIMIENTO 1604 1623	TAC toracoabdominal
+T9	ENFERMEDAD 1657 1705	ascitis en todos los compartimentos peritoneales
+T10	ENFERMEDAD 1707 1742	edemas en asas de intestino delgado
+T11	PROCEDIMIENTO 1750 1769	ecografía abdominal
+T12	ENFERMEDAD 1791 1818	líquido ascítico peritoneal
+T13	ENFERMEDAD 2466 2487	linfangiectasia focal
+T14	ENFERMEDAD 3073 3089	líquido ascítico
+T15	PROCEDIMIENTO 4859 4878	ecografía abdominal
+T16	ENFERMEDAD 4904 4928	líquido libre en abdomen
+T17	ENFERMEDAD 4967 4974	ascitis

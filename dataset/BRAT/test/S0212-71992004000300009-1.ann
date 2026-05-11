@@ -1,0 +1,13 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	22 años
+T3	ENFERMEDAD 85 140	adenopatía en región laterocervical izquierda, dolorosa
+T4	ENFERMEDAD 458 493	adenopatía en región laterocervical
+T5	ENFERMEDAD 658 669	adenopatías
+T6	PROCEDIMIENTO 911 931	marcadores tumorales
+T7	PROCEDIMIENTO 950 958	RX tórax
+T8	PROCEDIMIENTO 960 980	ecografía de abdomen
+T9	ENFERMEDAD 1204 1217	toxoplasmosis
+T10	ENFERMEDAD 1457 1464	Paperas
+T11	ENFERMEDAD 1512 1537	adenopatía laterocervical
+T12	ENFERMEDAD 2110 2149	linfadenitis necrotizante histiocitaria
+T13	ENFERMEDAD 2152 2182	enfermedad de Kikuchi-Fujimoto

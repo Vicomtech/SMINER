@@ -1,0 +1,13 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	53 años
+T3	ENFERMEDAD 18 34	Litiasis cálcica
+T4	ENFERMEDAD 55 82	litiasis y tamaño: calicial
+T5	ENFERMEDAD 197 252	Piohidronefrosis derecha secundaria a litiasis ureteral
+T6	ENFERMEDAD 439 474	riñón izquierdo, aunque el hematoma
+T7	PROCEDIMIENTO 655 658	TAC
+T8	ENFERMEDAD 659 679	hematoma subcapsular
+T9	ENFERMEDAD 913 921	hematoma
+T10	ENFERMEDAD 1112 1120	hematoma
+T11	PROCEDIMIENTO 1156 1165	ecografía
+T12	PROCEDIMIENTO 1168 1171	TAC
+T13	ENFERMEDAD 1218 1226	hematoma

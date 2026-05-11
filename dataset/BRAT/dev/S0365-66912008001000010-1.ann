@@ -1,0 +1,22 @@
+T1	SEXO 9 14	varón
+T2	EDAD 18 25	35 años
+T3	ENFERMEDAD 276 279	HII
+T4	ENFERMEDAD 367 377	papiledema
+T5	PROCEDIMIENTO 483 508	exploración oftalmológica
+T6	PROCEDIMIENTO 686 705	examen funduscópico
+T7	ENFERMEDAD 718 738	papiledema bilateral
+T8	PROCEDIMIENTO 746 772	angiografía fluoresceínica
+T9	PROCEDIMIENTO 838 953	estudio de la capa de fibras nerviosas (estrategia fast RNFL) mediante tomografía de coherencia óptica (Stratus OCT
+T10	PROCEDIMIENTO 909 940	tomografía de coherencia óptica
+T11	PROCEDIMIENTO 942 953	Stratus OCT
+T12	PROCEDIMIENTO 1127 1146	ecografía orbitaria
+T13	PROCEDIMIENTO 1151 1181	tomografía axial computerizada
+T14	PROCEDIMIENTO 1187 1208	perimetría automática
+T15	PROCEDIMIENTO 1539 1567	resonancia magnética nuclear
+T16	PROCEDIMIENTO 1569 1572	RMN
+T17	PROCEDIMIENTO 1576 1592	fleborresonancia
+T18	ENFERMEDAD 1621 1649	trombosis de senos craneales
+T19	ENFERMEDAD 1669 1715	estenosis segmentaria del seno lateral derecho
+T20	PROCEDIMIENTO 1824 1866	venografía y manometría de senos craneales
+T21	ENFERMEDAD 1882 1925	estenosis larga del seno transverso derecho
+T22	PROCEDIMIENTO 2070 2097	dilatación por angioplastia

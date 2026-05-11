@@ -1,0 +1,18 @@
+T1	SEXO 0 4	Niña
+T2	EDAD 8 24	3 años y 8 meses
+T3	EDAD 8 14	3 años
+T4	PROCEDIMIENTO 169 187	ecografía prenatal
+T5	SEXO 196 200	niña
+T6	ENFERMEDAD 209 236	agenesia del cuerpo calloso
+T7	ENFERMEDAD 239 277	riñón derecho displásico multiquístico
+T8	ENFERMEDAD 322 348	quiste de plexos coroideos
+T9	ENFERMEDAD 354 399	quiste en la región interhemisférica profunda
+T10	PROCEDIMIENTO 417 445	resonancia magnética nuclear
+T11	PROCEDIMIENTO 537 540	EEG
+T12	PROCEDIMIENTO 640 668	exploración del fondo de ojo
+T13	PROCEDIMIENTO 717 737	fondo de ojo derecho
+T14	ENFERMEDAD 837 855	afectación macular
+T15	PROCEDIMIENTO 887 909	fondo de ojo izquierdo
+T16	ENFERMEDAD 914 957	malformación colobomatosa del nervio óptico
+T17	ENFERMEDAD 960 984	lagunas coriorretinianas
+T18	ENFERMEDAD 1005 1023	afectación macular

@@ -1,0 +1,8 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	79 años
+T3	PROCEDIMIENTO 211 240	radiografía simple de abdomen
+T4	PROCEDIMIENTO 257 291	tomografía computarizada abdominal
+T5	ENFERMEDAD 406 421	hepatocarcinoma
+T6	ENFERMEDAD 667 673	lesión
+T7	ENFERMEDAD 730 763	hepatocarcinoma bien diferenciado
+T8	ENFERMEDAD 836 853	invasión vascular

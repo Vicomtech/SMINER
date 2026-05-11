@@ -1,0 +1,19 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	3 meses
+T3	ENFERMEDAD 426 469	obstrucción de la narina derecha por pólipo
+T4	ENFERMEDAD 444 469	narina derecha por pólipo
+T5	ENFERMEDAD 572 586	hipertelorismo
+T6	ENFERMEDAD 588 595	epifora
+T7	PROCEDIMIENTO 662 708	tomografía axial computarizada (TAC) de cráneo
+T8	PROCEDIMIENTO 662 724	tomografía axial computarizada (TAC) de cráneo y macizo facial
+T9	PROCEDIMIENTO 694 697	TAC
+T10	ENFERMEDAD 732 758	agenesia de cuerpo calloso
+T11	ENFERMEDAD 871 877	lipoma
+T12	ENFERMEDAD 924 972	espina bífida oculta a nivel de columna cervical
+T13	ENFERMEDAD 975 1031	fisura central a nivel de la arcada del maxilar superior
+T14	PROCEDIMIENTO 1037 1057	electroencefalograma
+T15	ENFERMEDAD 1175 1181	lesión
+T16	ENFERMEDAD 1234 1246	pólipo nasal
+T17	ENFERMEDAD 1321 1337	pólipo intraoral
+T18	ENFERMEDAD 1399 1431	pólipos escamosos queratinizados
+T19	ENFERMEDAD 1776 1803	agenesia del cuerpo calloso

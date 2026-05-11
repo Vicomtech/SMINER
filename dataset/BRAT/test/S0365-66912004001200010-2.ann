@@ -1,0 +1,7 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	62 años
+T3	PROCEDIMIENTO 356 381	exploración oftalmológica
+T4	PROCEDIMIENTO 447 478	biomicroscopía de polo anterior
+T5	ENFERMEDAD 673 707	papila del nervio óptico edematosa
+T6	ENFERMEDAD 755 768	edema macular
+T7	ENFERMEDAD 1210 1261	hemorragia masiva en el hemisferio cerebral derecho

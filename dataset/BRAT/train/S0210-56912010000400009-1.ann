@@ -1,0 +1,18 @@
+T1	SEXO 35 40	mujer
+T2	EDAD 44 51	41 años
+T3	PROCEDIMIENTO 634 678	tomografía computarizada (TC) craneal simple
+T4	PROCEDIMIENTO 660 662	TC
+T5	ENFERMEDAD 698 747	hemorragia intraparenquimatosa cerebelosa derecha
+T6	ENFERMEDAD 859 867	hematoma
+T7	PROCEDIMIENTO 1023 1031	angio-TC
+T8	PROCEDIMIENTO 1038 1060	arteriografía cerebral
+T9	ENFERMEDAD 1376 1409	nistagmo en todas las direcciones
+T10	ENFERMEDAD 1439 1473	tetraparesia de predominio derecho
+T11	ENFERMEDAD 1928 1962	afectación del centro respiratorio
+T12	PROCEDIMIENTO 1978 2027	resonancia magnética (RM) del tronco del encéfalo
+T13	PROCEDIMIENTO 2000 2002	RM
+T14	PROCEDIMIENTO 2075 2117	evacuación del hematoma cerebeloso derecho
+T15	ENFERMEDAD 2090 2117	hematoma cerebeloso derecho
+T16	ENFERMEDAD 2143 2182	lesiones en el bulbo y la protuberancia
+T17	PROCEDIMIENTO 2219 2221	TC
+T18	PROCEDIMIENTO 2498 2502	VMNI

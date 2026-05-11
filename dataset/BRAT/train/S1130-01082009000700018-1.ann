@@ -1,0 +1,13 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	66 años
+T3	PROCEDIMIENTO 384 387	ECG
+T4	PROCEDIMIENTO 440 459	ecografía abdominal
+T5	ENFERMEDAD 521 536	hepatocarcinoma
+T6	PROCEDIMIENTO 615 643	TAC de abdomen con contraste
+T7	ENFERMEDAD 663 676	hemoperitoneo
+T8	ENFERMEDAD 696 726	lesión en segmento VI hepático
+T9	ENFERMEDAD 742 757	hepatocarcinoma
+T10	PROCEDIMIENTO 1038 1055	pruebas de imagen
+T11	PROCEDIMIENTO 1156 1165	ecografía
+T12	PROCEDIMIENTO 1171 1174	TAC
+T13	PROCEDIMIENTO 1196 1239	segmentectomía, lavado y drenaje de cavidad

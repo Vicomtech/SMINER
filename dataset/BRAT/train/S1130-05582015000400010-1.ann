@@ -1,0 +1,16 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	80 años
+T3	ENFERMEDAD 284 298	litiasis renal
+T4	PROCEDIMIENTO 764 825	punción-aspiración con aguja fina (PAAF) guiada por ecografía
+T5	ENFERMEDAD 846 855	carcinoma
+T6	PROCEDIMIENTO 901 903	RM
+T7	ENFERMEDAD 1081 1124	infiltración de la musculatura suprahioidea
+T8	ENFERMEDAD 1506 1530	proliferación neoplásica
+T9	ENFERMEDAD 2193 2198	tumor
+T10	ENFERMEDAD 2399 2444	carcinoma mioepitelial de glándula submaxilar
+T11	PROCEDIMIENTO 2520 2547	radioterapia postoperatoria
+T12	PROCEDIMIENTO 2567 2579	radioterapia
+T13	PROCEDIMIENTO 2758 2760	RM
+T14	PROCEDIMIENTO 2763 2787	tomografía computarizada
+T15	ENFERMEDAD 2836 2852	recidiva tumoral
+T16	ENFERMEDAD 2856 2866	metástasis

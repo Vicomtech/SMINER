@@ -1,0 +1,7 @@
+T1	EDAD 22 24	30
+T2	EDAD 22 29	30 años
+T3	PROCEDIMIENTO 1434 1467	ultrasonido de las vías urinarias
+T4	ENFERMEDAD 1554 1592	vejiga, existía una imagen de litiasis
+T5	PROCEDIMIENTO 1735 1776	radiografía ántero-posterior de la pelvis
+T6	ENFERMEDAD 1770 1820	pelvis, comprobándose la presencia de una litiasis
+T7	ENFERMEDAD 2088 2125	litiasis, situada en el fondo vesical

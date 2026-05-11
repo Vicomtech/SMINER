@@ -1,0 +1,19 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	30 años
+T3	ENFERMEDAD 115 132	tumor intraocular
+T4	ENFERMEDAD 250 273	cataratas en ambos ojos
+T5	PROCEDIMIENTO 330 355	exploración oftalmológica
+T6	ENFERMEDAD 453 471	nistagmus pendular
+T7	ENFERMEDAD 529 545	coloboma de iris
+T8	ENFERMEDAD 547 559	pseudofaquia
+T9	ENFERMEDAD 571 588	seclusión pupilar
+T10	ENFERMEDAD 594 637	ampolla de filtración de la trabeculectomia
+T11	ENFERMEDAD 753 787	coloboma de retina y nervio óptico
+T12	PROCEDIMIENTO 832 851	OI, en la ecografía
+T13	ENFERMEDAD 868 893	desprendimiento de retina
+T14	PROCEDIMIENTO 961 964	RNM
+T15	ENFERMEDAD 1139 1187	lesión polipoidea en temporal inferior del globo
+T16	ENFERMEDAD 1283 1303	melanoma amelanótico
+T17	ENFERMEDAD 1367 1413	lesión extraocular a la salida del NO quística
+T18	ENFERMEDAD 1493 1519	tumor intraocular y del NO
+T19	ENFERMEDAD 2056 2111	cambios quísticos y calcificaciones en el filete óptico

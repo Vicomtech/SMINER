@@ -1,0 +1,15 @@
+T1	EDAD 12 21	seis años
+T2	ENFERMEDAD 362 379	apendicitis aguda
+T3	PROCEDIMIENTO 458 480	radiografía de abdomen
+T4	ENFERMEDAD 500 539	dilatación de asas de intestino delgado
+T5	ENFERMEDAD 613 625	íleo reflejo
+T6	PROCEDIMIENTO 630 639	ecografía
+T7	ENFERMEDAD 885 918	suboclusión u oclusión intestinal
+T8	ENFERMEDAD 1018 1046	malformación linfática ileal
+T9	ENFERMEDAD 1090 1126	cavidad abdominal, múltiples quistes
+T10	ENFERMEDAD 1170 1176	quiste
+T11	ENFERMEDAD 1237 1270	íleon adyacente a la malformación
+T12	ENFERMEDAD 1297 1308	volvulación
+T13	ENFERMEDAD 1412 1459	ileal, incluyendo completamente la malformación
+T14	ENFERMEDAD 1545 1576	linfagioma quístico mesentérico
+T15	ENFERMEDAD 1593 1606	masa quística

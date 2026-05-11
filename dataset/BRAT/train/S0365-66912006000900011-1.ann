@@ -1,0 +1,16 @@
+T1	SEXO 3 7	niño
+T2	EDAD 11 18	13 años
+T3	ENFERMEDAD 69 125	traumatismo ocular en su ojo izquierdo con un tirachinas
+T4	PROCEDIMIENTO 174 196	examen del ojo derecho
+T5	ENFERMEDAD 246 257	microhifema
+T6	ENFERMEDAD 264 280	uveítis anterior
+T7	PROCEDIMIENTO 285 323	examen de fondo de ojo bajo dilatación
+T8	ENFERMEDAD 353 400	hemorragias retinianas redondeadas ecuatoriales
+T9	ENFERMEDAD 517 555	isquemia retiniana periférica inferior
+T10	PROCEDIMIENTO 572 575	AFG
+T11	ENFERMEDAD 602 613	traumatismo
+T12	ENFERMEDAD 654 691	escotoma periférico temporal superior
+T13	ENFERMEDAD 747 775	neovascularización retiniana
+T14	ENFERMEDAD 983 994	microhifema
+T15	ENFERMEDAD 1001 1023	hemorragias retinianas
+T16	ENFERMEDAD 1377 1388	microhifema

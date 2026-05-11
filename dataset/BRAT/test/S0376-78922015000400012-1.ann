@@ -1,0 +1,13 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	26 años
+T3	ENFERMEDAD 326 336	deformidad
+T4	PROCEDIMIENTO 410 461	radiografías anteroposterior y lateral de la muñeca
+T5	ENFERMEDAD 475 516	fractura de la apófisis estiloides radial
+T6	ENFERMEDAD 522 550	fractura del hueso semilunar
+T7	ENFERMEDAD 557 610	luxación a través del trazo de fractura del semilunar
+T8	ENFERMEDAD 818 871	fractura-luxación transestiloidesradial-transemilunar
+T9	ENFERMEDAD 1003 1009	lesión
+T10	PROCEDIMIENTO 1031 1055	tomografía computarizada
+T11	ENFERMEDAD 1098 1158	fractura del hueso semilunar era coronal-oblicuo y conminuto
+T12	ENFERMEDAD 1180 1191	traumatismo
+T13	ENFERMEDAD 2021 2032	traumatismo

@@ -1,0 +1,9 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 15	9 años
+T3	ENFERMEDAD 70 117	defecto complejo postraumático en pie y tobillo
+T4	ENFERMEDAD 183 252	exposición de maleolo tibial, astrágalo y articulación subastragalina
+T5	ENFERMEDAD 254 323	sección de tendón tibial posterior y tendón flexor largo de los dedos
+T6	ENFERMEDAD 326 384	avulsión de nervio tibial y de la arteria tibial posterior
+T7	ENFERMEDAD 598 609	traumatismo
+T8	PROCEDIMIENTO 801 881	se diseña un colgajo de 7 x 10 cm en el muslo izquierdo basado en una perforante
+T9	PROCEDIMIENTO 897 904	Doppler

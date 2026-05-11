@@ -1,0 +1,11 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	68 años
+T3	ENFERMEDAD 38 76	hemorragia digestiva alta por aspirina
+T4	PROCEDIMIENTO 613 635	estudio de coagulación
+T5	PROCEDIMIENTO 700 718	electrocardiograma
+T6	PROCEDIMIENTO 724 751	radiografía simple de tórax
+T7	PROCEDIMIENTO 773 808	tomografía computarizada de abdomen
+T8	ENFERMEDAD 832 898	hematoma, de 12 cm de diámetro máximo, en la celda renal izquierda
+T9	ENFERMEDAD 904 933	líquido libre intraperitoneal
+T10	ENFERMEDAD 2134 2142	hematoma
+T11	ENFERMEDAD 2201 2245	imagen pseudoquística en la zona suprarrenal

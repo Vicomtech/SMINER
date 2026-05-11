@@ -1,0 +1,20 @@
+T1	SEXO 9 14	mujer
+T2	EDAD 18 25	26 años
+T3	PROCEDIMIENTO 130 155	exploración oftalmológica
+T4	ENFERMEDAD 198 227	párpados superiores, lesiones
+T5	ENFERMEDAD 593 614	pseudotumor orbitario
+T6	ENFERMEDAD 641 652	sarcoidosis
+T7	PROCEDIMIENTO 744 788	Resonancia Nuclear Magnética (RNM) de órbita
+T8	PROCEDIMIENTO 774 777	RNM
+T9	ENFERMEDAD 856 906	infiltrar el músculo elevador del párpado superior
+T10	ENFERMEDAD 912 939	afectación del globo ocular
+T11	ENFERMEDAD 993 1042	proceso inflamatorio localizado a nivel palpebral
+T12	ENFERMEDAD 1544 1563	xantogranulomatosis
+T13	ENFERMEDAD 1744 1773	xantogranulomatosis palpebral
+T14	PROCEDIMIENTO 1842 1862	TC abdomino-torácico
+T15	PROCEDIMIENTO 1864 1886	TC craneal y orbitario
+T16	PROCEDIMIENTO 1888 1899	Rx torácica
+T17	PROCEDIMIENTO 1901 1927	ecografía abdomino-pélvica
+T18	PROCEDIMIENTO 1930 1960	Scan óseo con Tc 99m difosfato
+T19	ENFERMEDAD 2011 2030	xantogranulomatosis
+T20	ENFERMEDAD 2034 2074	enfermedad de Erdheim-Chester, orbitaria

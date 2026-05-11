@@ -1,0 +1,9 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	62 años
+T3	PROCEDIMIENTO 366 379	angiográficos
+T4	ENFERMEDAD 672 769	atrofia y cicatrización coriorretiniana que presentaba en el polo posterior, incluyendo la mácula
+T5	ENFERMEDAD 892 959	ojo presentaba múltiples lesiones de forma geográfica cicatriciales
+T6	ENFERMEDAD 965 1029	atrofia e hipertrofia variable del EPR en todo el polo posterior
+T7	PROCEDIMIENTO 1035 1059	angiografía fluoresceína
+T8	ENFERMEDAD 1079 1087	lesiones
+T9	PROCEDIMIENTO 1639 1657	ecografía hepática

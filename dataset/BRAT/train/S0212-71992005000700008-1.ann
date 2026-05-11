@@ -1,0 +1,10 @@
+T1	SEXO 35 40	varón
+T2	EDAD 44 51	21 años
+T3	ENFERMEDAD 484 499	hernia de hiato
+T4	ENFERMEDAD 504 514	esofagitis
+T5	ENFERMEDAD 525 556	reflujo biliar duodeno-gástrico
+T6	ENFERMEDAD 1095 1133	hiperpigmentación cutánea generalizada
+T7	PROCEDIMIENTO 1727 1745	electrocardiograma
+T8	PROCEDIMIENTO 1846 1866	radiografía de tórax
+T9	PROCEDIMIENTO 2401 2433	perfusión de aminas vasopresoras
+T10	PROCEDIMIENTO 2993 3006	TAC abdominal

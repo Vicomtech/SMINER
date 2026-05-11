@@ -1,0 +1,22 @@
+T1	EDAD 12 19	85 años
+T2	ENFERMEDAD 32 64	pérdida brusca de agudeza visual
+T3	ENFERMEDAD 278 284	lesión
+T4	ENFERMEDAD 341 365	macroaneurisma retiniano
+T5	PROCEDIMIENTO 416 447	tomografía de coherencia óptica
+T6	PROCEDIMIENTO 449 452	OCT
+T7	PROCEDIMIENTO 647 658	vitrectomía
+T8	ENFERMEDAD 675 693	fibrina premacular
+T9	ENFERMEDAD 857 899	macroaneurisma en arcada temporal superior
+T10	PROCEDIMIENTO 915 918	AGF
+T11	PROCEDIMIENTO 930 933	OCT
+T12	ENFERMEDAD 988 1017	hialoides posterior despegada
+T13	ENFERMEDAD 1039 1048	aneurisma
+T14	ENFERMEDAD 1196 1219	trombosis del aneurisma
+T15	ENFERMEDAD 1421 1445	hemorragia prerretiniana
+T16	PROCEDIMIENTO 1554 1557	AGF
+T17	ENFERMEDAD 1575 1629	macroaneurisma arterial en arcada temporal inferior OD
+T18	PROCEDIMIENTO 1644 1647	OCT
+T19	ENFERMEDAD 1659 1708	despegamiento de la hialoides posterior en mácula
+T20	ENFERMEDAD 1752 1761	aneurisma
+T21	PROCEDIMIENTO 1767 1776	trombosis
+T22	ENFERMEDAD 1843 1869	cataratas corticonucleares

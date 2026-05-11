@@ -1,0 +1,12 @@
+T1	SEXO 9 14	varón
+T2	EDAD 18 25	34 años
+T3	PROCEDIMIENTO 131 134	UIV
+T4	PROCEDIMIENTO 253 313	Leoch de litiasis de 1 cm en cáliz inferior de riñón derecho
+T5	ENFERMEDAD 262 305	litiasis de 1 cm en cáliz inferior de riñón
+T6	PROCEDIMIENTO 438 447	ecografía
+T7	ENFERMEDAD 460 480	hematoma subcapsular
+T8	PROCEDIMIENTO 485 488	TAC
+T9	ENFERMEDAD 508 516	hematoma
+T10	ENFERMEDAD 621 629	hematoma
+T11	PROCEDIMIENTO 708 717	ecografía
+T12	PROCEDIMIENTO 720 723	UIV

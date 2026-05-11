@@ -1,0 +1,19 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	41 años
+T3	PROCEDIMIENTO 231 250	ecografía abdominal
+T4	ENFERMEDAD 341 361	ureterohidronefrosis
+T5	PROCEDIMIENTO 422 520	RTU de vejiga resecándose una masa de aspecto infiltrante que ocupa toda la cara lateral izquierda
+T6	ENFERMEDAD 647 702	carcinoma urotelial indiferenciado infitrante de vejiga
+T7	PROCEDIMIENTO 735 755	estudio de extensión
+T8	PROCEDIMIENTO 760 779	TAC toracoabdominal
+T9	PROCEDIMIENTO 788 804	gammagrafía ósea
+T10	PROCEDIMIENTO 814 846	pielografía retrógrada izquierda
+T11	ENFERMEDAD 864 884	ureterohidronefrosis
+T12	PROCEDIMIENTO 964 984	estudio de extensión
+T13	ENFERMEDAD 1096 1191	carcinoma urotelial sólido de alto grado que infiltraba la grasa perivesical, próstata y uretra
+T14	ENFERMEDAD 1312 1387	cadena iliobturatriz izquierda ganglios infiltrados por carcinoma urotelial
+T15	PROCEDIMIENTO 1832 1845	TAC abdominal
+T16	ENFERMEDAD 1870 1879	hematomas
+T17	PROCEDIMIENTO 1899 1907	drenajes
+T18	ENFERMEDAD 2168 2171	CID
+T19	ENFERMEDAD 2493 2546	infiltración de la médula ósea por el tumor de vejiga

@@ -1,0 +1,19 @@
+T1	EDAD 39 46	58 años
+T2	EDAD 94 101	42 años
+T3	ENFERMEDAD 106 139	metrorragias secundarias a miomas
+T4	ENFERMEDAD 195 229	osteoporosis densitométrica lumbar
+T5	ENFERMEDAD 418 426	fractura
+T6	PROCEDIMIENTO 812 822	Rx de pies
+T7	PROCEDIMIENTO 878 898	RMN de pie izquierdo
+T8	ENFERMEDAD 915 967	fractura de estrés en el 2o MTT con callo perióstico
+T9	PROCEDIMIENTO 1428 1442	magnetoterapia
+T10	ENFERMEDAD 1524 1551	osteoporosis a nivel lumbar
+T11	PROCEDIMIENTO 1867 1869	Rx
+T12	ENFERMEDAD 1881 1939	callo de fractura antiguo en 2o MTT por fractura de estrés
+T13	PROCEDIMIENTO 1980 2000	RMN de pie izquierdo
+T14	ENFERMEDAD 2035 2103	edema de 1er y 3er MTT, de huesos cuneiforme, escafoides y astrágalo
+T15	ENFERMEDAD 2107 2141	tenosinovitis del tibial posterior
+T16	PROCEDIMIENTO 2165 2183	densitometría ósea
+T17	ENFERMEDAD 2441 2450	fracturas
+T18	ENFERMEDAD 2664 2676	traumatismos
+T19	ENFERMEDAD 3126 3145	fracturas de estrés

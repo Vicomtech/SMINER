@@ -1,0 +1,21 @@
+T1	SEXO 35 40	varón
+T2	EDAD 44 51	66 años
+T3	EDAD 44 46	66
+T4	PROCEDIMIENTO 885 894	Sedimento
+T5	PROCEDIMIENTO 995 1024	radiografía simple de abdomen
+T6	ENFERMEDAD 1047 1091	litiasis en polo inferior de riñón izquierdo
+T7	PROCEDIMIENTO 1094 1113	ecografía abdominal
+T8	ENFERMEDAD 1140 1184	litiasis en polo inferior de riñón izquierdo
+T9	ENFERMEDAD 1187 1218	dilatación irregular del uréter
+T10	PROCEDIMIENTO 1354 1357	UIV
+T11	ENFERMEDAD 1382 1421	riñón izquierdo con dilatación calicial
+T12	ENFERMEDAD 1461 1482	dilatación del uréter
+T13	PROCEDIMIENTO 1636 1646	Cistograma
+T14	ENFERMEDAD 2033 2068	cistitis granulomatosa tuberculoide
+T15	ENFERMEDAD 2171 2248	tuberculosis genitourinaria con tuberculoma vesical y afectación renoureteral
+T16	ENFERMEDAD 2595 2633	fístula con exudado en teste izquierdo
+T17	PROCEDIMIENTO 2735 2755	ecografía testicular
+T18	ENFERMEDAD 2829 2848	hidrocele bilateral
+T19	PROCEDIMIENTO 2867 2870	UIV
+T20	ENFERMEDAD 3288 3306	Vejiga de esfuerzo
+T21	ENFERMEDAD 3309 3331	hipertrofia prostática

@@ -1,0 +1,20 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	79 años
+T3	ENFERMEDAD 164 186	fístula biliar externa
+T4	PROCEDIMIENTO 217 234	pruebas de imagen
+T5	PROCEDIMIENTO 298 307	ecografía
+T6	PROCEDIMIENTO 309 312	TAC
+T7	PROCEDIMIENTO 314 337	TAC con drenaje pigtail
+T8	PROCEDIMIENTO 350 354	cRMN
+T9	PROCEDIMIENTO 356 372	ERCP diagnóstica
+T10	PROCEDIMIENTO 385 389	ERCP
+T11	PROCEDIMIENTO 394 435	colocación incluso de endoprótesis biliar
+T12	ENFERMEDAD 487 501	fístula biliar
+T13	ENFERMEDAD 665 687	fístula biliar externa
+T14	ENFERMEDAD 1065 1087	fístula biliar externa
+T15	PROCEDIMIENTO 1427 1481	intraoperatoriamente la práctica de una colangiografía
+T16	PROCEDIMIENTO 1512 1538	fístula biliar yuxtahiliar
+T17	ENFERMEDAD 1555 1561	lesión
+T18	ENFERMEDAD 1808 1814	lesión
+T19	PROCEDIMIENTO 2000 2027	colangiografía transcatéter
+T20	PROCEDIMIENTO 2212 2227	colangiográfico

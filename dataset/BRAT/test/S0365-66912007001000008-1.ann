@@ -1,0 +1,19 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 18	diez años
+T3	ENFERMEDAD 188 198	papiledema
+T4	PROCEDIMIENTO 225 227	TC
+T5	ENFERMEDAD 244 276	hemorragia occipital parasagital
+T6	PROCEDIMIENTO 320 342	estudios angiográficos
+T7	ENFERMEDAD 358 508	nidos malformativos, uno, en la cara medial del lóbulo temporal derecho, de 7,5 cc de volumen, y otro más posterior, localizado en el lóbulo occipital
+T8	ENFERMEDAD 561 584	angiogénesis periférica
+T9	ENFERMEDAD 627 630	MAV
+T10	PROCEDIMIENTO 804 826	examen de fondo de ojo
+T11	SEXO 920 924	niño
+T12	PROCEDIMIENTO 945 1007	embolizaciones selectivas de sus dos componentes malformativos
+T13	ENFERMEDAD 1066 1069	MAV
+T14	PROCEDIMIENTO 1118 1146	radiocirugía con Gamma Knife
+T15	ENFERMEDAD 1436 1485	afectación cerebral estructural parieto-occipital
+T16	PROCEDIMIENTO 1982 2007	exploración oftalmológica
+T17	ENFERMEDAD 2193 2201	exoforia
+T18	ENFERMEDAD 2329 2335	miopía
+T19	PROCEDIMIENTO 2386 2416	estudio campimétrico (Humphrey

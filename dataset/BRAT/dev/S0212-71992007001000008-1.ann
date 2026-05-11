@@ -1,0 +1,9 @@
+T1	SEXO 15 20	varón
+T2	EDAD 24 31	19 años
+T3	ENFERMEDAD 128 137	hemotórax
+T4	PROCEDIMIENTO 425 445	radiografía de tórax
+T5	PROCEDIMIENTO 575 586	TC de tórax
+T6	ENFERMEDAD 1138 1141	HCL
+T7	ENFERMEDAD 1325 1367	adenopatía en localización supraclavicular
+T8	ENFERMEDAD 1405 1465	enfermedad de Hodgkin tipo esclerosis nodular asociada a HCL
+T9	ENFERMEDAD 1462 1465	HCL

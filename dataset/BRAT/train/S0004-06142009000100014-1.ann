@@ -1,0 +1,25 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	60 años
+T3	EDAD 9 11	60
+T4	ENFERMEDAD 156 182	adenocarcinoma de próstata
+T5	ENFERMEDAD 201 237	afectación ósea metastásica múltiple
+T6	PROCEDIMIENTO 536 557	ecografía transrectal
+T7	PROCEDIMIENTO 560 590	biopsia prostática ecodirigida
+T8	ENFERMEDAD 612 636	adenocarcinoma bilobular
+T9	PROCEDIMIENTO 661 681	estudio de extensión
+T10	PROCEDIMIENTO 694 697	RNM
+T11	PROCEDIMIENTO 700 717	gamma-grafía ósea
+T12	ENFERMEDAD 736 777	metástasis ganglionares retroperitoneales
+T13	ENFERMEDAD 2303 2330	protrusión del globo ocular
+T14	ENFERMEDAD 2423 2432	Proptosis
+T15	ENFERMEDAD 2434 2450	ptosis palpebral
+T16	ENFERMEDAD 2493 2515	afectación del III par
+T17	PROCEDIMIENTO 2539 2552	RNM orbitaria
+T18	ENFERMEDAD 2565 2707	metastásica de todo el segmento central de la base craneal, la médula ósea de las vértebras incluidas en el estudio y parte del diploe craneal
+T19	ENFERMEDAD 2709 2761	Afectación del techo y la pared lateral de la órbita
+T20	ENFERMEDAD 2815 2841	proptosis del globo ocular
+T21	ENFERMEDAD 2846 2988	ala mayor esfenoidal izquierda está sustituida y engrosada y existe una clara extensión a la pared del seno cavernoso izquierdo y la hendidura
+T22	ENFERMEDAD 3098 3137	lesión del techo de la órbita izquierda
+T23	ENFERMEDAD 3157 3185	lesión de las partes blandas
+T24	PROCEDIMIENTO 3261 3285	secuencias con contraste
+T25	ENFERMEDAD 3344 3352	lesiones

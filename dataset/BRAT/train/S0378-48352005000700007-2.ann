@@ -1,0 +1,17 @@
+T1	SEXO 9 14	mujer
+T2	EDAD 18 25	34 años
+T3	ENFERMEDAD 74 90	Carcinoma pulmón
+T4	ENFERMEDAD 92 101	Sinusitis
+T5	ENFERMEDAD 523 543	estesioneuroblastoma
+T6	PROCEDIMIENTO 556 578	TAC de cabeza y cuello
+T7	ENFERMEDAD 600 615	masa polipoidea
+T8	PROCEDIMIENTO 693 715	RNM de cabeza y cuello
+T9	PROCEDIMIENTO 969 989	estudio de extensión
+T10	PROCEDIMIENTO 993 1005	TAC de tórax
+T11	PROCEDIMIENTO 1012 1028	gammagrafía ósea
+T12	ENFERMEDAD 1170 1190	estesioneuroblastoma
+T13	PROCEDIMIENTO 1198 1201	TAC
+T14	ENFERMEDAD 1237 1298	seno maxilar derecho un engrosamiento polipoideo de la mucosa
+T15	PROCEDIMIENTO 1397 1471	tratamiento adyuvante con Radioterapia externa, mediante Acelerador Lineal
+T16	PROCEDIMIENTO 1502 1610	cuñas de compensación tisular tras simulación virtual y planificación 3D sobre TC helicoidal individualizado
+T17	ENFERMEDAD 1774 1826	toxicidad máxima cutánea G1, mucosa G2 y orofaríngea

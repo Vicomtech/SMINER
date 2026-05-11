@@ -1,0 +1,18 @@
+T1	SEXO 0 4	Niño
+T2	EDAD 8 18	siete años
+T3	ENFERMEDAD 249 268	sinovitis de cadera
+T4	ENFERMEDAD 676 740	lesiones cutáneas, una en el glúteo y otra en el cuero cabelludo
+T5	SEXO 784 788	niño
+T6	ENFERMEDAD 1297 1308	pediculosis
+T7	ENFERMEDAD 1315 1366	lesión nodular, inflamada, ambas en cuero cabelludo
+T8	PROCEDIMIENTO 1578 1600	ecografía de la cadera
+T9	PROCEDIMIENTO 1606 1633	radiografía abdominopélvica
+T10	PROCEDIMIENTO 1959 1978	ecografía abdominal
+T11	PROCEDIMIENTO 2094 2114	radiografía de tórax
+T12	PROCEDIMIENTO 2333 2349	gammagrafía ósea
+T13	ENFERMEDAD 2573 2589	absceso de psoas
+T14	PROCEDIMIENTO 2606 2641	resonancia magnética (RM) abdominal
+T15	PROCEDIMIENTO 2628 2630	RM
+T16	ENFERMEDAD 2656 2683	absceso en el músculo psoas
+T17	ENFERMEDAD 2698 2735	osteomielitis del cuerpo vertebral L4
+T18	ENFERMEDAD 2788 2815	absceso del cuero cabelludo

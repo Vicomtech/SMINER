@@ -1,0 +1,12 @@
+T1	SEXO 16 21	mujer
+T2	EDAD 25 32	43 años
+T3	PROCEDIMIENTO 858 861	ECG
+T4	PROCEDIMIENTO 863 883	radiografía de tórax
+T5	PROCEDIMIENTO 1020 1031	TAC craneal
+T6	ENFERMEDAD 1063 1136	lesión de 3 cm de diámetro, quística, en región fronto-parietal izquierda
+T7	ENFERMEDAD 1277 1280	NCC
+T8	PROCEDIMIENTO 1332 1351	electrencefalograma
+T9	PROCEDIMIENTO 1353 1356	EEG
+T10	PROCEDIMIENTO 1379 1407	resonancia magnética craneal
+T11	PROCEDIMIENTO 1481 1502	radiografía del muslo
+T12	ENFERMEDAD 1497 1530	muslo, con varias calcificaciones

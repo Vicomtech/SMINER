@@ -1,0 +1,18 @@
+T1	SEXO 26 31	varón
+T2	EDAD 35 42	24 años
+T3	PROCEDIMIENTO 276 293	exploración la AV
+T4	PROCEDIMIENTO 410 442	biomicroscopía del polo anterior
+T5	PROCEDIMIENTO 460 473	oftalmoscopía
+T6	ENFERMEDAD 485 554	lesiones confluentes blanco-grisáceas en polo posterior en ambos ojos
+T7	ENFERMEDAD 599 604	EPPMA
+T8	PROCEDIMIENTO 621 647	angiografía fluoresceínica
+T9	PROCEDIMIENTO 649 652	AGF
+T10	PROCEDIMIENTO 801 837	angiografía con verde de indocianina
+T11	PROCEDIMIENTO 839 842	ICG
+T12	ENFERMEDAD 918 926	lesiones
+T13	PROCEDIMIENTO 1023 1054	tomografía de coherencia óptica
+T14	ENFERMEDAD 1425 1444	vasculitis cerebral
+T15	PROCEDIMIENTO 1503 1537	angiorresonancia magnética nuclear
+T16	PROCEDIMIENTO 1539 1547	angioRMN
+T17	ENFERMEDAD 1587 1597	vasculitis
+T18	PROCEDIMIENTO 2240 2243	OCT

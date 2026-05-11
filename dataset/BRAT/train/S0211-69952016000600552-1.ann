@@ -1,0 +1,10 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	26 años
+T3	PROCEDIMIENTO 1142 1164	estudio de coagulación
+T4	PROCEDIMIENTO 1748 1766	electrocardiograma
+T5	PROCEDIMIENTO 1848 1868	radiografía de tórax
+T6	PROCEDIMIENTO 1887 1916	radiografía simple de abdomen
+T7	ENFERMEDAD 1941 1976	calcificaciones renales bilaterales
+T8	PROCEDIMIENTO 3430 3447	test de edrofonio
+T9	PROCEDIMIENTO 3460 3486	TAC cerebral sin contraste
+T10	PROCEDIMIENTO 3519 3522	EEG

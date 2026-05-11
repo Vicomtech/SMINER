@@ -1,0 +1,9 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	76 años
+T3	ENFERMEDAD 844 857	edema genital
+T4	PROCEDIMIENTO 902 922	ecografía testicular
+T5	PROCEDIMIENTO 999 1134	tomografía axial computarizada (TAC)-peritoneografía, tras la administración (por el catéter) de 100 ml de contraste iodado hipoosmolar
+T6	ENFERMEDAD 1284 1318	proceso peritoneovaginal permeable
+T7	ENFERMEDAD 1392 1417	hernia inguinal indirecta
+T8	ENFERMEDAD 1581 1596	hernia inguinal
+T9	ENFERMEDAD 1610 1635	conducto peritoneovaginal

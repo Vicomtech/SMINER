@@ -1,0 +1,15 @@
+T1	SEXO 15 20	varón
+T2	EDAD 24 31	43 años
+T3	PROCEDIMIENTO 431 448	pruebas de imagen
+T4	PROCEDIMIENTO 461 491	tomografía axial computerizada
+T5	PROCEDIMIENTO 494 503	ecografía
+T6	ENFERMEDAD 643 662	tumor de bajo grado
+T7	PROCEDIMIENTO 677 710	punción aspiración con aguja fina
+T8	PROCEDIMIENTO 852 939	se fijan en alcohol 2 portaobjetos para ser teñidos mediante la técnica de Papanicolaou
+T9	ENFERMEDAD 1824 1833	carcinoma
+T10	PROCEDIMIENTO 2212 2254	tinción de Hematoxilina progresiva de Gill
+T11	ENFERMEDAD 2843 2872	carcinoma de células acinares
+T12	ENFERMEDAD 3246 3260	lesión nodular
+T13	ENFERMEDAD 3551 3577	neoformación microquística
+T14	ENFERMEDAD 4149 4158	neoplasia
+T15	ENFERMEDAD 4288 4331	Carcinoma de Células Acinares de bajo grado

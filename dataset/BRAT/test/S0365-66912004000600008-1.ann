@@ -1,0 +1,9 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	72 años
+T3	ENFERMEDAD 212 221	cataratas
+T4	PROCEDIMIENTO 254 303	implante de lente intraocular de cámara posterior
+T5	ENFERMEDAD 796 818	edema macular quístico
+T6	PROCEDIMIENTO 894 897	OCT
+T7	ENFERMEDAD 1065 1083	espacios quísticos
+T8	PROCEDIMIENTO 1532 1535	OCT
+T9	ENFERMEDAD 1614 1621	quistes

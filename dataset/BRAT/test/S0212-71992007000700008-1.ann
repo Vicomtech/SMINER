@@ -1,0 +1,17 @@
+T1	EDAD 28 35	28 años
+T2	ENFERMEDAD 961 979	livedo reticularis
+T3	ENFERMEDAD 1082 1223	lesiones en "mordedura de ratón" en terceras falanges del 2º y 3º dedos de mano derecha, y en terceras falanges del 1º, 3º y 5º dedos de mano
+T4	ENFERMEDAD 1351 1383	petequias en dorso de ambos pies
+T5	ENFERMEDAD 2951 2999	trombosis venosa profunda en extremidad inferior
+T6	PROCEDIMIENTO 2980 3043	extremidad inferior izquierda verificada por Eco Doppler venoso
+T7	ENFERMEDAD 3045 3070	derrame pericardio severo
+T8	PROCEDIMIENTO 3087 3098	Rx de tórax
+T9	PROCEDIMIENTO 3100 3118	electrocardiograma
+T10	PROCEDIMIENTO 3120 3143	ecocardiografía Doppler
+T11	ENFERMEDAD 3453 3469	necrosis digital
+T12	ENFERMEDAD 3471 3484	gangrena seca
+T13	ENFERMEDAD 3546 3563	isquemia cerebral
+T14	ENFERMEDAD 3565 3586	hemiparesia izquierda
+T15	PROCEDIMIENTO 3606 3620	TAC de cerebro
+T16	PROCEDIMIENTO 3623 3643	electroencefalograma
+T17	ENFERMEDAD 4028 4114	necrosis completa de 1ª y 2ª falanges distales de los dedos mencionados en ambas manos

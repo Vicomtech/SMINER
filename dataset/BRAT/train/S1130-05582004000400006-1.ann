@@ -1,0 +1,17 @@
+T1	EDAD 38 45	68 años
+T2	ENFERMEDAD 110 125	hernia inguinal
+T3	ENFERMEDAD 155 174	queratosis actínica
+T4	ENFERMEDAD 306 355	lesiones costrosas en la región parieto-occipital
+T5	ENFERMEDAD 407 464	Carcinoma epidermoide de moderado grado de diferenciación
+T6	ENFERMEDAD 496 504	lesiones
+T7	ENFERMEDAD 566 571	tumor
+T8	ENFERMEDAD 710 718	lesiones
+T9	ENFERMEDAD 802 823	Carcinoma epidermoide
+T10	ENFERMEDAD 962 980	lesiones costrosas
+T11	ENFERMEDAD 1046 1054	lesiones
+T12	PROCEDIMIENTO 1140 1152	radioterapia
+T13	ENFERMEDAD 1178 1217	retracción completa del cuero cabelludo
+T14	ENFERMEDAD 1490 1505	hernia inguinal
+T15	ENFERMEDAD 3062 3121	Carcinomas epidermoides de moderado grado de diferenciación
+T16	ENFERMEDAD 3128 3146	Carcinomas in situ
+T17	ENFERMEDAD 3427 3441	recidiva local

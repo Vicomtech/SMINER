@@ -1,0 +1,26 @@
+T1	SEXO 3 8	varón
+T2	EDAD 12 19	42 años
+T3	ENFERMEDAD 254 300	púrpura trombocitopénica autoinmune con anemia
+T4	PROCEDIMIENTO 459 484	exploración oftalmológica
+T5	ENFERMEDAD 583 613	catarata subcapsular posterior
+T6	ENFERMEDAD 693 803	desprendimiento neurosensorial y de epitelio pigmentario de la retina (EPR) en el polo posterior de ambos ojos
+T7	ENFERMEDAD 828 836	lesiones
+T8	ENFERMEDAD 949 983	lesiones periféricas cicatriciales
+T9	PROCEDIMIENTO 1005 1036	tomografía óptica de coherencia
+T10	PROCEDIMIENTO 1038 1041	OCT
+T11	ENFERMEDAD 1066 1122	desprendimientos que afectaban a la mácula de ambos ojos
+T12	PROCEDIMIENTO 1142 1164	angiofluoresceingrafia
+T13	ENFERMEDAD 1269 1297	adenopatías laterocervicales
+T14	PROCEDIMIENTO 1510 1513	TAC
+T15	PROCEDIMIENTO 1585 1622	biopsia de las adenopatías cervicales
+T16	ENFERMEDAD 1600 1622	adenopatías cervicales
+T17	ENFERMEDAD 1636 1689	linfoma B difuso de célula grande con marcador CD20 +
+T18	ENFERMEDAD 1713 1757	linfoma no Hodgkin B difuso de célula grande
+T19	ENFERMEDAD 2081 2107	cicatrices retinocoroideas
+T20	ENFERMEDAD 2227 2234	linfoma
+T21	PROCEDIMIENTO 2239 2242	TAC
+T22	PROCEDIMIENTO 2245 2256	gammagrafía
+T23	ENFERMEDAD 2305 2313	lesiones
+T24	PROCEDIMIENTO 2376 2379	OCT
+T25	ENFERMEDAD 2414 2430	desprendimientos
+T26	ENFERMEDAD 2518 2526	catarata

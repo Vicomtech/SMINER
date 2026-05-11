@@ -1,0 +1,40 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	51 años
+T3	ENFERMEDAD 61 66	ictus
+T4	PROCEDIMIENTO 117 124	scanner
+T5	PROCEDIMIENTO 127 147	resonancia magnética
+T6	ENFERMEDAD 196 204	embólico
+T7	ENFERMEDAD 359 381	facial central derecho
+T8	ENFERMEDAD 386 422	déficit motor braquio-crural derecho
+T9	ENFERMEDAD 510 559	petequias en región tibial de extremidad inferior
+T10	ENFERMEDAD 570 623	hemorragias en astilla en varios dedos de ambas manos
+T11	PROCEDIMIENTO 702 720	electrocardiograma
+T12	PROCEDIMIENTO 722 742	doppler transcraneal
+T13	PROCEDIMIENTO 744 770	doppler continuo carotídeo
+T14	PROCEDIMIENTO 804 854	ecografía cardiaca, transtorácica y transesofágica
+T15	ENFERMEDAD 868 891	foramen ovale permeable
+T16	ENFERMEDAD 893 908	prolapso mitral
+T17	ENFERMEDAD 915 976	verruga de 15 milimetros sobre el velo posterior de la mitral
+T18	ENFERMEDAD 985 1005	insuficiencia mitral
+T19	ENFERMEDAD 1007 1009	IM
+T20	PROCEDIMIENTO 1264 1284	radiografia de tórax
+T21	PROCEDIMIENTO 1377 1384	scanner
+T22	ENFERMEDAD 1445 1456	adenopatías
+T23	ENFERMEDAD 1475 1500	linfangitis carcinomatosa
+T24	ENFERMEDAD 1515 1533	proceso neoplásico
+T25	PROCEDIMIENTO 1656 1670	ecocardiograma
+T26	ENFERMEDAD 1874 1886	endocarditis
+T27	PROCEDIMIENTO 2119 2138	ecografía abdominal
+T28	ENFERMEDAD 2416 2515	cuadro ictal con afectación total de la circulación anterior de la arteria cerebral media izquierda
+T29	ENFERMEDAD 2552 2570	hemiplejía derecha
+T30	PROCEDIMIENTO 2579 2593	ecocardiograma
+T31	ENFERMEDAD 2634 2642	lesiones
+T32	ENFERMEDAD 2659 2700	verruga en la cara auricular de la mitral
+T33	PROCEDIMIENTO 2735 2751	ecocardiográfica
+T34	ENFERMEDAD 2781 2785	ETNB
+T35	ENFERMEDAD 2842 2856	adenocarcinoma
+T36	ENFERMEDAD 2934 2938	ETNB
+T37	ENFERMEDAD 3030 3033	CID
+T38	PROCEDIMIENTO 3342 3362	marcadores tumorales
+T39	ENFERMEDAD 3420 3460	adenocarcinoma primario en mama y ovario
+T40	ENFERMEDAD 3637 3661	adenocarcinoma de pulmón

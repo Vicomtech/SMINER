@@ -1,0 +1,12 @@
+T1	EDAD 62 69	23 años
+T2	PROCEDIMIENTO 237 263	ecografía abdomino-pélvica
+T3	ENFERMEDAD 292 321	microlitiasis renal bilateral
+T4	PROCEDIMIENTO 326 345	urografía excretora
+T5	PROCEDIMIENTO 358 400	TAC abdominal fue también normal y pélvico
+T6	ENFERMEDAD 428 445	útero hipoplásico
+T7	PROCEDIMIENTO 450 482	radiografía de la mano izquierda
+T8	PROCEDIMIENTO 531 572	radiología simple de columna dorso-lumbar
+T9	ENFERMEDAD 584 601	escoliosis lumbar
+T10	ENFERMEDAD 612 640	asimetría de crestas ilíacas
+T11	PROCEDIMIENTO 645 677	estudio de colon por enema opaco
+T12	ENFERMEDAD 2867 2884	estenosis vaginal

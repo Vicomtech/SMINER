@@ -1,0 +1,13 @@
+T1	ENFERMEDAD 277 311	hidrocele a tensión en hemiescroto
+T2	ENFERMEDAD 322 336	hidrocele leve
+T3	ENFERMEDAD 547 556	hidrocele
+T4	PROCEDIMIENTO 663 680	ecografía doppler
+T5	PROCEDIMIENTO 730 738	ecógrafo
+T6	ENFERMEDAD 817 836	hidrocele bilateral
+T7	PROCEDIMIENTO 910 932	flujo doppler arterial
+T8	PROCEDIMIENTO 1149 1164	ecográficamente
+T9	ENFERMEDAD 1287 1317	compromiso vascular testicular
+T10	ENFERMEDAD 1400 1409	hidrocele
+T11	ENFERMEDAD 1434 1452	torsión del cordón
+T12	ENFERMEDAD 1672 1702	infarto hemorrágico testicular
+T13	ENFERMEDAD 1800 1809	hidrocele

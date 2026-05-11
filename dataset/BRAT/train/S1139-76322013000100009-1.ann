@@ -1,0 +1,10 @@
+T1	SEXO 0 4	Niño
+T2	EDAD 8 20	cuatro meses
+T3	EDAD 15 18	mes
+T4	ENFERMEDAD 117 149	estrabismo convergente bilateral
+T5	ENFERMEDAD 152 170	mamilas invertidas
+T6	PROCEDIMIENTO 312 348	ecografía abdominal, transfontanelar
+T7	PROCEDIMIENTO 350 370	radiografía de tórax
+T8	PROCEDIMIENTO 834 849	ecocardiografía
+T9	PROCEDIMIENTO 1163 1191	resonancia magnética craneal
+T10	ENFERMEDAD 1205 1226	hipoplasia cerebelosa

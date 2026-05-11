@@ -1,0 +1,19 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	71 años
+T3	ENFERMEDAD 79 95	coledocolitiasis
+T4	PROCEDIMIENTO 736 765	radiografía simple de abdomen
+T5	ENFERMEDAD 814 834	diverticulitis aguda
+T6	PROCEDIMIENTO 851 885	tomografía computerizada abdominal
+T7	ENFERMEDAD 914 947	divertículos en intestino delgado
+T8	ENFERMEDAD 967 988	divertículo en yeyuno
+T9	ENFERMEDAD 1214 1225	divertículo
+T10	ENFERMEDAD 1254 1268	neumoperitoneo
+T11	ENFERMEDAD 1345 1446	diverticulitis aguda perforada de intestino delgado con cuerpo extraño en el interior del divertículo
+T12	ENFERMEDAD 1872 1902	divertículos a nivel de yeyuno
+T13	ENFERMEDAD 1952 1977	abscesos intraabdominales
+T14	ENFERMEDAD 1982 2016	vesícula biliar aparece distendida
+T15	PROCEDIMIENTO 2171 2196	exploración de vía biliar
+T16	ENFERMEDAD 2218 2234	coledocolitiasis
+T17	PROCEDIMIENTO 2244 2258	colangiografía
+T18	PROCEDIMIENTO 2473 2498	colangiografía trans-Kehr
+T19	ENFERMEDAD 2525 2541	coledocolitiasis

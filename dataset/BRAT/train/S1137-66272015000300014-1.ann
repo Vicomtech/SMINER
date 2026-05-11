@@ -1,0 +1,12 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	66 años
+T3	ENFERMEDAD 96 124	adenocarcinoma de endometrio
+T4	ENFERMEDAD 234 246	BAV completo
+T5	ENFERMEDAD 248 279	enfermedad restrictiva pulmonar
+T6	PROCEDIMIENTO 326 330	VMNI
+T7	ENFERMEDAD 605 624	cataratas bilateral
+T8	PROCEDIMIENTO 654 657	ECG
+T9	ENFERMEDAD 709 743	Bloqueo completo de rama izquierda
+T10	PROCEDIMIENTO 747 764	Radiografía tórax
+T11	ENFERMEDAD 793 808	derrame pleural
+T12	PROCEDIMIENTO 2390 2394	VMNI

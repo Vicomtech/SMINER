@@ -1,0 +1,11 @@
+T1	SEXO 9 14	mujer
+T2	PROCEDIMIENTO 179 204	exploración oftalmológica
+T3	ENFERMEDAD 418 439	embriotoxon posterior
+T4	ENFERMEDAD 578 629	Atrofia geográfica circumpapilar del EPR y coroides
+T5	ENFERMEDAD 741 749	Lesiones
+T6	ENFERMEDAD 817 864	atrofia que afecta parcialmente el área macular
+T7	PROCEDIMIENTO 901 927	angiografía fluoresceínica
+T8	PROCEDIMIENTO 929 932	AFG
+T9	ENFERMEDAD 950 980	atrofia del EPR y coriocapilar
+T10	ENFERMEDAD 2009 2044	lesiones atróficas coriorretinianas
+T11	PROCEDIMIENTO 2133 2146	angiográficos

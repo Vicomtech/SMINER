@@ -1,0 +1,17 @@
+T1	EDAD 212 219	41 años
+T2	ENFERMEDAD 903 953	lesiones papulares, rosáceas en dedos de las manos
+T3	PROCEDIMIENTO 1879 1899	Radiografía de torax
+T4	PROCEDIMIENTO 1975 1995	Radiografía de tórax
+T5	PROCEDIMIENTO 2113 2133	Radiografía de tórax
+T6	PROCEDIMIENTO 2202 2224	TAC de alta resolución
+T7	PROCEDIMIENTO 2226 2231	TACAR
+T8	PROCEDIMIENTO 2319 2345	Pruebas de difusión de CO2
+T9	PROCEDIMIENTO 2348 2374	curva de flujos pulmonares
+T10	PROCEDIMIENTO 2383 2388	TACAR
+T11	PROCEDIMIENTO 2628 2654	curva de flujos pulmonares
+T12	PROCEDIMIENTO 2814 2826	radiológicos
+T13	PROCEDIMIENTO 2843 2846	TAC
+T14	PROCEDIMIENTO 3080 3091	criobiopsia
+T15	PROCEDIMIENTO 3124 3190	criobiopsia a 1-2 cm de la pleura se realiza mediante fluoroscopia
+T16	ENFERMEDAD 3885 3893	enfisema
+T17	ENFERMEDAD 4117 4155	Histiocitosis de células de Langerhans

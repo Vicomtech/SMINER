@@ -1,0 +1,7 @@
+T1	SEXO 21 30	masculino
+T2	EDAD 34 41	38 años
+T3	EDAD 128 135	18 años
+T4	ENFERMEDAD 258 284	focos cariosos intraorales
+T5	PROCEDIMIENTO 770 792	radiografía panorámica
+T6	PROCEDIMIENTO 795 819	tomografía computarizada
+T7	ENFERMEDAD 963 966	HPC

@@ -1,0 +1,19 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	36 años
+T3	PROCEDIMIENTO 553 573	radiografía de tórax
+T4	PROCEDIMIENTO 575 594	ecografía abdominal
+T5	PROCEDIMIENTO 597 610	TAC de cráneo
+T6	ENFERMEDAD 857 893	petequias en extremidades inferiores
+T7	PROCEDIMIENTO 1011 1054	perfil renal, hepático, tiroideo y lipídico
+T8	PROCEDIMIENTO 1747 1765	electrocardiograma
+T9	PROCEDIMIENTO 1767 1782	ecocardiografía
+T10	PROCEDIMIENTO 1788 1822	TAC tóraco-abdominal con contraste
+T11	PROCEDIMIENTO 1868 1893	RMN craneal con contraste
+T12	ENFERMEDAD 1970 1978	lesiones
+T13	ENFERMEDAD 2228 2246	edema perilesional
+T14	ENFERMEDAD 2292 2353	abscesos cerebrales múltiples secundarios a la meningococemia
+T15	PROCEDIMIENTO 2658 2665	PET-TAC
+T16	ENFERMEDAD 2840 2859	lesiones cerebrales
+T17	ENFERMEDAD 2938 2966	foco infeccioso/inflamatorio
+T18	ENFERMEDAD 3174 3193	abscesos cerebrales
+T19	PROCEDIMIENTO 3208 3211	RMN

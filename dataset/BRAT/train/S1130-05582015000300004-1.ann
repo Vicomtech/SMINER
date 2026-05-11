@@ -1,0 +1,16 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	47 años
+T3	PROCEDIMIENTO 830 860	exploración de cabeza y cuello
+T4	PROCEDIMIENTO 876 900	tomografía computarizada
+T5	PROCEDIMIENTO 902 904	TC
+T6	PROCEDIMIENTO 911 939	resonancia magnética nuclear
+T7	PROCEDIMIENTO 941 944	RMN
+T8	ENFERMEDAD 979 994	lesión quística
+T9	PROCEDIMIENTO 1073 1076	RMN
+T10	PROCEDIMIENTO 1259 1292	punción aspiración con aguja fina
+T11	ENFERMEDAD 1406 1421	lesión quística
+T12	ENFERMEDAD 1765 1828	quiste sinovial por encima de la rama frontal del nervio facial
+T13	ENFERMEDAD 1861 1930	pedículo que comunica el quiste con la articulación temporomandibular
+T14	ENFERMEDAD 1984 1990	herida
+T15	ENFERMEDAD 2148 2163	lesión quística
+T16	ENFERMEDAD 2259 2265	quiste

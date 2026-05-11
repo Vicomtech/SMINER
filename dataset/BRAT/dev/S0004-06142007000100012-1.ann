@@ -1,0 +1,25 @@
+T1	ENFERMEDAD 550 583	apéndices auriculares bilaterales
+T2	ENFERMEDAD 626 645	granulomas cutáneos
+T3	ENFERMEDAD 665 686	hipoplasia mandibular
+T4	ENFERMEDAD 688 717	coloboma localizado en el ojo
+T5	EDAD 886 893	19 días
+T6	PROCEDIMIENTO 1128 1160	ecografia reno-pélvica- escrotal
+T7	ENFERMEDAD 1172 1203	uretero-hidronefrosis bilateral
+T8	ENFERMEDAD 1180 1203	hidronefrosis bilateral
+T9	PROCEDIMIENTO 1440 1475	cistouretrografía miccional seriada
+T10	ENFERMEDAD 1492 1525	dilatación de la uretra posterior
+T11	ENFERMEDAD 1527 1545	vejiga trabeculada
+T12	ENFERMEDAD 1565 1588	reflujo vésico-ureteral
+T13	ENFERMEDAD 1612 1643	válvulas de la uretra posterior
+T14	PROCEDIMIENTO 1650 1684	radiologías óseas de cuerpo entero
+T15	ENFERMEDAD 1776 1807	válvulas de la uretra posterior
+T16	EDAD 2031 2041	cuarto mes
+T17	PROCEDIMIENTO 2353 2373	urografía endovenosa
+T18	PROCEDIMIENTO 2376 2404	cintilograma renal con MAG-3
+T19	ENFERMEDAD 2441 2470	dilatación ureteral bilateral
+T20	ENFERMEDAD 2472 2493	bifidez renal derecha
+T21	PROCEDIMIENTO 2662 2682	prueba de furosemida
+T22	ENFERMEDAD 2711 2762	dilataciones ureterales bilaterales no obstructivos
+T23	ENFERMEDAD 2775 2790	bifidez piélica
+T24	EDAD 2868 2876	15 meses
+T25	EDAD 2869 2876	5 meses

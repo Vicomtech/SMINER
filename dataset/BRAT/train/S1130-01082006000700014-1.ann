@@ -1,0 +1,11 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	52 años
+T3	ENFERMEDAD 174 219	lesiones cutáneas en tórax y cara que sangran
+T4	ENFERMEDAD 303 317	esplenomegalia
+T5	ENFERMEDAD 336 367	spiders en región nasal y tórax
+T6	SEXO 614 615	M
+T7	PROCEDIMIENTO 631 650	Ecografía abdominal
+T8	ENFERMEDAD 801 819	varices esofágicas
+T9	PROCEDIMIENTO 1301 1338	ecocardiograma con contraste sonicado
+T10	ENFERMEDAD 1573 1604	spiders localizados en el tórax
+T11	ENFERMEDAD 1902 1910	lesiones

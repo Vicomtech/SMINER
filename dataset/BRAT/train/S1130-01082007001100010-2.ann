@@ -1,0 +1,14 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	49 años
+T3	PROCEDIMIENTO 233 252	ecografía abdominal
+T4	ENFERMEDAD 274 307	peripancreático un vaso colateral
+T5	ENFERMEDAD 372 401	lesiones ocupantes de espacio
+T6	ENFERMEDAD 408 422	esplenomegalia
+T7	PROCEDIMIENTO 472 479	angioTC
+T8	ENFERMEDAD 520 597	circulación colateral asociada a una derivación porto-sistémica espleno-renal
+T9	PROCEDIMIENTO 609 648	técnicas de radiología intervencionista
+T10	PROCEDIMIENTO 666 711	embolización parcial del shunt con microcoils
+T11	PROCEDIMIENTO 716 752	ecografía abdominal postembolización
+T12	ENFERMEDAD 782 801	shunt espleno-renal
+T13	PROCEDIMIENTO 811 823	embolización
+T14	ENFERMEDAD 1006 1013	ascitis

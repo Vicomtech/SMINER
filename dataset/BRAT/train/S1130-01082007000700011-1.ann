@@ -1,0 +1,15 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	72 años
+T3	ENFERMEDAD 405 423	orificio fistuloso
+T4	PROCEDIMIENTO 603 624	TAC toraco-abdominal,
+T5	ENFERMEDAD 794 812	trayecto fistuloso
+T6	PROCEDIMIENTO 881 919	estudio esofagogastroduodenal baritado
+T7	ENFERMEDAD 928 992	estenosis de 1-5 cm de longitud en el tercio inferior de esófago
+T8	PROCEDIMIENTO 1029 1042	ecoendoscopia
+T9	ENFERMEDAD 1055 1112	lesión que afecta a todas las capas de la pared esofágica
+T10	ENFERMEDAD 1424 1445	adenopatía subcarinal
+T11	ENFERMEDAD 1647 1732	cáncer infiltrante de 5 cm con componente epidermoide bien diferenciado y microcítico
+T12	ENFERMEDAD 1740 1751	adenopatías
+T13	PROCEDIMIENTO 1944 1956	radioterapia
+T14	PROCEDIMIENTO 2011 2014	TAC
+T15	ENFERMEDAD 2051 2071	metástasis hepáticas

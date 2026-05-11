@@ -1,0 +1,18 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	34 años
+T3	PROCEDIMIENTO 465 484	examen fundoscópico
+T4	ENFERMEDAD 665 699	foseta congénita del nervio óptico
+T5	ENFERMEDAD 738 757	atrofia peripapilar
+T6	ENFERMEDAD 772 802	desprendimiento seroso macular
+T7	PROCEDIMIENTO 807 858	estudio de la capa de fibras nerviosas de la retina
+T8	PROCEDIMIENTO 868 899	tomografía de coherencia óptica
+T9	PROCEDIMIENTO 901 904	OCT
+T10	ENFERMEDAD 1160 1190	desprendimiento seroso macular
+T11	PROCEDIMIENTO 1195 1220	campimetría computarizada
+T12	PROCEDIMIENTO 1222 1235	Humphrey 24-2
+T13	ENFERMEDAD 1322 1333	maculopatía
+T14	PROCEDIMIENTO 1362 1388	angiografía fluoresceínica
+T15	PROCEDIMIENTO 1445 1464	OCT sobre la mácula
+T16	ENFERMEDAD 1477 1522	separación de las capas internas de la retina
+T17	ENFERMEDAD 1558 1596	desprendimiento neurosensorial macular
+T18	ENFERMEDAD 1641 1699	agujero macular lamelar en las capas externas de la retina

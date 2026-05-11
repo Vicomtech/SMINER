@@ -1,0 +1,10 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	56 años
+T3	ENFERMEDAD 247 260	hepatomegalia
+T4	ENFERMEDAD 263 309	lesiones purpúricas en los miembros inferiores
+T5	ENFERMEDAD 1517 1556	pericarditis aguda con presencia de VHC
+T6	ENFERMEDAD 1563 1582	líquido pericárdico
+T7	ENFERMEDAD 1790 1837	artritis inflamatoria de grandes articulaciones
+T8	ENFERMEDAD 2167 2197	hemorragia cerebral espontánea
+T9	PROCEDIMIENTO 2690 2714	estudio de autoinmunidad
+T10	PROCEDIMIENTO 2891 2908	eco-Doppler renal

@@ -1,0 +1,11 @@
+T1	SEXO 24 29	varón
+T2	EDAD 33 40	38 años
+T3	PROCEDIMIENTO 439 480	colonoscopia hasta ciego e íleon terminal
+T4	ENFERMEDAD 498 552	lesiones incipientes angiodisplásicas de colon y recto
+T5	PROCEDIMIENTO 570 589	cápsula endoscópica
+T6	PROCEDIMIENTO 646 680	gammagrafía con Tc99m-pertecnetato
+T7	ENFERMEDAD 828 852	mucosa gástrica ectópica
+T8	ENFERMEDAD 868 889	divertículo de Meckel
+T9	ENFERMEDAD 1008 1029	divertículo de Meckel
+T10	ENFERMEDAD 1196 1207	divertículo
+T11	ENFERMEDAD 1422 1476	divertículo de Meckel con mucosa gástrica heterotópica

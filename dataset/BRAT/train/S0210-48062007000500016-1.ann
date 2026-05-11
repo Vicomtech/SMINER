@@ -1,0 +1,24 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	59 años
+T3	PROCEDIMIENTO 1711 1733	estudio de coagulación
+T4	PROCEDIMIENTO 1875 1895	TAC abdomino-pélvica
+T5	ENFERMEDAD 1921 1958	riñones con múltiples quistes simples
+T6	ENFERMEDAD 1961 1975	litiasis renal
+T7	ENFERMEDAD 1990 2019	dilatación de la vía urinaria
+T8	ENFERMEDAD 2021 2049	Próstata aumentada de tamaño
+T9	ENFERMEDAD 2068 2076	lesiones
+T10	ENFERMEDAD 2148 2166	absceso prostático
+T11	ENFERMEDAD 2316 2334	absceso prostático
+T12	PROCEDIMIENTO 2316 2390	absceso prostático decidimos drenaje de la colección bajo control con ECTR
+T13	ENFERMEDAD 2704 2722	absceso prostático
+T14	PROCEDIMIENTO 2729 2733	ECTR
+T15	PROCEDIMIENTO 3327 3337	RMN lumbar
+T16	ENFERMEDAD 3366 3382	empiema subdural
+T17	ENFERMEDAD 3398 3415	espondilodiscitis
+T18	PROCEDIMIENTO 3456 3460	ECTR
+T19	PROCEDIMIENTO 3502 3585	es necesario drenar de nuevo un área hiperecogénica en el lóbulo prostático derecho
+T20	PROCEDIMIENTO 3560 3624	lóbulo prostático derecho, se evacuan 4 cc de material purulento
+T21	PROCEDIMIENTO 3718 3742	ecografía transesofágica
+T22	ENFERMEDAD 3757 3769	endocarditis
+T23	PROCEDIMIENTO 3793 3803	RMN lumbar
+T24	ENFERMEDAD 3914 3930	empiema subdural

@@ -1,0 +1,15 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	50 años
+T3	ENFERMEDAD 70 86	hernias discales
+T4	ENFERMEDAD 101 137	litiasis coraliforme en pelvis renal
+T5	ENFERMEDAD 173 197	dilatación pielocalicial
+T6	PROCEDIMIENTO 232 235	UIV
+T7	PROCEDIMIENTO 529 532	UIV
+T8	PROCEDIMIENTO 629 658	colocación de catéter doble J
+T9	PROCEDIMIENTO 726 745	renograma isotópico
+T10	PROCEDIMIENTO 748 765	gammagrafía renal
+T11	PROCEDIMIENTO 886 895	renograma
+T12	PROCEDIMIENTO 964 985	ureteroscopia derecha
+T13	ENFERMEDAD 1093 1127	estenosis ureteral lumbar e ilíaca
+T14	ENFERMEDAD 1417 1435	estenosis ureteral
+T15	ENFERMEDAD 2131 2149	estenosis ureteral

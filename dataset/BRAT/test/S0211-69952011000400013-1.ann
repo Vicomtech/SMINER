@@ -1,0 +1,15 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	58 años
+T3	ENFERMEDAD 69 95	estenosis del canal lumbar
+T4	ENFERMEDAD 743 790	adenopatías laterocervicales o retroauriculares
+T5	PROCEDIMIENTO 882 897	ecografía renal
+T6	ENFERMEDAD 1033 1047	litiasis renal
+T7	ENFERMEDAD 1051 1075	dilatación pielocalicial
+T8	ENFERMEDAD 1081 1111	lesiones hipodensas en el bazo
+T9	PROCEDIMIENTO 1241 1294	tomografía computarizada (TC) tóraco-abdomino-pélvica
+T10	ENFERMEDAD 1423 1448	adenopatías mediastínicas
+T11	ENFERMEDAD 1467 1486	lesiones esplénicas
+T12	ENFERMEDAD 1514 1533	adenopatía cervical
+T13	PROCEDIMIENTO 1927 2006	punción-aspiración con aguja fina transbronquial de una adenopatía mediastínica
+T14	ENFERMEDAD 1983 2006	adenopatía mediastínica
+T15	PROCEDIMIENTO 3265 3277	radiológicos

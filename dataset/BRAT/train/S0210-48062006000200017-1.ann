@@ -1,0 +1,20 @@
+T1	SEXO 19 24	varón
+T2	EDAD 28 35	56 años
+T3	ENFERMEDAD 129 151	hematuria macroscópica
+T4	PROCEDIMIENTO 475 494	Ecografía urológica
+T5	ENFERMEDAD 496 533	quistes sinusales renales bilaterales
+T6	PROCEDIMIENTO 552 573	Urografía intravenosa
+T7	ENFERMEDAD 576 616	distorsión pielocalicial por los quistes
+T8	ENFERMEDAD 945 951	lesión
+T9	ENFERMEDAD 989 1033	adenocarcinoma que infiltra la pared vesical
+T10	PROCEDIMIENTO 1068 1088	estudio de extensión
+T11	PROCEDIMIENTO 1098 1118	radiografía de tórax
+T12	PROCEDIMIENTO 1152 1171	TAC abdominopélvico
+T13	ENFERMEDAD 1316 1333	uraco persistente
+T14	ENFERMEDAD 1375 1380	tumor
+T15	PROCEDIMIENTO 1970 1989	ecografia abdominal
+T16	ENFERMEDAD 2035 2051	líquido ascítico
+T17	ENFERMEDAD 2112 2135	adenocarcinoma de uraco
+T18	ENFERMEDAD 2548 2624	adenocarcinoma mucinoso de uraco con extensión a vejiga urinaria y peritoneo
+T19	ENFERMEDAD 2685 2708	pseudomixoma peritoneal
+T20	PROCEDIMIENTO 2806 2826	estudio de extensión

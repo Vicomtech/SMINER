@@ -1,0 +1,15 @@
+T1	SEXO 9 14	varón
+T2	EDAD 18 25	53 años
+T3	ENFERMEDAD 154 190	lesión en polo superior de testículo
+T4	PROCEDIMIENTO 250 270	ecografía testicular
+T5	ENFERMEDAD 392 401	neoplasia
+T6	PROCEDIMIENTO 407 427	marcadores tumorales
+T7	ENFERMEDAD 468 484	tumor testicular
+T8	ENFERMEDAD 972 978	lesión
+T9	ENFERMEDAD 1345 1430	quiste dermoide testicular (teratoma maduro testicular), variante pseudopilomatrixoma
+T10	ENFERMEDAD 1345 1371	quiste dermoide testicular
+T11	ENFERMEDAD 1373 1399	teratoma maduro testicular
+T12	ENFERMEDAD 1411 1430	pseudopilomatrixoma
+T13	PROCEDIMIENTO 1465 1485	estudio de extensión
+T14	PROCEDIMIENTO 1495 1515	radiografía de tórax
+T15	PROCEDIMIENTO 1518 1537	TAC abdominopélvico

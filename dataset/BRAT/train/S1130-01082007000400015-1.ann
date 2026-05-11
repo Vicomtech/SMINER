@@ -1,0 +1,10 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	24 años
+T3	ENFERMEDAD 192 228	atresia cólica del colon descendente
+T4	ENFERMEDAD 231 283	vólvulo intestinal de delgado en el periodo neonatal
+T5	EDAD 410 418	1,5 años
+T6	PROCEDIMIENTO 819 853	tomografía computarizada abdominal
+T7	ENFERMEDAD 882 915	apendicitis del muñón apendicular
+T8	ENFERMEDAD 1019 1031	apendicolito
+T9	ENFERMEDAD 1085 1130	plastrón pericecal sobre un muñón apendicular
+T10	ENFERMEDAD 1153 1175	apendicitis gangrenosa

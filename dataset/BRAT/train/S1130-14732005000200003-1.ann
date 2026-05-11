@@ -1,0 +1,25 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	29 años
+T3	ENFERMEDAD 43 53	cavernomas
+T4	ENFERMEDAD 105 160	hemorragia frontal de angioma cavernoso frontal derecho
+T5	ENFERMEDAD 127 160	angioma cavernoso frontal derecho
+T6	ENFERMEDAD 181 189	hematoma
+T7	ENFERMEDAD 208 223	lesión vascular
+T8	ENFERMEDAD 262 294	angioma protuberancial izquierdo
+T9	ENFERMEDAD 544 561	nistagmo vertical
+T10	ENFERMEDAD 567 586	hemiparesia derecha
+T11	ENFERMEDAD 597 620	hemihipoestesia derecha
+T12	PROCEDIMIENTO 649 659	TC craneal
+T13	ENFERMEDAD 693 734	hematoma protuberancial posterior derecho
+T14	ENFERMEDAD 805 814	cavernoma
+T15	PROCEDIMIENTO 820 831	RM cerebral
+T16	ENFERMEDAD 862 894	angioma cavernoso protuberancial
+T17	ENFERMEDAD 983 989	lesión
+T18	PROCEDIMIENTO 1211 1222	radiológica
+T19	ENFERMEDAD 1229 1235	lesión
+T20	ENFERMEDAD 3016 3024	hematoma
+T21	ENFERMEDAD 3103 3111	hematoma
+T22	ENFERMEDAD 3139 3148	cavernoma
+T23	ENFERMEDAD 3702 3728	oftalmoplejía internuclear
+T24	ENFERMEDAD 3812 3838	paresia nuclear del VI par
+T25	ENFERMEDAD 3863 3885	paresia facial nuclear

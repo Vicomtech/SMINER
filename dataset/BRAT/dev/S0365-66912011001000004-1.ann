@@ -1,0 +1,21 @@
+T1	SEXO 9 14	varón
+T2	EDAD 18 25	6 meses
+T3	ENFERMEDAD 116 137	estrabismo divergente
+T4	PROCEDIMIENTO 423 445	fondo de ojo izquierdo
+T5	ENFERMEDAD 460 494	desprendimiento de retina inferior
+T6	ENFERMEDAD 509 559	velo vítreo con tracción retiniana hasta la papila
+T7	PROCEDIMIENTO 569 589	fondo de ojo derecho
+T8	ENFERMEDAD 819 865	origen traumático al desprendimiento retiniano
+T9	ENFERMEDAD 926 951	desprendimiento de retina
+T10	ENFERMEDAD 1088 1131	alteración a nivel del epitelio pigmentario
+T11	ENFERMEDAD 1174 1216	bridas vítreas en arcada temporal inferior
+T12	ENFERMEDAD 1273 1297	retinosquisis periférica
+T13	ENFERMEDAD 1273 1339	retinosquisis periférica como origen del desprendimiento de retina
+T14	ENFERMEDAD 1314 1339	desprendimiento de retina
+T15	PROCEDIMIENTO 1379 1390	OCT macular
+T16	PROCEDIMIENTO 1396 1399	ERG
+T17	EDAD 1833 1839	6 años
+T18	ENFERMEDAD 2084 2136	retinosquisis periférica temporal inferior en el ojo
+T19	ENFERMEDAD 2159 2207	fibrosis residual de la arcada temporal inferior
+T20	ENFERMEDAD 2234 2249	esquisis foveal
+T21	PROCEDIMIENTO 2259 2276	OCT en ambos ojos

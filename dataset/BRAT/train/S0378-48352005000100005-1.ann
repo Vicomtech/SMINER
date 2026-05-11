@@ -1,0 +1,11 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	80 años
+T3	ENFERMEDAD 543 563	adenopatías axilares
+T4	ENFERMEDAD 543 583	adenopatías axilares y supraclaviculares
+T5	PROCEDIMIENTO 605 625	radiografía de tórax
+T6	ENFERMEDAD 651 666	derrame pleural
+T7	ENFERMEDAD 682 707	linfangitis carcinomatosa
+T8	PROCEDIMIENTO 712 728	gammagrafía ósea
+T9	ENFERMEDAD 897 925	carcinoma ductal infiltrante
+T10	ENFERMEDAD 1424 1435	adenopatías
+T11	PROCEDIMIENTO 1495 1506	gammagrafía

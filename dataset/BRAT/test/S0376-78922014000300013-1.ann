@@ -1,0 +1,16 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	20 años
+T3	ENFERMEDAD 117 143	traumatismo sobre el brazo
+T4	ENFERMEDAD 201 255	fractura abierta transversal de tercio medio de húmero
+T5	ENFERMEDAD 342 380	lesión vascular de la arteria braquial
+T6	PROCEDIMIENTO 681 819	doppler en tiempo real con sonda lineal de alta frecuencia en modo B que muestra flujo con ondas atenuadas en la arteria braquial proximal
+T7	PROCEDIMIENTO 893 906	doppler color
+T8	PROCEDIMIENTO 908 1003	doppler potencia y espectral, sin presencia de flujo en las arteria distales (radial y cubital)
+T9	ENFERMEDAD 1073 1121	herida lineal sobre superficie anterior de brazo
+T10	ENFERMEDAD 1124 1159	sección completa de bíceps braquial
+T11	ENFERMEDAD 1278 1332	fractura expuesta de tercio medio de húmero desplazada
+T12	ENFERMEDAD 2100 2123	síndrome compartimental
+T13	ENFERMEDAD 2388 2406	fractura de húmero
+T14	ENFERMEDAD 2629 2637	fractura
+T15	PROCEDIMIENTO 4871 4973	auscultación con doppler manual de 8 MhZ la vascularización del arco palmar superficial y del profundo
+T16	ENFERMEDAD 5108 5124	fractura humeral

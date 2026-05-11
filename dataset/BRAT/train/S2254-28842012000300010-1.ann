@@ -1,0 +1,26 @@
+T1	SEXO 0 5	Varón
+T2	ENFERMEDAD 120 135	neoplasia renal
+T3	ENFERMEDAD 273 288	lesión del bazo
+T4	ENFERMEDAD 328 442	Trombosis venosa en el miembro inferior derecho condicionada por la canulación de la femoral (catéter de diálisis)
+T5	ENFERMEDAD 444 461	Colitis isquémica
+T6	ENFERMEDAD 463 481	poliposis de colon
+T7	ENFERMEDAD 484 509	hemorragia digestiva baja
+T8	ENFERMEDAD 553 597	hemorragia digestiva baja por angiodisplasia
+T9	ENFERMEDAD 583 597	angiodisplasia
+T10	ENFERMEDAD 624 666	estenosis valvular aórtica moderada-severa
+T11	PROCEDIMIENTO 748 771	catéter femoral derecho
+T12	ENFERMEDAD 798 814	trombosis venosa
+T13	ENFERMEDAD 933 957	dilatación aneurismática
+T14	ENFERMEDAD 975 992	trombosis parcial
+T15	ENFERMEDAD 1206 1215	trombosis
+T16	ENFERMEDAD 1306 1313	fístula
+T17	PROCEDIMIENTO 1597 1631	catéter en la vena femoral derecha
+T18	ENFERMEDAD 1937 1946	trombosis
+T19	ENFERMEDAD 2448 2515	hemorragia digestiva baja, por colitis isquémica y pólipos en colon
+T20	ENFERMEDAD 2479 2496	colitis isquémica
+T21	ENFERMEDAD 2499 2515	pólipos en colon
+T22	ENFERMEDAD 2769 2807	trombosis completa de la cava superior
+T23	ENFERMEDAD 3321 3342	infección del catéter
+T24	PROCEDIMIENTO 3772 3807	catéter temporal en femoral derecha
+T25	ENFERMEDAD 4049 4091	estenosis valvular aórtica moderada-severa
+T26	PROCEDIMIENTO 4542 4577	catéter temporal en femoral derecha

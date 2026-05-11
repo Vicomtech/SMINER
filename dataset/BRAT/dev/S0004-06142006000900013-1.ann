@@ -1,0 +1,12 @@
+T1	EDAD 28 35	73 años
+T2	ENFERMEDAD 284 294	leiomiomas
+T3	ENFERMEDAD 733 742	neoplasia
+T4	PROCEDIMIENTO 802 820	estudio ecográfico
+T5	PROCEDIMIENTO 901 904	TAC
+T6	PROCEDIMIENTO 912 923	TAC pélvico
+T7	ENFERMEDAD 1228 1264	infiltración de la grasa perivesical
+T8	ENFERMEDAD 1457 1472	quiste desmoide
+T9	ENFERMEDAD 1475 1506	tumoración de uraco persistente
+T10	ENFERMEDAD 1829 1847	formación quística
+T11	ENFERMEDAD 2033 2085	neoplasia papilar grado III de epitelio transicional
+T12	ENFERMEDAD 2209 2254	tumor infiltra la pared muscular de la vejiga

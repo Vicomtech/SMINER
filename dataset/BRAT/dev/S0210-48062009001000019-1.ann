@@ -1,0 +1,17 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	81 años
+T3	EDAD 9 11	81
+T4	PROCEDIMIENTO 358 384	ecografía abdominopelviana
+T5	ENFERMEDAD 421 461	aneurisma de aorta abdominal infrarrenal
+T6	PROCEDIMIENTO 472 474	TC
+T7	ENFERMEDAD 623 643	riñones en herradura
+T8	ENFERMEDAD 816 825	aneurisma
+T9	PROCEDIMIENTO 1087 1089	TC
+T10	ENFERMEDAD 1244 1253	aneurisma
+T11	ENFERMEDAD 1434 1444	aneurismas
+T12	PROCEDIMIENTO 1449 1463	ecocardiograma
+T13	ENFERMEDAD 1608 1641	aneurisma de la aorta infrarrenal
+T14	PROCEDIMIENTO 2167 2175	angio-TC
+T15	ENFERMEDAD 2285 2309	dilatación aneurismática
+T16	PROCEDIMIENTO 2338 2359	urografía intravenosa
+T17	ENFERMEDAD 2384 2419	riñones con morfología en herradura

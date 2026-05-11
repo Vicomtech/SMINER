@@ -1,0 +1,13 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 28	sesenta y tres años
+T3	ENFERMEDAD 60 74	cifoescoliosis
+T4	ENFERMEDAD 117 131	diverticulosis
+T5	ENFERMEDAD 158 207	peritonitis secundaria a diverticulitis perforada
+T6	ENFERMEDAD 183 207	diverticulitis perforada
+T7	ENFERMEDAD 279 301	fístula entero-cutánea
+T8	ENFERMEDAD 1833 1855	obstrucción intestinal
+T9	ENFERMEDAD 2742 2760	paraparesia en MSI
+T10	PROCEDIMIENTO 2931 2942	TAC craneal
+T11	PROCEDIMIENTO 3040 3043	EEG
+T12	PROCEDIMIENTO 3332 3335	ECG
+T13	ENFERMEDAD 4713 4735	fístula entero-cutánea

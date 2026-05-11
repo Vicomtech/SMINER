@@ -1,0 +1,18 @@
+T1	SEXO 9 14	varón
+T2	EDAD 18 25	64 años
+T3	ENFERMEDAD 60 137	adenocarcinoma gástrico subcardial con afectación de la unión esofagogástrica
+T4	ENFERMEDAD 171 187	líquido ascítico
+T5	PROCEDIMIENTO 513 537	confirmación radiológica
+T6	ENFERMEDAD 651 666	quiste hepático
+T7	ENFERMEDAD 731 742	fuga biliar
+T8	ENFERMEDAD 814 849	colección en el hipocondrio derecho
+T9	PROCEDIMIENTO 1834 1880	tomografía axial computarizada (TAC) abdominal
+T10	PROCEDIMIENTO 1866 1869	TAC
+T11	ENFERMEDAD 1896 1912	rotura esplénica
+T12	ENFERMEDAD 1915 1954	fístula perianastomótica esofagoyeyunal
+T13	ENFERMEDAD 2097 2125	colecciones intraabdominales
+T14	ENFERMEDAD 2139 2164	derrame pleural bilateral
+T15	ENFERMEDAD 2309 2343	tromboembolismo pulmonar bilateral
+T16	PROCEDIMIENTO 2484 2497	TAC abdominal
+T17	ENFERMEDAD 2565 2587	obstrucción intestinal
+T18	ENFERMEDAD 2601 2626	carcinomatosis peritoneal

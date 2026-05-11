@@ -1,0 +1,9 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	41 años
+T3	ENFERMEDAD 49 70	tuberculosis pulmonar
+T4	PROCEDIMIENTO 525 544	ecografía abdominal
+T5	ENFERMEDAD 581 600	esteatosis hepática
+T6	ENFERMEDAD 658 665	ascitis
+T7	PROCEDIMIENTO 743 776	estudio virológico para hepatitis
+T8	ENFERMEDAD 823 841	varices esofágicas
+T9	ENFERMEDAD 865 880	hernia de hiato

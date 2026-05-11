@@ -1,0 +1,20 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	67 años
+T3	ENFERMEDAD 188 192	PLGA
+T4	ENFERMEDAD 236 268	adenopatía a nivel submandibular
+T5	PROCEDIMIENTO 336 348	radioterapia
+T6	PROCEDIMIENTO 432 449	ortopantomografía
+T7	PROCEDIMIENTO 478 516	tomografia computerizada cervicofacial
+T8	ENFERMEDAD 537 573	lesión a nivel de fosa nasal derecha
+T9	ENFERMEDAD 594 596	Mx
+T10	PROCEDIMIENTO 614 663	punción citológica de la adenopatía submandibular
+T11	ENFERMEDAD 639 663	adenopatía submandibular
+T12	ENFERMEDAD 688 692	PLGA
+T13	PROCEDIMIENTO 697 699	RM
+T14	ENFERMEDAD 862 867	tumor
+T15	ENFERMEDAD 1198 1202	PLGA
+T16	ENFERMEDAD 1208 1280	invasión de márgenes quirúrgicos a nivel del área pterigomaxilar derecha
+T17	ENFERMEDAD 1314 1338	adenopatías metastásicas
+T18	PROCEDIMIENTO 1459 1519	radioterapia coadyuvante en la región pterigomaxilar derecha
+T19	PROCEDIMIENTO 1529 1568	controles de imagen mediante resonancia
+T20	ENFERMEDAD 1594 1610	restos tumorales

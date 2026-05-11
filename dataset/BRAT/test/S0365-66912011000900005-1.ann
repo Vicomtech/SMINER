@@ -1,0 +1,12 @@
+T1	EDAD 0 13	Recién nacida
+T2	ENFERMEDAD 112 120	nistagmo
+T3	ENFERMEDAD 306 326	sindactilia de manos
+T4	ENFERMEDAD 416 435	nistagmo horizontal
+T5	ENFERMEDAD 600 623	pirámide nasal estrecha
+T6	ENFERMEDAD 628 645	narinas estrechas
+T7	ENFERMEDAD 648 666	alas nasales finas
+T8	ENFERMEDAD 687 742	sindactilia de los dedos cuarto y quinto de ambas manos
+T9	ENFERMEDAD 912 963	edema epitelial y nubéculas corneales superficiales
+T10	PROCEDIMIENTO 1111 1136	exploración oftalmológica
+T11	EDAD 1144 1152	14 meses
+T12	ENFERMEDAD 1277 1299	ojos, ampollas difusas

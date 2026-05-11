@@ -1,0 +1,27 @@
+T1	EDAD 27 34	67 años
+T2	EDAD 27 29	67
+T3	ENFERMEDAD 143 173	carcinoma de colon descendente
+T4	ENFERMEDAD 412 462	adenocarcinoma de colon moderadamente diferenciado
+T5	ENFERMEDAD 507 528	afectación ganglionar
+T6	ENFERMEDAD 571 573	Mo
+T7	ENFERMEDAD 619 648	absceso en la pared abdominal
+T8	PROCEDIMIENTO 960 963	TAC
+T9	ENFERMEDAD 1038 1056	carcinoma de colon
+T10	ENFERMEDAD 1070 1099	adenopatías retroperitoneales
+T11	ENFERMEDAD 1165 1210	lesiones crónicas fibrocicatriciales en tórax
+T12	PROCEDIMIENTO 1361 1381	ecografía testicular
+T13	ENFERMEDAD 1398 1480	lesión heterogénea, con zonas sólidas y quísticas, a nivel de cuerpo del epidídimo
+T14	ENFERMEDAD 1846 1854	lesiones
+T15	ENFERMEDAD 2049 2086	epidídimo derecho, una lesión nodular
+T16	ENFERMEDAD 2337 2384	cordón espermático derecho palpamos otra lesión
+T17	ENFERMEDAD 2522 2536	adenocarcinoma
+T18	ENFERMEDAD 2968 3031	neoformaciones epiteliales malignas con estructuras glandulares
+T19	ENFERMEDAD 3048 3079	metástasis de un adenocarcinoma
+T20	PROCEDIMIENTO 3454 3457	TAC
+T21	PROCEDIMIENTO 3624 3641	pruebas de imagen
+T22	PROCEDIMIENTO 3643 3646	TAC
+T23	ENFERMEDAD 3651 3680	adenopatías retroperitoneales
+T24	ENFERMEDAD 3706 3724	nódulos pulmonares
+T25	PROCEDIMIENTO 3835 3853	estudios de imagen
+T26	ENFERMEDAD 3998 4031	implantes mesentéricos, hepáticos
+T27	ENFERMEDAD 4071 4089	nódulos pulmonares

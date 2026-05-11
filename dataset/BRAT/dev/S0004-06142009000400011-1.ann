@@ -1,0 +1,21 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	75 años
+T3	ENFERMEDAD 273 285	uretrorragia
+T4	PROCEDIMIENTO 503 512	ecografía
+T5	ENFERMEDAD 565 576	divertículo
+T6	ENFERMEDAD 731 742	divertículo
+T7	ENFERMEDAD 768 785	neoplasia vesical
+T8	PROCEDIMIENTO 806 817	ecográficos
+T9	ENFERMEDAD 823 840	estenosis uretral
+T10	ENFERMEDAD 912 917	tumor
+T11	ENFERMEDAD 1383 1406	tumor fibroso solitario
+T12	ENFERMEDAD 1594 1622	leiomiosarcoma de bajo grado
+T13	ENFERMEDAD 2020 2025	tumor
+T14	ENFERMEDAD 2286 2350	leiomiosarcoma de bajo grado con infiltración de todas las capas
+T15	PROCEDIMIENTO 2513 2533	estudio de extensión
+T16	PROCEDIMIENTO 2565 2584	TAC toracoabdominal
+T17	PROCEDIMIENTO 2590 2606	gammagrafía ósea
+T18	PROCEDIMIENTO 2613 2624	RMN pélvica
+T19	PROCEDIMIENTO 3078 3090	cistoscopias
+T20	PROCEDIMIENTO 3103 3121	citología urinaria
+T21	PROCEDIMIENTO 3124 3151	TAC toraco-abdomino-pélvico

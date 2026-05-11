@@ -1,0 +1,10 @@
+T1	EDAD 12 14	61
+T2	EDAD 12 19	61 años
+T3	ENFERMEDAD 112 159	carcinoma de próstata medianamente diferenciado
+T4	ENFERMEDAD 360 376	tumor testicular
+T5	PROCEDIMIENTO 418 427	ecografía
+T6	PROCEDIMIENTO 463 478	estudio doppler
+T7	PROCEDIMIENTO 526 539	TAC abdominal
+T8	PROCEDIMIENTO 558 579	TAC post orquiectomía
+T9	ENFERMEDAD 588 617	adenopatías retroperitoneales
+T10	ENFERMEDAD 732 781	linfoma testicular difuso de célula grande tipo B

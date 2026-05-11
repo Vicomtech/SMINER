@@ -1,0 +1,12 @@
+T1	EDAD 12 19	82 años
+T2	ENFERMEDAD 115 133	neoplasia de colon
+T3	ENFERMEDAD 209 211	MM
+T4	PROCEDIMIENTO 221 241	estudio de extensión
+T5	PROCEDIMIENTO 266 285	TAC toracoabdominal
+T6	PROCEDIMIENTO 287 306	ecografía abdominal
+T7	PROCEDIMIENTO 308 352	revisión dermatológica (que incluyó exeresis
+T8	ENFERMEDAD 370 375	nevus
+T9	ENFERMEDAD 392 394	MM
+T10	PROCEDIMIENTO 397 420	estudio de fondo de ojo
+T11	ENFERMEDAD 600 672	MM polipoide y ulcerado de 11 cm de diámetro a nivel de colon ascendente
+T12	ENFERMEDAD 867 922	ganglios linfáticos resecados, 2 presentaban metástasis

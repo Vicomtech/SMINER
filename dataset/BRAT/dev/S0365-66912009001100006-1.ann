@@ -1,0 +1,22 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	37 años
+T3	PROCEDIMIENTO 187 198	gonioscopía
+T4	ENFERMEDAD 216 244	cierre angular en ambos ojos
+T5	PROCEDIMIENTO 277 317	iridotomías bilaterales con láser Nd:YAG
+T6	ENFERMEDAD 359 373	cierre angular
+T7	PROCEDIMIENTO 476 502	biomicroscopía ultrasónica
+T8	PROCEDIMIENTO 504 507	BMU
+T9	ENFERMEDAD 552 564	iris-plateau
+T10	ENFERMEDAD 569 628	cierre angular secundario a múltiples quistes iridociliares
+T11	ENFERMEDAD 607 628	quistes iridociliares
+T12	ENFERMEDAD 634 641	quistes
+T13	ENFERMEDAD 756 790	quistes primarios neuroepiteliales
+T14	PROCEDIMIENTO 1131 1143	iridoplastia
+T15	PROCEDIMIENTO 1158 1161	BMU
+T16	ENFERMEDAD 1273 1280	quistes
+T17	PROCEDIMIENTO 1436 1439	BMU
+T18	ENFERMEDAD 1479 1496	quistes en el ojo
+T19	ENFERMEDAD 1541 1556	bloqueo angular
+T20	PROCEDIMIENTO 2143 2146	BMU
+T21	ENFERMEDAD 2178 2216	quistes neuroepiteliales en ambos ojos
+T22	ENFERMEDAD 2297 2311	cierre angular

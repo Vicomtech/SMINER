@@ -1,0 +1,14 @@
+T1	EDAD 12 19	76 años
+T2	ENFERMEDAD 55 100	TCE frontal derecho con pérdida de conciencia
+T3	ENFERMEDAD 351 359	artrosis
+T4	ENFERMEDAD 461 494	herida inciso-contusa infraciliar
+T5	ENFERMEDAD 500 532	hematoma difuso fronto-orbitario
+T6	ENFERMEDAD 636 640	DPAR
+T7	PROCEDIMIENTO 784 845	tomografía computarizada (TC) de cráneo con cortes orbitarios
+T8	PROCEDIMIENTO 810 812	TC
+T9	PROCEDIMIENTO 865 893	resonancia magnética nuclear
+T10	PROCEDIMIENTO 895 898	RMN
+T11	PROCEDIMIENTO 1031 1088	reconstrucción sagital del canal óptico del TC helicoidal
+T12	ENFERMEDAD 1103 1141	fractura lineal del techo de la órbita
+T13	PROCEDIMIENTO 1323 1382	potenciales visuales evocados utilizando estímulo monocular
+T14	ENFERMEDAD 1760 1787	traumatismo frontal cerrado

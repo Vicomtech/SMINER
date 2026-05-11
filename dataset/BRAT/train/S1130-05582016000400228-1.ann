@@ -1,0 +1,15 @@
+T1	SEXO 9 14	mujer
+T2	EDAD 18 24	9 años
+T3	EDAD 53 59	3 años
+T4	ENFERMEDAD 174 184	deformidad
+T5	PROCEDIMIENTO 425 462	tomografía computarizada (TC) craneal
+T6	PROCEDIMIENTO 451 453	TC
+T7	PROCEDIMIENTO 455 485	craneal y resonancia magnética
+T8	PROCEDIMIENTO 487 489	RM
+T9	ENFERMEDAD 501 528	deformidad del seno frontal
+T10	ENFERMEDAD 606 629	lesiones intracraneales
+T11	ENFERMEDAD 670 685	lesión parietal
+T12	ENFERMEDAD 717 734	displasia fibrosa
+T13	ENFERMEDAD 1144 1156	defecto óseo
+T14	ENFERMEDAD 1277 1292	lesión parietal
+T15	ENFERMEDAD 1488 1503	lesión parietal

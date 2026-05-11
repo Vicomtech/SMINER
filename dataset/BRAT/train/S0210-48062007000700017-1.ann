@@ -1,0 +1,17 @@
+T1	EDAD 18 25	77 años
+T2	ENFERMEDAD 105 125	Infarto de miocardio
+T3	ENFERMEDAD 140 171	aneurisma abdominal infrarrenal
+T4	ENFERMEDAD 175 189	Litiasis renal
+T5	ENFERMEDAD 247 269	hematuria macroscópica
+T6	ENFERMEDAD 316 348	carcinoma transicional de vejiga
+T7	ENFERMEDAD 415 432	carcinoma in situ
+T8	ENFERMEDAD 459 475	recidiva tumoral
+T9	ENFERMEDAD 516 533	carcinoma in situ
+T10	PROCEDIMIENTO 745 791	TAC (Tomografía axial computerizada) abdominal
+T11	ENFERMEDAD 1105 1119	lesión nodular
+T12	ENFERMEDAD 1275 1308	carcinoma pobremente diferenciado
+T13	ENFERMEDAD 1702 1771	metástasis en pared abdominal por un carcinoma micropapilar de vejiga
+T14	PROCEDIMIENTO 1803 1806	PET
+T15	PROCEDIMIENTO 1808 1844	Tomografía por emisión de positrones
+T16	ENFERMEDAD 1960 1981	metástasis ganglionar
+T17	PROCEDIMIENTO 2024 2043	TAC abdominopélvico

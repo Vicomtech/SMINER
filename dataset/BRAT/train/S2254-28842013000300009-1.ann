@@ -1,0 +1,18 @@
+T1	SEXO 0 5	Mujer
+T2	EDAD 9 16	73 años
+T3	ENFERMEDAD 139 155	prolapso uterino
+T4	ENFERMEDAD 172 181	cistocele
+T5	ENFERMEDAD 260 277	arterioesclerosis
+T6	ENFERMEDAD 299 321	adenomioma de vesícula
+T7	ENFERMEDAD 419 440	hematoma abcesificado
+T8	ENFERMEDAD 742 756	neumoperitoneo
+T9	PROCEDIMIENTO 1193 1223	radiografía de tórax y abdomen
+T10	PROCEDIMIENTO 1238 1268	catéter de diálisis peritoneal
+T11	ENFERMEDAD 1285 1299	neumoperitoneo
+T12	PROCEDIMIENTO 1358 1380	TAC con contraste oral
+T13	ENFERMEDAD 1398 1412	neumoperitoneo
+T14	ENFERMEDAD 1463 1495	perforación de una víscera hueca
+T15	ENFERMEDAD 2142 2156	neumoperitoneo
+T16	ENFERMEDAD 2412 2427	aire peritoneal
+T17	PROCEDIMIENTO 2432 2453	estudios radiológicos
+T18	ENFERMEDAD 2506 2520	neumoperitoneo

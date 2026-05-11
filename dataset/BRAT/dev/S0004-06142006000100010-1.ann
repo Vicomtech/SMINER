@@ -1,0 +1,9 @@
+T1	SEXO 9 17	femenina
+T2	EDAD 21 28	62 años
+T3	PROCEDIMIENTO 216 237	ultrasonido abdominal
+T4	PROCEDIMIENTO 348 368	Urograma descendente
+T5	PROCEDIMIENTO 479 493	TAC helicoidal
+T6	ENFERMEDAD 495 507	masa tumoral
+T7	ENFERMEDAD 631 648	tumor suprarrenal
+T8	ENFERMEDAD 841 884	tumor localizado en la glándula suprarrenal
+T9	ENFERMEDAD 1322 1356	mielolipoma de la glándula adrenal

@@ -1,0 +1,10 @@
+T1	SEXO 17 26	masculino
+T2	EDAD 31 38	10 años
+T3	PROCEDIMIENTO 533 550	Radiográficamente
+T4	ENFERMEDAD 566 619	lesión radiolúcida, unilocular de bordes escleróticos
+T5	ENFERMEDAD 712 730	fibroma osificante
+T6	ENFERMEDAD 777 783	lesión
+T7	ENFERMEDAD 856 874	fibroma osificante
+T8	PROCEDIMIENTO 887 915	control clínico-radiográfico
+T9	PROCEDIMIENTO 975 997	evidencia radiográfica
+T10	ENFERMEDAD 1116 1134	recidiva del tumor

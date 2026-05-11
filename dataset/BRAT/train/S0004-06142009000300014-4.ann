@@ -1,0 +1,13 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	59 años
+T3	ENFERMEDAD 340 402	sarcoma de alto grado tipo fibrohistiocitoma maligno pleomorfo
+T4	PROCEDIMIENTO 618 638	ecografía testicular
+T5	PROCEDIMIENTO 795 805	sonografía
+T6	PROCEDIMIENTO 819 821	TC
+T7	ENFERMEDAD 835 841	lesión
+T8	PROCEDIMIENTO 894 909	ultrasonografía
+T9	ENFERMEDAD 932 979	recidiva tumoral a nivel del cordón espermático
+T10	ENFERMEDAD 1041 1054	masa quística
+T11	ENFERMEDAD 1308 1343	fibrohistiocitoma pleomorfo maligno
+T12	PROCEDIMIENTO 1461 1488	radioterapia postoperatoria
+T13	ENFERMEDAD 1632 1655	recidiva intraabdominal

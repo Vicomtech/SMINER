@@ -1,0 +1,21 @@
+T1	EDAD 20 27	38 años
+T2	ENFERMEDAD 77 101	asimetría y dolor facial
+T3	ENFERMEDAD 349 380	desviación de la pirámide nasal
+T4	ENFERMEDAD 390 424	obstrucción subjetiva de la narina
+T5	ENFERMEDAD 505 523	caries en pieza 23
+T6	ENFERMEDAD 526 568	obturaciones en piezas 21, 22, 24, 26 y 27
+T7	ENFERMEDAD 571 594	ausencia de la pieza 25
+T8	ENFERMEDAD 740 746	lesión
+T9	PROCEDIMIENTO 940 959	rinoscopia anterior
+T10	PROCEDIMIENTO 1023 1044	radiografía de Waters
+T11	PROCEDIMIENTO 1280 1310	tomografía axial computerizada
+T12	ENFERMEDAD 1499 1540	destrucción del tabique intersinuso-nasal
+T13	ENFERMEDAD 1757 1760	LCG
+T14	ENFERMEDAD 2460 2466	lesión
+T15	ENFERMEDAD 2637 2643	lesión
+T16	ENFERMEDAD 2663 2669	lesión
+T17	ENFERMEDAD 2813 2816	LCG
+T18	ENFERMEDAD 2880 2886	lesión
+T19	ENFERMEDAD 3161 3167	lesión
+T20	PROCEDIMIENTO 3203 3215	radiográfico
+T21	ENFERMEDAD 3268 3274	lesión

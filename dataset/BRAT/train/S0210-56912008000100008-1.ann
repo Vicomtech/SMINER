@@ -1,0 +1,9 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	54 años
+T3	PROCEDIMIENTO 113 116	ECG
+T4	PROCEDIMIENTO 480 483	ECG
+T5	PROCEDIMIENTO 761 764	ECG
+T6	PROCEDIMIENTO 1009 1012	ECG
+T7	PROCEDIMIENTO 1405 1428	arteriografía coronaria
+T8	ENFERMEDAD 1440 1496	estenosis (95%) proximal de la arteria coronaria derecha
+T9	PROCEDIMIENTO 1471 1520	arteria coronaria derecha y se le colocó un stent

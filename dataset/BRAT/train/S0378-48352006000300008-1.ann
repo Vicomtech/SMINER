@@ -1,0 +1,12 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	77 años
+T3	ENFERMEDAD 253 301	pápulas violáceas en los nudillos de ambas manos
+T4	ENFERMEDAD 558 573	dermatomiositis
+T5	ENFERMEDAD 597 612	dermatomiositis
+T6	PROCEDIMIENTO 671 690	TAC toracoabdominal
+T7	ENFERMEDAD 719 748	lesiones hipodensas hepáticas
+T8	ENFERMEDAD 766 790	hepática: Adenocarcinoma
+T9	ENFERMEDAD 865 882	lesiones cutáneas
+T10	ENFERMEDAD 937 963	adenocarcinoma pancreático
+T11	ENFERMEDAD 983 1003	metástasis hepáticas
+T12	ENFERMEDAD 1143 1160	lesiones cutáneas

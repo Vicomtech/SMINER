@@ -1,0 +1,15 @@
+T1	SEXO 0 5	Varón
+T2	EDAD 9 16	29 años
+T3	PROCEDIMIENTO 774 802	resonancia magnética nuclear
+T4	PROCEDIMIENTO 804 807	RMN
+T5	ENFERMEDAD 816 859	dilatación del ventrículo lateral izquierdo
+T6	ENFERMEDAD 1026 1036	granulomas
+T7	PROCEDIMIENTO 1079 1153	tomografía axial computarizada (TAC) toraco-abdomino-pélvica con contraste
+T8	PROCEDIMIENTO 1111 1114	TAC
+T9	ENFERMEDAD 1178 1293	ganglios a nivel cervical, supraclaviculares bilaterales, axilares bilaterales y también a nivel torácico y pélvico
+T10	ENFERMEDAD 1310 1336	adenopatía profunda axilar
+T11	ENFERMEDAD 1369 1380	sarcoidosis
+T12	ENFERMEDAD 1415 1547	sarcoidosis sistémica con afectación del sistema nervioso central, afectación del quiasma, nervio óptico, eje hipotálamo-hipofisario
+T13	ENFERMEDAD 2065 2084	atrofia peripapilar
+T14	ENFERMEDAD 2115 2143	atrofia peripapilar temporal
+T15	PROCEDIMIENTO 2178 2181	OCT

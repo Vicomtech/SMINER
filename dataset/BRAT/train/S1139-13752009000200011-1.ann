@@ -1,0 +1,15 @@
+T1	EDAD 41 48	25 años
+T2	ENFERMEDAD 164 176	polidactilia
+T3	EDAD 254 261	11 años
+T4	ENFERMEDAD 341 357	trombosis venosa
+T5	ENFERMEDAD 554 565	peritonitis
+T6	ENFERMEDAD 755 845	peritonitis, causada por dos gérmenes (Staphilococcus epidermidis y Pseudomona aeruginosa)
+T7	ENFERMEDAD 857 895	infección de túnel por el estafilococo
+T8	ENFERMEDAD 1077 1126	eventración peritoneal en el orificio del catéter
+T9	PROCEDIMIENTO 1135 1156	imágenes radiológicas
+T10	ENFERMEDAD 1171 1228	esclerosis y calcificación de toda la membrana peritoneal
+T11	ENFERMEDAD 1509 1562	ascitis, secundaria a peritonitis por Echerichia coli
+T12	ENFERMEDAD 1531 1562	peritonitis por Echerichia coli
+T13	ENFERMEDAD 1639 1673	isquemia aguda en miembro inferior
+T14	ENFERMEDAD 1687 1713	obstrucción femoropoplítea
+T15	ENFERMEDAD 1761 1785	calcificación peritoneal
